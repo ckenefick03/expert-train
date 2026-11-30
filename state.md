@@ -1108,13 +1108,18 @@ Cycle entry template (copy for each cycle):
   - Momentum: no credible candidate. MU, AMD and AVGO are gapping up, but no real cited catalyst has been sourced and no RVOL/spread/relative-strength data was pulled, so they would fail the catalyst gate until sourced. Foreign ADRs (TSM, NIO, TCOM) auto-fail.
 - News/politics: NOT searched this cycle (read-only, no orders possible; disclosed). Trades 0 (0 forced).
 
+### Cycle 1493 - 2026-11-30 08:43 ET (pre-market; session opens 09:30 ET, full day)
+- Dedupe: last commit 13:29:03Z, trigger 13:43:40Z (~14.6 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified (was $398.81 at the 11/20 close); owner question still unanswered.
+- Tape (extended-hours prints ~08:43 ET, thin): SPY 730.32 (+0.3% vs 728.32), QQQ 654.33 (+0.5% vs 650.99), SMH 444.01 (+0.9% vs 440.06). Slightly off the 08:28 prints (730.88/655.08/446.11). Pre-market, so no entry window is open (none before 10:00 ET); scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-11-30 08:28 ET",
+  "as_of": "2026-11-30 08:43 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1129,7 +1134,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "11/30 08:28 ET pre-open (full session today): account 771144490 STILL reads $0.00 (was $398.81 at the 11/20 close; cause unverified; owner question open) - no orders possible. Official 11/27 closes SPY 728.32, QQQ 650.99, SMH 440.06. Pre-market: SPY +0.35%, QQQ +0.6%, SMH +1.4%; NVDA -2.3%, MU +4.3% (thin prints, cause not researched).",
+  "status_note": "11/30 08:43 ET pre-market (full session today): account 771144490 STILL reads $0.00 (was $398.81 at the 11/20 close; cause unverified; owner question open) - no orders possible. Pre-market: SPY +0.3%, QQQ +0.5%, SMH +0.9% (thin extended-hours prints, cause not researched).",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-11-30",
