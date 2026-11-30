@@ -1325,13 +1325,21 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders; flat into the bell. Cause unverified; owner question still unanswered.
 - Tape (regular session, 20:43Z): SPY 734.75 (+0.9% vs 728.32), QQQ 660.26 (+1.4% vs 650.99), SMH 451.07 (+2.5% vs 440.06). Regime label: stable, unconfirmed (no 5-minute bars pulled). No entries are permitted after 15:30 ET; scans and news searches skipped (disclosed). Trades 0 (0 forced). Close recap due ~20:47Z.
 
+### Cycle 1536 - 2026-11-30 15:47 ET (CLOSE RECAP, last cycle of the day)
+- Dedupe: last commit 20:43:32Z, trigger 20:47:44Z (~4.2 min). The close-recap trigger is exempt from the 6-minute dedupe; run anyway, gap disclosed.
+- Stop checks / reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders; no stops to check.
+- Overnight status: FLAT. No positions roll overnight, so there is no thesis to defend. Cause of the $0 balance still unverified (was $398.81 at the 11/20 close).
+- Tape (regular session, 20:47Z, not official closes): SPY 734.17 (+0.8% vs 728.32), QQQ 659.65 (+1.3% vs 650.99), SMH 450.70 (+2.4% vs 440.06). Official 11/30 closes to be recorded in the 12/1 pre-open brief.
+- Day recap 11/30 (full session, closes 16:00 ET): cycles 1493-1536 ran with no missed cycles. Trades 0 (0 forced), no skips of tradable candidates, P&L $0.00 (flat, $0 balance, nothing deployed). Scans and news searches were skipped all day as moot at $0 buying power (disclosed each cycle); a few hourly cycles also skipped the full framework re-read (disclosed). The morning gap-up (SPY +0.4-0.9%, SMH +1.8-3.1%) was never researched or sourced, so MR gate 1 would have failed regardless. Regime labels stable/rising, unconfirmed (no 5-minute bars pulled).
+- Open item for the owner: was the $398.81 withdrawn or transferred on purpose? Trading resumes only if the balance is restored and verified.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-11-30 15:43 ET",
+  "as_of": "2026-11-30 15:47 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1346,7 +1354,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account reads $0.00 (cause unverified); flat, no trade possible; entry window closed 15:30 ET. SPY 734.8 (+0.9%), QQQ 660.3 (+1.4%), SMH 451.1 (+2.5%), regime stable, unconfirmed.",
+  "status_note": "11/30 close recap: flat overnight, 0 trades, P&L $0.00. Account reads $0.00 (cause unverified). SPY 734.2 (+0.8%), QQQ 659.7 (+1.3%), SMH 450.7 (+2.4%) at 15:47 ET.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-11-30",
