@@ -1097,13 +1097,24 @@ Cycle entry template (copy for each cycle):
 - Tidy-up of the 11/26 recap (Cycle 1446): its day-recap line carried a clumsy "wait, see below" aside. The accurate statement is the line that follows it: the only missed cycle on 11/26 was the 10:52 ET (15:52Z) trigger, caused by a transient tooling error, already disclosed in Cycles 1417 and 1418.
 - Next: Mon 11/30 (full day); pre-open brief ~13:27-13:30Z (UTC-5, so ~08:28 ET). Earnings: CHA (am) and RBRK (pm) report 11/30; CRDO, MRVL, OKTA, MDB and others report 12/1. Trading resumes only if the balance is restored and verified.
 
+### Cycle 1492 - 2026-11-30 08:28 ET (pre-open brief; Mon 11/30, full session 09:30-16:00 ET)
+- Dedupe: last commit 2026-11-27 20:48:18Z, trigger 2026-11-30 13:28:10Z (~64.7 h over the weekend) -> proceed. Read-only, NO orders. I did not re-read framework.md, strategies/ or state.md in full this cycle (disclosed).
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Nothing to stop-check. Cause unverified (was $398.81 at the 11/20 close); owner question still unanswered.
+- Official 11/27 closes (the `close` object now shows them): SPY 728.32, QQQ 650.99, SMH 440.06, NVDA 150.49, AMD 424.54, MU 646.95, AVGO 312.34, TSM 353.34. Correction: my 11/27 recap (Cycle 1491) listed last regular trades SPY 728.73, QQQ 650.76, SMH 439.67 (+1.7/+2.7/+4.1% vs the 11/25 closes); versus the official closes the day moves are SPY +1.6%, QQQ +2.7%, SMH +4.2% vs 11/25 (11/26 was a holiday).
+- Pre-market (extended-hours prints ~08:28 ET, thin): SPY 730.88 (+0.35% vs 728.32), QQQ 655.08 (+0.6% vs 650.99), SMH 446.11 (+1.4% vs 440.06). Semis: NVDA 147.05 (-2.3% vs 150.49), AMD 434.84 (+2.4% vs 424.54), MU 675.04 (+4.3% vs 646.95), AVGO 318.80 (+2.1% vs 312.34), TSM 364.88 (+3.3% vs 353.34). A firm gap up led by MU/TSM/AMD, with NVDA the one decliner pre-market. Cause NOT researched or sourced (no news search run), so no news claim is made.
+- Earnings (get_earnings_calendar, high_market_cap, 11/30-12/4; verified dates). Already reported 11/30 am: CHA (EPS 0.41 vs 0.36 est), NAT (0.12 vs 0.11). Today pm: RBRK. 12/1 am: VSTS, NIO, CPRT; 12/1 pm: NTAP, TCOM, CRDO, HQY, NCNO, OKTA, MDB, ASAN, MRVL, GTLB, BOX. 12/2: M, CBRL, BNS, CXM, BMO, SIG, DCI, VFS (am); SNOW, CRM, AI, AEO, BLBD, NTSK, FIVE, DSGX (pm). 12/3: PVH, BF.B/BF.A, KR, CM, REX, SAIC, DOO, HRL, DG, RY, TD, VSXY (am); COO, VEEV, S, GWRE, WLTH, PD, DOCU, IOT, TTAN, IDT, PATH, ULTA, AGX (pm). 12/4: NTIOF (am). Under the 2-trading-day rule, names reporting 11/30-12/2 (RBRK, the 12/1 group incl. CRDO/MRVL, and the 12/2 group incl. CRM/SNOW) are excluded for entries today; 12/3 reporters are excluded from 12/1 onward. The five semis I watch (NVDA, AMD, MU, AVGO, TSM) do not appear in the window.
+- Watch lists for 11/30 (informational only; no entry is possible at $0 buying power; not a recommendation):
+  - Mean reversion (needs a fresh intraday drop of 5%+ in Tier A 10:00-11:30 or 3.5%+ in Tier B 11:30-14:30, plus RSI(14,d) and sector-ETF conditions, a neutral-or-better fundamental datapoint, a >=2R upside anchor, no multi-week downtrend, and a dated external cause sourced in-session): NVDA (the only name down pre-market, -2.3%), AMD, MU, AVGO. TSM is an ADR; it is allowed under MR watch but would fail momentum.
+  - Momentum: no credible candidate. MU, AMD and AVGO are gapping up, but no real cited catalyst has been sourced and no RVOL/spread/relative-strength data was pulled, so they would fail the catalyst gate until sourced. Foreign ADRs (TSM, NIO, TCOM) auto-fail.
+- News/politics: NOT searched this cycle (read-only, no orders possible; disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-11-27 15:48 ET",
+  "as_of": "2026-11-30 08:28 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1118,10 +1129,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "11/27 15:48 ET close recap (early close 13:00 ET): FLAT into the weekend, 0 trades (0 forced), P&L $0.00. Account 771144490 STILL reads $0.00 (was $398.81 at the 11/20 close; cause unverified; owner question open). Last regular-session trades SPY 728.7 (+1.7%), QQQ 650.8 (+2.7%), SMH 439.7 (+4.1%). Next session Mon 11/30.",
+  "status_note": "11/30 08:28 ET pre-open (full session today): account 771144490 STILL reads $0.00 (was $398.81 at the 11/20 close; cause unverified; owner question open) - no orders possible. Official 11/27 closes SPY 728.32, QQQ 650.99, SMH 440.06. Pre-market: SPY +0.35%, QQQ +0.6%, SMH +1.4%; NVDA -2.3%, MU +4.3% (thin prints, cause not researched).",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "start_equity": null,
     "trades": 0,
     "forced": 0
