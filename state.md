@@ -1123,13 +1123,19 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified (was $398.81 at the 11/20 close); owner question still unanswered.
 - Tape (extended-hours prints ~09:03 ET, thin): SPY 730.21 (+0.3% vs 728.32), QQQ 653.62 (+0.4% vs 650.99), SMH 443.20 (+0.7% vs 440.06). Slightly softer vs 08:53 (730.37/654.33/444.64). Pre-market, so no entry window is open (none before 10:00 ET); scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1496 - 2026-11-30 09:15 ET (hourly trigger; pre-market; session opens 09:30 ET, full day)
+- Dedupe: last commit 14:03:47Z, trigger 14:14:59Z (~11.2 min; the run was scheduled for 14:12:00Z) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified (was $398.81 at the 11/20 close); owner question still unanswered.
+- Tape (extended-hours prints ~09:15 ET, thin): SPY 730.71 (+0.3% vs 728.32), QQQ 653.87 (+0.4% vs 650.99), SMH 443.36 (+0.75% vs 440.06). Flat vs 09:03 (730.21/653.62/443.20).
+- The hourly trigger asks for a full read of framework/strategies/state, news and politics searches and scans. None were run: it is pre-market (no entry before 10:00 ET) and no entry is possible at $0 buying power (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-11-30 09:03 ET",
+  "as_of": "2026-11-30 09:15 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1144,7 +1150,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "11/30 09:03 ET pre-market (full session today): account 771144490 STILL reads $0.00 (was $398.81 at the 11/20 close; cause unverified; owner question open) - no orders possible. Pre-market: SPY +0.3%, QQQ +0.4%, SMH +0.7% (thin extended-hours prints, cause not researched).",
+  "status_note": "11/30 09:15 ET pre-market (full session today): account 771144490 STILL reads $0.00 (was $398.81 at the 11/20 close; cause unverified; owner question open) - no orders possible. Pre-market: SPY +0.3%, QQQ +0.4%, SMH +0.75% (thin extended-hours prints, cause not researched).",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-11-30",
