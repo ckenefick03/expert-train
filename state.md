@@ -1144,13 +1144,18 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified (was $398.81 at the 11/20 close); owner question still unanswered.
 - Tape (regular session): SPY 730.57 (+0.3% vs 728.32), QQQ 655.06 (+0.6% vs 650.99), SMH 446.15 (+1.4% vs 440.06). Faded from the 09:33 prints (732.46/656.62/449.28): about -0.3%, -0.2% and -0.7%. Regime label: fading from the open, unconfirmed (no 5-minute bars pulled). No entry window is open yet and no entry is possible at $0 buying power; scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1500 - 2026-11-30 09:53 ET (7 minutes before the 10:00 ET Tier A window)
+- Dedupe: last commit 14:42:57Z, trigger 14:53:13Z (~10.3 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified (was $398.81 at the 11/20 close); owner question still unanswered.
+- Tape (regular session): SPY 731.89 (+0.5% vs 728.32), QQQ 656.44 (+0.8% vs 650.99), SMH 448.89 (+2.0% vs 440.06). Bounced from 09:42 (730.57/655.06/446.15). Regime label: stable/rising, unconfirmed (no 5-minute bars pulled). The Tier A window opens at 10:00 ET, but no entry is possible at $0 buying power; scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-11-30 09:42 ET",
+  "as_of": "2026-11-30 09:53 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1165,7 +1170,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "11/30 09:42 ET: account 771144490 STILL reads $0.00 (was $398.81 at the 11/20 close; cause unverified; owner question open) - no orders possible. SPY 730.6 (+0.3%), QQQ 655.1 (+0.6%), SMH 446.2 (+1.4%): fading from the open. Regime fading, unconfirmed. Scans skipped as moot.",
+  "status_note": "11/30 09:53 ET: account 771144490 STILL reads $0.00 (was $398.81 at the 11/20 close; cause unverified; owner question open) - no orders possible. SPY 731.9 (+0.5%), QQQ 656.4 (+0.8%), SMH 448.9 (+2.0%): bounced from the 09:42 dip. Regime stable/rising, unconfirmed. Scans skipped as moot.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-11-30",
