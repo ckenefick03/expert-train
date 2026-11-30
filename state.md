@@ -1305,13 +1305,18 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified; owner question still unanswered.
 - Tape (regular session, 20:03Z): SPY 733.39 (+0.7% vs 728.32), QQQ 659.07 (+1.25% vs 650.99), SMH 450.67 (+2.4% vs 440.06). Regime label: stable/rising, unconfirmed (no 5-minute bars pulled). No entry is possible at $0 buying power; scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1532 - 2026-11-30 15:13 ET (hourly trigger; Tier C window open to 15:30; momentum window open)
+- Dedupe: last commit 20:03:38Z, trigger 20:13:09Z (~9.5 min) -> proceed. Did not re-read framework.md/strategies/ in full this cycle (rules carried from earlier cycles; disclosed).
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified; owner question still unanswered.
+- Tape (regular session, 20:13Z): SPY 732.79 (+0.6% vs 728.32), QQQ 657.88 (+1.05% vs 650.99), SMH 448.91 (+2.0% vs 440.06); drifting lower late in the session. Regime label: stable, unconfirmed (no 5-minute bars pulled). No entry is possible at $0 buying power; scans and news/politics searches skipped as moot (disclosed). Trades 0 (0 forced). Entry window closes 15:30 ET; close recap due ~20:47Z.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-11-30 15:03 ET",
+  "as_of": "2026-11-30 15:13 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1326,7 +1331,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account reads $0.00 (cause unverified); no trade possible. SPY 733.4 (+0.7%), QQQ 659.1 (+1.25%), SMH 450.7 (+2.4%), regime stable/rising, unconfirmed.",
+  "status_note": "Account reads $0.00 (cause unverified); no trade possible. SPY 732.8 (+0.6%), QQQ 657.9 (+1.05%), SMH 448.9 (+2.0%), regime stable, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-11-30",
