@@ -1333,13 +1333,24 @@ Cycle entry template (copy for each cycle):
 - Day recap 11/30 (full session, closes 16:00 ET): cycles 1493-1536 ran with no missed cycles. Trades 0 (0 forced), no skips of tradable candidates, P&L $0.00 (flat, $0 balance, nothing deployed). Scans and news searches were skipped all day as moot at $0 buying power (disclosed each cycle); a few hourly cycles also skipped the full framework re-read (disclosed). The morning gap-up (SPY +0.4-0.9%, SMH +1.8-3.1%) was never researched or sourced, so MR gate 1 would have failed regardless. Regime labels stable/rising, unconfirmed (no 5-minute bars pulled).
 - Open item for the owner: was the $398.81 withdrawn or transferred on purpose? Trading resumes only if the balance is restored and verified.
 
+### Cycle 1537 - 2026-12-01 08:27 ET (PRE-OPEN BRIEF; read-only, no orders)
+- Dedupe: last commit 2026-11-30 20:47:58Z (~16.6 h earlier); pre-open trigger fired 13:27:13Z -> proceed. 13:27Z = 08:27 ET (UTC-5).
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders; no stops to check. Cause unverified (was $398.81 at the 11/20 close); owner question still unanswered.
+- Official 11/30 closes (sip-list-exchange-close): SPY 732.92 (+0.63% vs 728.32), QQQ 658.15 (+1.1% vs 650.99), SMH 449.22 (+2.1% vs 440.06). CORRECTION: the 11/30 close recap (Cycle 1536) quoted 15:47 ET last-trade prices (SPY 734.17, QQQ 659.65, SMH 450.70), not official closes; the official figures above supersede them.
+- Pre-market tape (13:27Z, extended-hours prints vs official 11/30 close): SPY 735.86 (+0.4%), QQQ 661.97 (+0.6%), SMH 459.03 (+2.2%). Semis: NVDA 157.56 (+3.3%), AMD 440.50 (+3.0%), AMAT 341.74 (+3.1%), LRCX 203.89 (+2.9%), TSM 373.29 (+2.2%, ADR), AVGO 331.25 (+2.1%), MU 704.34 (+2.0%), INTC 60.35 (+1.9%), QCOM 172.72 (+1.2%). Megacaps soft: MSFT 484.61 (-0.5%), AAPL 352.15 (-0.5%), AMZN 255.85 (-1.1%), GOOGL 294.64 (-0.2%); META 636.08 (+0.4%), TSLA 415.66 (+0.5%). Thin pre-market prints; wide spreads possible.
+- News/politics: two WebSearch queries (premarket semis rally; futures/Fed/tariffs) returned nothing dated 12/1/2026 and no usable dated cause (results were 2025 or undated/low-quality pages). Per the news rule, NO dated cause is sourced this cycle: unverifiable = FAIL for MR gate 1 and for the momentum catalyst gate. Earnings: calendar NOT re-pulled this cycle; the 11/30 brief's exclusions (12/1 and 12/2 reporters incl. CRDO, MRVL, CRM, SNOW) are carried forward unverified.
+- Regime label: stable/rising pre-market (semis leading), unconfirmed (no intraday bars; extended-hours only). Momentum rules would be on, MR off unless a Stabilizing regime appears.
+- Watch list, mean-reversion (informational; nothing qualifies, no name is down >=3.5%; need a >=5% intraday drop in Tier A, RSI(14,d)<35, sector ETF <=-2%, sourced cause): AMZN (-1.1%), MSFT (-0.5%), AAPL (-0.5%), GOOGL (-0.2%). Weakest large caps only, none near trigger.
+- Watch list, momentum (informational; none passes today: catalyst unsourced, RVOL/relative-strength/spread unmeasured, earliest entry 10:30 ET): NVDA (+3.3%), AMD (+3.0%), AMAT (+3.1%), LRCX (+2.9%), AVGO (+2.1%). TSM and other foreign ADRs auto-fail. A pullback that holds a higher low above rising 9/20 EMA is required, not a pre-market gap.
+- Account is $0 so no entry is possible regardless; trades 0 (0 forced). No orders placed (read-only cycle).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-11-30 15:47 ET",
+  "as_of": "2026-12-01 08:27 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1354,10 +1365,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "11/30 close recap: flat overnight, 0 trades, P&L $0.00. Account reads $0.00 (cause unverified). SPY 734.2 (+0.8%), QQQ 659.7 (+1.3%), SMH 450.7 (+2.4%) at 15:47 ET.",
+  "status_note": "12/1 pre-open: account reads $0.00 (cause unverified); no trade possible. Official 11/30 closes SPY 732.92, QQQ 658.15, SMH 449.22. Pre-market SPY +0.4%, QQQ +0.6%, SMH +2.2%; no dated cause sourced; regime stable/rising, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "start_equity": null,
     "trades": 0,
     "forced": 0
