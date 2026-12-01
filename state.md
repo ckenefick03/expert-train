@@ -1464,13 +1464,18 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified; owner question still unanswered.
 - Tape (regular session, 17:33Z, vs official 11/30 closes): SPY 738.34 (+0.74%), QQQ 667.20 (+1.4%), SMH 464.06 (+3.3%). Regime label: stable/rising, unconfirmed (no 5-minute bars pulled). No entry is possible at $0 buying power; scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1562 - 2026-12-01 12:42 ET (Tier B window open 11:30-14:30; momentum window open)
+- Dedupe: last commit 17:32:52Z, trigger 17:42:22Z (~9.5 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified; owner question still unanswered.
+- Tape (regular session, 17:42Z, vs official 11/30 closes): SPY 738.62 (+0.8%), QQQ 667.98 (+1.5%), SMH 465.09 (+3.5%). Regime label: stable/rising, unconfirmed (no 5-minute bars pulled). No entry is possible at $0 buying power; scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-01 12:32 ET",
+  "as_of": "2026-12-01 12:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1485,7 +1490,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account reads $0.00 (cause unverified); no trade possible. SPY 738.3 (+0.74%), QQQ 667.2 (+1.4%), SMH 464.1 (+3.3%), regime stable/rising, unconfirmed.",
+  "status_note": "Account reads $0.00 (cause unverified); no trade possible. SPY 738.6 (+0.8%), QQQ 668.0 (+1.5%), SMH 465.1 (+3.5%), regime stable/rising, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-01",
