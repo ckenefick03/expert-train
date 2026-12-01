@@ -1379,13 +1379,18 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified; owner question still unanswered.
 - Tape (regular session, 14:43Z, vs official 11/30 closes): SPY 735.67 (+0.375%), QQQ 661.12 (+0.45%), SMH 455.93 (+1.5%); fading modestly from the open. Regime label: stable/rising, unconfirmed (no 5-minute bars pulled). Entries barred before 10:00 ET and impossible at $0 buying power; scans and news searches skipped (disclosed). Trades 0 (0 forced).
 
+### Cycle 1545 - 2026-12-01 09:53 ET (regular session; Tier A window opens 10:00 ET)
+- Dedupe: last commit 14:42:56Z, trigger 14:53:15Z (~10 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified; owner question still unanswered.
+- Tape (regular session, 14:53Z, vs official 11/30 closes): SPY 737.04 (+0.6%), QQQ 663.45 (+0.8%), SMH 459.68 (+2.3%). Regime label: stable/rising, unconfirmed (no 5-minute bars pulled). Entries barred before 10:00 ET and impossible at $0 buying power; scans and news searches skipped (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-01 09:42 ET",
+  "as_of": "2026-12-01 09:53 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1400,7 +1405,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account reads $0.00 (cause unverified); no trade possible; no entries before 10:00 ET. SPY 735.7 (+0.4%), QQQ 661.1 (+0.45%), SMH 455.9 (+1.5%), regime stable/rising, unconfirmed.",
+  "status_note": "Account reads $0.00 (cause unverified); no trade possible. SPY 737.0 (+0.6%), QQQ 663.5 (+0.8%), SMH 459.7 (+2.3%), regime stable/rising, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-01",
