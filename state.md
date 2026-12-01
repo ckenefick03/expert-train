@@ -1359,13 +1359,18 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified; owner question still unanswered.
 - Tape (extended hours, 14:03Z, vs official 11/30 closes): SPY 736.04 (+0.4%), QQQ 661.69 (+0.5%), SMH 459.00 (+2.2%). Regime label: stable/rising pre-market, unconfirmed. Entries barred before 10:00 ET and impossible at $0 buying power; scans and news searches skipped (disclosed). Trades 0 (0 forced).
 
+### Cycle 1541 - 2026-12-01 09:15 ET (hourly trigger, scheduled 14:12Z, fired 14:14:57Z; pre-market, no entries before 10:00 ET)
+- Dedupe: last commit 14:03:18Z, trigger 14:14:57Z (~11.7 min) -> proceed. Trigger fired ~3 min after its scheduled 14:12Z. Did not re-read framework.md/strategies/ in full this cycle (rules carried from earlier cycles; disclosed).
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders. Cause unverified; owner question still unanswered.
+- Tape (extended hours, 14:15Z, vs official 11/30 closes): SPY 735.06 (+0.3%), QQQ 660.96 (+0.4%), SMH 457.52 (+1.85%); slightly off the 14:03Z highs. Regime label: stable/rising pre-market, unconfirmed. Entries barred before 10:00 ET and impossible at $0 buying power; scans and news/politics searches skipped (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-01 09:03 ET",
+  "as_of": "2026-12-01 09:15 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1380,7 +1385,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account reads $0.00 (cause unverified); no trade possible; pre-market, no entries before 10:00 ET. Pre-market SPY 736.0 (+0.4%), QQQ 661.7 (+0.5%), SMH 459.0 (+2.2%), regime stable/rising, unconfirmed.",
+  "status_note": "Account reads $0.00 (cause unverified); no trade possible; pre-market, no entries before 10:00 ET. Pre-market SPY 735.1 (+0.3%), QQQ 661.0 (+0.4%), SMH 457.5 (+1.85%), regime stable/rising, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-01",
