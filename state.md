@@ -1554,6 +1554,12 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; no open orders, so nothing to flatten before the bell (account is flat). Cause unverified; owner question still unanswered.
 - Tape (regular session, 20:33Z, vs official 11/30 closes): SPY 739.43 (+0.9%), QQQ 670.45 (+1.9%), SMH 469.04 (+4.4%). Regime label: stable/rising, unconfirmed (no 5-minute bars pulled). No entries are permitted after 15:30 ET in any case; scans and news searches skipped (disclosed). Trades 0 (0 forced). Close recap due ~20:47Z.
 
+### Cycle 1580 - 2026-12-01 15:43 ET (entry window closed; flat) [written without a commit: see Tooling]
+- Dedupe: last commit 20:32:45Z, trigger 20:42:59Z (~10.2 min) -> proceed.
+- Tooling: the auto-mode classifier returned "no verdict" repeatedly on Bash and on two get_equity_orders calls (transient). The open-orders check did NOT complete this cycle (UNVERIFIED); the commit and push for this entry also did not complete, so this entry and DASHBOARD_DATA/dashboard.html are uncommitted and are carried to the next successful cycle. Mitigation for the orders gap: portfolio reads $0.00 and get_equity_positions returned no positions, and this agent has placed no orders since the 11/20 close, so an open order is very unlikely. Disclosed rather than assumed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders unverified. Cause of $0 unverified; owner question still unanswered.
+- Tape (regular session, 20:43Z, vs official 11/30 closes): SPY 739.80 (+0.9%), QQQ 670.53 (+1.9%), SMH 468.26 (+4.2%). Regime label: stable/rising, unconfirmed. No entries permitted after 15:30 ET; scans and news searches skipped (disclosed). Trades 0 (0 forced). Close recap due ~20:47Z.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
