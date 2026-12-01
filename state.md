@@ -1560,13 +1560,21 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders unverified. Cause of $0 unverified; owner question still unanswered.
 - Tape (regular session, 20:43Z, vs official 11/30 closes): SPY 739.80 (+0.9%), QQQ 670.53 (+1.9%), SMH 468.26 (+4.2%). Regime label: stable/rising, unconfirmed. No entries permitted after 15:30 ET; scans and news searches skipped (disclosed). Trades 0 (0 forced). Close recap due ~20:47Z.
 
+### Cycle 1581 - 2026-12-01 15:47 ET (CLOSE RECAP, last cycle of the day)
+- Dedupe: last commit 20:44:15Z, trigger 20:47:52Z (~3.6 min). The close-recap trigger is exempt from the 6-minute dedupe; run anyway, gap disclosed.
+- Stop checks / reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders re-checked this cycle and confirmed EMPTY, which closes the unverified item from Cycle 1580. No stops to check.
+- Overnight status: FLAT. No positions roll overnight, so there is no thesis to defend. Cause of the $0 balance still unverified (was $398.81 at the 11/20 close).
+- Tape (regular session, 20:48Z, not official closes): SPY 739.79 (+0.94% vs 732.92), QQQ 670.70 (+1.9% vs 658.15), SMH 468.30 (+4.25% vs 449.22). Official 12/1 closes to be recorded in the 12/2 pre-open brief; this recap uses last-trade prices, not official closes.
+- Day recap 12/1 (full session, closes 16:00 ET): the pre-open brief ran at 08:27 ET (Cycle 1537) and cycles 1538-1581 followed with no missed cycles. Trades 0 (0 forced), P&L $0.00 (flat, $0 balance, nothing deployed). Scans and news searches were skipped all day as moot at $0 buying power (disclosed each cycle); the pre-open brief's two news searches found no dated cause for the semiconductor gap-up (SMH +2.2% pre-market, +4.2% by afternoon), so MR gate 1 and the momentum catalyst gate would have failed regardless. A few hourly cycles skipped the full framework re-read (disclosed). Tooling: Cycle 1580 hit repeated auto-mode classifier "no verdict" errors; its open-orders check failed and its commit was delayed (committed as 35cf518 after the stop hook), now resolved. Regime labels stable/rising, unconfirmed (no 5-minute bars pulled).
+- Open item for the owner: was the $398.81 withdrawn or transferred on purpose? Trading resumes only if the balance is restored and verified.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-01 15:32 ET",
+  "as_of": "2026-12-01 15:47 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1581,7 +1589,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account reads $0.00 (cause unverified); flat, no trade possible; entry window closed 15:30 ET. SPY 739.4 (+0.9%), QQQ 670.5 (+1.9%), SMH 469.0 (+4.4%), regime stable/rising, unconfirmed.",
+  "status_note": "12/1 close recap: flat overnight, 0 trades, P&L $0.00. Account reads $0.00 (cause unverified); open orders confirmed empty. SPY 739.8 (+0.94%), QQQ 670.7 (+1.9%), SMH 468.3 (+4.25%) at 15:47 ET.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-01",
