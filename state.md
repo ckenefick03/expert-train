@@ -1568,13 +1568,24 @@ Cycle entry template (copy for each cycle):
 - Day recap 12/1 (full session, closes 16:00 ET): the pre-open brief ran at 08:27 ET (Cycle 1537) and cycles 1538-1581 followed with no missed cycles. Trades 0 (0 forced), P&L $0.00 (flat, $0 balance, nothing deployed). Scans and news searches were skipped all day as moot at $0 buying power (disclosed each cycle); the pre-open brief's two news searches found no dated cause for the semiconductor gap-up (SMH +2.2% pre-market, +4.2% by afternoon), so MR gate 1 and the momentum catalyst gate would have failed regardless. A few hourly cycles skipped the full framework re-read (disclosed). Tooling: Cycle 1580 hit repeated auto-mode classifier "no verdict" errors; its open-orders check failed and its commit was delayed (committed as 35cf518 after the stop hook), now resolved. Regime labels stable/rising, unconfirmed (no 5-minute bars pulled).
 - Open item for the owner: was the $398.81 withdrawn or transferred on purpose? Trading resumes only if the balance is restored and verified.
 
+### Cycle 1582 - 2026-12-02 08:28 ET (PRE-OPEN BRIEF; read-only, no orders)
+- Dedupe: last commit 2026-12-01 20:48:08Z (~16.7 h earlier); pre-open trigger fired 13:28:06Z -> proceed. 13:28Z = 08:28 ET (UTC-5). Did not re-read framework.md/strategies/ in full (rules carried from earlier cycles; disclosed).
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty; no stops to check. Cause unverified (was $398.81 at the 11/20 close); owner question still unanswered.
+- Official 12/1 closes (sip-list-exchange-close): SPY 739.05 (+0.84% vs 732.92), QQQ 670.01 (+1.8% vs 658.15), SMH 467.13 (+4.0% vs 449.22). CORRECTION: the 12/1 close recap (Cycle 1581) quoted 15:47 ET last-trade prices (SPY 739.79, QQQ 670.70, SMH 468.30), not official closes; the official figures above supersede them.
+- Pre-market tape (13:28Z extended-hours prints vs official 12/1 closes; thin, wide spreads possible): SPY 740.30 (+0.17%), QQQ 667.34 (-0.4%), SMH 459.66 (-1.6%). Semis giving back the 12/1 gains: NVDA 154.55 (-1.35%), AMD 452.70 (-2.4%), MU 716.70 (-2.0%), AVGO 338.35 (-1.0%), AMAT 337.85 (-2.2%), LRCX 201.82 (-2.6%), TSM 373.27 (-1.3%, ADR), INTC 60.66 (-3.0%), QCOM 169.59 (-0.6%). Larger moves: CRDO 107.15 (-8.4%), MRVL 143.90 (-6.4%), SNOW 294.90 (-1.6%), CRM 195.47 (+0.5%). Megacaps firmer: AAPL 353.95 (+0.8%), AMZN 264.00 (+0.6%), MSFT 477.82 (+0.5%), META 650.25 (+0.35%); TSLA 421.20 (-0.8%).
+- News/politics: one WebSearch returned nothing dated 12/2/2026 and no usable dated cause (results were 2024-2025, undated or from other earnings cycles). Per the news rule, NO dated cause is sourced this cycle: unverifiable = FAIL for MR gate 1 and the momentum catalyst gate. Earnings: calendar NOT re-pulled; whether CRDO, MRVL, CRM or SNOW reported after the 12/1 close is UNVERIFIED, so the -8.4% CRDO and -6.4% MRVL moves cannot be attributed to a report.
+- Regime label: Falling-leaning for semis pre-market (SMH -1.6%), index flat, unconfirmed (extended hours only, no intraday bars). Per framework §4.1 a Falling regime would switch MR and momentum off; Stabilizing would turn MR on.
+- Watch list, mean-reversion (informational; nothing qualifies, a Tier A entry needs a >=5% intraday drop, RSI(14,d)<35, sector ETF <=-2%, a sourced dated cause): CRDO (-8.4%), MRVL (-6.4%), LRCX (-2.6%), AMD (-2.4%), AMAT (-2.2%). CRDO and MRVL carry the earnings-rule risk above.
+- Watch list, momentum (informational; none passes: catalyst unsourced, RVOL/relative strength/spread unmeasured, earliest entry 10:30 ET): AAPL (+0.8%), AMZN (+0.6%), MSFT (+0.5%), META (+0.35%). Foreign ADRs (TSM) auto-fail. A held pullback with a higher low above a rising 9/20 EMA is required, not a pre-market gap.
+- Account is $0 so no entry is possible regardless; trades 0 (0 forced). No orders placed (read-only cycle).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-01 15:47 ET",
+  "as_of": "2026-12-02 08:28 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1589,10 +1600,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/1 close recap: flat overnight, 0 trades, P&L $0.00. Account reads $0.00 (cause unverified); open orders confirmed empty. SPY 739.8 (+0.94%), QQQ 670.7 (+1.9%), SMH 468.3 (+4.25%) at 15:47 ET.",
+  "status_note": "12/2 pre-open: account reads $0.00 (cause unverified); no trade possible. Official 12/1 closes SPY 739.05, QQQ 670.01, SMH 467.13. Pre-market SPY +0.17%, QQQ -0.4%, SMH -1.6%; no dated cause sourced; regime unconfirmed.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "start_equity": null,
     "trades": 0,
     "forced": 0
