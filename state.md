@@ -1635,13 +1635,18 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
 - Tape (regular session, 15:23Z, vs official 12/1 closes): SPY 738.09 (-0.13%), QQQ 663.84 (-0.9%), SMH 451.91 (-3.3%). Semis selling off; tape is turning down. Regime label: Falling for semis, unconfirmed (no 5-minute bars pulled). Per framework §4.1 a Falling regime would switch MR and momentum off. No entry is possible at $0 buying power; scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1594 - 2026-12-02 10:33 ET (Tier A window open to 11:30; momentum window open)
+- Dedupe: last commit 15:23:04Z, trigger 15:33:11Z (~10.1 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
+- Tape (regular session, 15:33Z, vs official 12/1 closes): SPY 737.46 (-0.2%), QQQ 663.75 (-0.94%), SMH 452.83 (-3.1%; last SMH print 15:33:15Z). Regime label: Falling for semis, unconfirmed (no 5-minute bars pulled). No entry is possible at $0 buying power; scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-02 10:22 ET",
+  "as_of": "2026-12-02 10:33 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1656,7 +1661,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account reads $0.00 (cause unverified); no trade possible. SPY 738.1 (-0.13%), QQQ 663.8 (-0.9%), SMH 451.9 (-3.3%), semis selling off, regime Falling for semis, unconfirmed.",
+  "status_note": "Account reads $0.00 (cause unverified); no trade possible. SPY 737.5 (-0.2%), QQQ 663.8 (-0.94%), SMH 452.8 (-3.1%), regime Falling for semis, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-02",
