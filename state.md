@@ -1795,13 +1795,20 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
 - Tape (regular session, 20:42Z, vs official 12/1 closes): SPY 740.14 (+0.15%), QQQ 668.21 (-0.3%), SMH 458.35 (-1.9%). Regime label: Falling for semis, unconfirmed (no 5-minute bars pulled). Entry window closed and buying power is $0; scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1626 - 2026-12-02 15:47 ET (CLOSE RECAP; no new entries after 15:30 ET)
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Stop checks: nothing to check, no positions. Cause of the $0 balance unverified; owner question still unanswered.
+- Tape (regular session, 20:47Z, 15:47 ET last-trade prices, NOT official closes; vs official 12/1 closes): SPY 740.18 (+0.15%), QQQ 668.25 (-0.26%), SMH 458.75 (-1.8%). Official 12/2 closes will be recorded in the 12/3 pre-open brief.
+- Overnight: NOTHING rolls overnight. The account is flat (no positions, no open orders), so there is no thesis to carry. The account will carry $0.00 into 12/3.
+- Day recap 12/2: every trigger delivered today was handled (pre-open brief Cycle 1582, regular cycles 1583-1625, this recap). Trades 0 (0 forced), skips: all entries, because buying power was $0.00 all day (scans and news searches skipped as moot, disclosed each cycle). P&L $0.00. No missed cycles among the triggers delivered; I cannot see triggers that never arrived. Tape: SPY/QQQ roughly flat to slightly lower, SMH -1.8% (semis gave back part of the 11/27-12/1 rally); no dated cause was sourced (no news searches run), regime label Falling for semis, unconfirmed (no 5-minute bars pulled).
+- Open item: was the $398.81 balance (last seen at the 11/20 close) withdrawn or transferred on purpose? Trading resumes only if the balance is restored and verified.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-02 15:43 ET",
+  "as_of": "2026-12-02 15:47 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1816,7 +1823,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still reads $0.00 (cause unverified); no trade possible, entry window closed. SPY 740.1 (+0.15%), QQQ 668.2 (-0.3%), SMH 458.4 (-1.9%); regime Falling for semis, unconfirmed.",
+  "status_note": "12/2 close recap: flat, nothing rolls overnight. 0 trades, P&L $0.00. Account still reads $0.00 (cause unverified). 15:47 ET last trades SPY 740.2, QQQ 668.3, SMH 458.7 (not official closes).",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-02",
