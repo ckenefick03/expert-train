@@ -1610,13 +1610,18 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
 - Tape (regular session, 14:33Z, vs official 12/1 closes): SPY 739.14 (+0.01%), QQQ 667.26 (-0.4%), SMH 460.45 (-1.4%). Regime label: semis soft, index flat, unconfirmed (no 5-minute bars pulled). Entries barred before 10:00 ET and impossible at $0 buying power; scans and news searches skipped (disclosed). Trades 0 (0 forced).
 
+### Cycle 1589 - 2026-12-02 09:42 ET (regular session; no entries before 10:00 ET)
+- Dedupe: last commit 14:33:13Z, trigger 14:42:41Z (~9.5 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
+- Tape (regular session, 14:43Z, vs official 12/1 closes): SPY 738.22 (-0.1%), QQQ 664.31 (-0.85%), SMH 455.87 (-2.4%; last SMH print 14:42:44Z). Tech/semis weakening after the open. Regime label: Falling-leaning for semis, unconfirmed (no 5-minute bars pulled). Entries barred before 10:00 ET and impossible at $0 buying power; scans and news searches skipped (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-02 09:33 ET",
+  "as_of": "2026-12-02 09:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1631,7 +1636,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account reads $0.00 (cause unverified); no trade possible; no entries before 10:00 ET. SPY 739.1 (flat), QQQ 667.3 (-0.4%), SMH 460.4 (-1.4%), regime unconfirmed.",
+  "status_note": "Account reads $0.00 (cause unverified); no trade possible; no entries before 10:00 ET. SPY 738.2 (-0.1%), QQQ 664.3 (-0.85%), SMH 455.9 (-2.4%), semis weakening, regime unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-02",
