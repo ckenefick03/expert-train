@@ -2069,13 +2069,20 @@ Cycle entry template (copy for each cycle):
 - Regime: mixed, semis strong; unconfirmed.
 - Entries are closed after 15:30 ET and buying power is $0, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1671 - 2026-12-03 15:47 ET (LAST cycle of the day; close recap; exempt from dedupe)
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Stop checks: nothing to check, no positions. Cause unverified; owner question on the $398.81 unanswered.
+- Overnight: NOTHING rolls overnight. The account is flat, so there is no thesis to defend. No new entries after 15:30 ET.
+- Tape at 15:47 ET vs official 12/2 closes (these are last trades, not official closes): SPY 738.47 (-0.05%), QQQ 671.23 (+0.75%), SMH 466.95 (+2.53%), NVDA 149.93 (-1.18%), AMD 489.44 (+6.92%), MU 756.27 (+5.11%), MSFT 466.84 (-2.03%), META 629.89 (-2.54%), XLF 56.57 (-1.13%). Official 12/3 closes get recorded in the 12/4 pre-open brief.
+- Day recap 12/3: pre-open brief (Cycle 1627) plus regular 10-minute cycles 1628-1670 and this recap. Every delivered trigger was handled; one ran about 2 min after its schedule (12:04 ET) and is logged. Trades 0 (0 forced). P&L $0.00. Scanner, RSI and EMA pulls were skipped all day because buying power was $0 (disclosed). News searches (hourly) found nothing dated 12/3 and no cause was sourced for the semis rally (AMD, MU, MRVL, LRCX, AMAT about +4% to +7%) or the megacap and financials weakness (META, MSFT, XLF about -1% to -3%). Gates would have failed on that alone.
+- Open item: the $0.00 balance (was $398.81 at the 11/20 close) is unexplained. Trading resumes only if the balance is restored and verified. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-03 15:43 ET",
+  "as_of": "2026-12-03 15:47 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2090,7 +2097,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 15:43 ET: SPY +0.01%, QQQ +0.87%, SMH +2.61% vs 12/2 closes; entry window closed; regime mixed, unconfirmed.",
+  "status_note": "Day closed flat, 0 trades, P&L $0.00. Account still $0.00 (cause unverified). 15:47 ET: SPY -0.05%, QQQ +0.75%, SMH +2.53% vs 12/2 closes (last trades, not official closes).",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-03",
