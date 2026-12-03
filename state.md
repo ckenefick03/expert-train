@@ -1885,13 +1885,18 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
 - Tape (regular session, 15:53Z, vs official 12/2 closes SPY 738.86, QQQ 666.26, SMH 455.42): SPY 736.03 (-0.38%), QQQ 669.56 (+0.50%), SMH 465.17 (+2.14%). SMH made another session high (10:43: +1.66%), with QQQ firm and SPY still below yesterday's close; leadership is semis and tech, not the broad index. Regime label: leaning rising for tech/semis, unconfirmed (no 5-minute bars pulled). No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1642 - 2026-12-03 11:03 ET (Tier A window open to 11:30; momentum window open)
+- Dedupe: last commit 15:53:30Z, trigger 16:03:09Z (~9.7 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
+- Tape (regular session, 16:03Z, vs official 12/2 closes SPY 738.86, QQQ 666.26, SMH 455.42): SPY 738.63 (-0.03%), QQQ 673.67 (+1.11%), SMH 472.31 (+3.71%). A sharp rally in the last 10 minutes (10:53: SPY -0.38%, QQQ +0.50%, SMH +2.14%); SPY has erased the gap, and SMH is +3.7% after yesterday's -2.5%. A fast intraday reversal this size is unverified: I pulled no 5-minute bars and ran no news search, so I do not know the cause. Regime label: Rising for tech/semis, unconfirmed. No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-03 10:53 ET",
+  "as_of": "2026-12-03 11:03 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1906,7 +1911,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Vs official 12/2 closes: SPY 736.0 (-0.38%), QQQ 669.6 (+0.50%), SMH 465.2 (+2.14%), semis/tech leading; regime unconfirmed.",
+  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Vs official 12/2 closes: SPY 738.6 (-0.03%), QQQ 673.7 (+1.11%), SMH 472.3 (+3.71%), sharp rally, cause not checked; regime rising for tech/semis, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-03",
