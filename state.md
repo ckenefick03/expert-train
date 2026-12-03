@@ -1954,6 +1954,14 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
 - Tape (regular session, 18:03Z, vs official 12/2 closes SPY 738.86, QQQ 666.26, SMH 455.42): SPY 739.92 (+0.14%), QQQ 673.83 (+1.14%), SMH 469.47 (+3.09%). SMH eased back from the 12:53 high (+3.52%); SPY and QQQ are flat. Regime label: Rising, unconfirmed (no 5-minute bars pulled). No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1655 - 2026-12-03 13:13 ET (hourly full cycle; Tier B window open; momentum window open)
+- Dedupe: last commit 18:03:15Z, trigger fired 18:12:22Z, about 9.1 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; the owner question on the $398.81 is still unanswered.
+- Tape vs official 12/2 closes (18:12Z): SPY 739.59 (+0.10%), QQQ 673.00 (+1.01%), SMH 467.88 (+2.74%), NVDA 150.25 (-0.97%), AMD 486.12 (+6.20%), MU 764.80 (+6.29%), AVGO 343.36 (+0.88%), MRVL 162.38 (+5.49%), LRCX 210.61 (+5.78%), AMAT 345.01 (+4.16%), MSFT 468.19 (-1.75%), META 631.70 (-2.26%), AMZN 260.33 (-0.82%), AAPL 346.05 (-1.40%), GOOGL 290.96 (-0.23%), XLF 56.53 (-1.20%).
+- News search (one, standard mode): returned only undated or older articles (other dates in 2025 and 2026), nothing dated 12/3. No cause sourced for the semiconductor rally or the megacap and financials weakness. Under the news rule that is FAIL, and I make no claim.
+- Regime: rising, driven by semis; megacaps and financials weak; unconfirmed.
+- Gate check: buying power $0, so no entry is possible. MR gate 1 and the momentum catalyst gate would also FAIL on the lack of a sourced cause. Scanner, RSI and EMA pulls skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
