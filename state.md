@@ -1802,13 +1802,26 @@ Cycle entry template (copy for each cycle):
 - Day recap 12/2: every trigger delivered today was handled (pre-open brief Cycle 1582, regular cycles 1583-1625, this recap). Trades 0 (0 forced), skips: all entries, because buying power was $0.00 all day (scans and news searches skipped as moot, disclosed each cycle). P&L $0.00. No missed cycles among the triggers delivered; I cannot see triggers that never arrived. Tape: SPY/QQQ roughly flat to slightly lower, SMH -1.8% (semis gave back part of the 11/27-12/1 rally); no dated cause was sourced (no news searches run), regime label Falling for semis, unconfirmed (no 5-minute bars pulled).
 - Open item: was the $398.81 balance (last seen at the 11/20 close) withdrawn or transferred on purpose? Trading resumes only if the balance is restored and verified.
 
+### Cycle 1627 - 2026-12-03 08:28 ET (PRE-OPEN BRIEF, read-only, no orders)
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Stop-check: no held names. Cause of the $0 balance unverified; owner question (was the $398.81 withdrawn or transferred on purpose?) still unanswered. No trade is possible.
+- Correction to the 12/2 close recap (Cycle 1626): it quoted 15:47 ET last trades, not closes. Official 12/2 closes: SPY 738.86 (-0.03% on the day, vs 740.18 at 15:47), QQQ 666.26 (-0.56%, vs 668.25), SMH 455.42 (-2.51%, vs 458.75; the SMH close is from source "xignite", not the SIP list close). The 12/2 session therefore ended weaker than the recap implied, with a late-afternoon fade.
+- Tape, pre-market (extended-hours last trades ~13:28Z, vs official 12/2 closes): SPY 731.75 (-0.96%), QQQ 660.28 (-0.90%), SMH 451.50 (-0.86%), XLK 163.20 (-0.53%), XLF 56.02 (-2.08%), XLE 62.80 (-1.32%). Broad risk-off gap; financials the weakest sector ETF. Pre-market liquidity is thin, so these are indicative only.
+- Pre-market movers in names I quoted (not a full-universe scan; I quoted 20 names and ran no scanner): NVDA 147.37 (-2.87%), META 632.60 (-2.12%), AMZN 257.08 (-2.05%), MSFT 467.18 (-1.96%), TSLA 418.05 (-1.54%), GOOGL 287.82 (-1.31%), AVGO 336.69 (-1.08%), MRVL 152.60 (-0.86%), AAPL 348.44 (-0.72%), CRDO 112.24 (-0.69%), LRCX 198.67 (-0.22%), AMAT 331.23 (0.00%), AMD 457.94 (+0.04%), MU 730.80 (+1.57%).
+- News (two standard searches this cycle): neither returned any coverage dated 12/2 or 12/3, only older items (for example a MarketWatch piece dated 11/20 about a record weekly chip-stock selloff, and undated or other-month futures stories). I found no sourced, dated cause for the 12/3 pre-market gap, the XLF weakness or the semiconductor weakness, and I make no claim about one. Under the news rule the MR gate 1 (external dated cause) and the momentum catalyst gate would FAIL for any name today.
+- Earnings (get_earnings_calendar, high-market-cap, 12/3-12/6): reported 12/3 am: CM, HRL, TD, DG, KR, PVH, RY, BF.B; reporting 12/3 pm: ULTA, VEEV, S, GWRE, WLTH, PATH, DOCU, COO, PD, IOT, TTAN, IDT, AGX. None of the watch names below appear in that window. The ones reporting after the close are excluded from entry under the 2-trading-day earnings rule.
+- Regime label: Falling (pre-market, unconfirmed). Under framework §4.1 mean-reversion and momentum are both OFF until the tape stabilizes after the open; the first 30-60 minutes are off-limits regardless.
+- Watch lists (informational only; buying power is $0 so no entry is possible, and nothing here passed any gate):
+  - Mean-reversion (largest pre-market drops among names I quoted; none meets the 3.5%/5% intraday-drop threshold yet): NVDA, META, AMZN, MSFT, MRVL. Each would still need a sourced dated cause, a neutral-or-better fundamental datapoint, a named upside anchor of at least 2R and no multi-week downtrend.
+  - Momentum (relative strength in a down tape): MU (+1.57%), AMD (+0.04%), AMAT (0.00%), LRCX (-0.22%). Each would still need relative strength of at least 2 points over peers and SPY, RVOL of at least 1.3, a cited catalyst and a held pullback with a higher low; none is confirmed.
+- Trades 0 (0 forced). Entries would start no earlier than 10:00 ET (mean-reversion) and 10:30 ET (momentum), and only if the balance is restored and verified.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-02 15:47 ET",
+  "as_of": "2026-12-03 08:28 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1823,10 +1836,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/2 close recap: flat, nothing rolls overnight. 0 trades, P&L $0.00. Account still reads $0.00 (cause unverified). 15:47 ET last trades SPY 740.2, QQQ 668.3, SMH 458.7 (not official closes).",
+  "status_note": "12/3 pre-open: account still reads $0.00 (cause unverified); no trade possible. Pre-market vs official 12/2 closes: SPY 731.8 (-0.96%), QQQ 660.3 (-0.90%), SMH 451.5 (-0.86%), XLF -2.1%. No sourced dated cause found; regime Falling, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "start_equity": null,
     "trades": 0,
     "forced": 0
