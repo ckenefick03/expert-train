@@ -1907,13 +1907,18 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
 - Tape (regular session, 16:33Z, vs official 12/2 closes SPY 738.86, QQQ 666.26, SMH 455.42): SPY 738.41 (-0.06%), QQQ 672.59 (+0.95%), SMH 469.50 (+3.09%). Steady (11:23: SPY -0.02%, QQQ +1.01%, SMH +3.14%); the semis lead is holding. Regime label: Rising for semis, unconfirmed (no 5-minute bars pulled). No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1646 - 2026-12-03 11:43 ET (Tier B window open; momentum window open)
+- Dedupe: last commit 16:33:34Z, trigger 16:42:28Z (~8.9 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
+- Tape (regular session, 16:42Z, vs official 12/2 closes SPY 738.86, QQQ 666.26, SMH 455.42): SPY 739.23 (+0.05%), QQQ 673.60 (+1.10%), SMH 471.29 (+3.48%). SPY is now green for the first time today (11:33: SPY -0.06%, QQQ +0.95%, SMH +3.09%). Regime label: Rising, unconfirmed (no 5-minute bars pulled). No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-03 11:33 ET",
+  "as_of": "2026-12-03 11:43 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1928,7 +1933,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Vs official 12/2 closes: SPY 738.4 (-0.06%), QQQ 672.6 (+0.95%), SMH 469.5 (+3.09%), steady; regime rising for semis, unconfirmed.",
+  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Vs official 12/2 closes: SPY 739.2 (+0.05%), QQQ 673.6 (+1.10%), SMH 471.3 (+3.48%), SPY green for the first time today; regime rising, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-03",
