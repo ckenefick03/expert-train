@@ -1897,13 +1897,18 @@ Cycle entry template (copy for each cycle):
 - News (one standard search): found nothing dated 12/3; results were older items from other dates, so I make no claim about the cause of today's rotation. Under the news rule, mean-reversion gate 1 and the momentum catalyst gate would FAIL for every name.
 - Gate check in writing, on quotes only (no scanner run, no RSI or EMA data pulled, disclosed): Momentum, AMD and MU: +6.6% and +6.9% intraday with no sourced catalyst and no held pullback/retest or higher low on file, so FAIL. Mean-reversion, MSFT, META, AMZN: drops of 2.2%, 1.7% and 1.2% are below the 3.5% Tier B and 5% Tier A thresholds and no external dated cause is sourced, so FAIL. Nothing passes. Independently, buying power is $0.00, so no entry is possible. Trades 0 (0 forced).
 
+### Cycle 1644 - 2026-12-03 11:23 ET (Tier A window open to 11:30; momentum window open)
+- Dedupe: last commit 16:13:12Z, trigger 16:23:17Z (~10.1 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
+- Tape (regular session, 16:23Z, vs official 12/2 closes SPY 738.86, QQQ 666.26, SMH 455.42): SPY 738.71 (-0.02%), QQQ 672.99 (+1.01%), SMH 469.70 (+3.14%). Little changed from 11:13 (SPY -0.10%, QQQ +0.98%, SMH +3.22%): the rotation into semis is holding. Regime label: Rising for semis, unconfirmed (no 5-minute bars pulled). Heavier news and scans were done at 11:13 (Cycle 1643) and found no candidate passing the gates; today there is no sourced cause. No entry is possible at $0 buying power, so scans are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-03 11:13 ET",
+  "as_of": "2026-12-03 11:23 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1918,7 +1923,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Vs official 12/2 closes: SPY 738.2 (-0.10%), QQQ 672.8 (+0.98%), SMH 470.1 (+3.22%); rotation into semis (MU +6.9%, AMD +6.6%), out of MSFT/META/AMZN. No sourced cause; no candidate passes gates.",
+  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Vs official 12/2 closes: SPY 738.7 (-0.02%), QQQ 673.0 (+1.01%), SMH 469.7 (+3.14%), semis rotation holding; regime rising for semis, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-03",
