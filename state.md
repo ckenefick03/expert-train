@@ -1835,13 +1835,18 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
 - Tape (extended-hours last trades ~14:13Z, vs official 12/2 closes): SPY 734.35 (-0.61%), QQQ 663.97 (-0.34%), SMH 454.09 (-0.29%). Gap still narrowing (09:03: SPY -0.67%, QQQ -0.47%, SMH -0.32%). Regime label: Falling (pre-market), unconfirmed; thin pre-market data, the regular-session open decides. Entry windows closed until 10:00 ET and buying power is $0; scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1632 - 2026-12-03 09:23 ET (pre-market; entries not allowed before 10:00 ET)
+- Dedupe: last commit 14:13:24Z, trigger 14:22:38Z (~9.2 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
+- Tape (extended-hours last trades ~14:22Z, vs official 12/2 closes): SPY 733.35 (-0.75%), QQQ 662.84 (-0.51%), SMH 453.52 (-0.42%). The gap widened again after narrowing (09:13: SPY -0.61%, QQQ -0.34%, SMH -0.29%), so the pre-market trend is unsettled. Regime label: Falling (pre-market), unconfirmed; thin pre-market data. Entry windows closed until 10:00 ET and buying power is $0; scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-03 09:13 ET",
+  "as_of": "2026-12-03 09:23 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1856,7 +1861,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Pre-market vs official 12/2 closes: SPY 734.4 (-0.61%), QQQ 664.0 (-0.34%), SMH 454.1 (-0.29%), gap narrowing; regime Falling, unconfirmed.",
+  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Pre-market vs official 12/2 closes: SPY 733.4 (-0.75%), QQQ 662.8 (-0.51%), SMH 453.5 (-0.42%), gap widened again; regime Falling, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-03",
