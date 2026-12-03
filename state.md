@@ -1815,13 +1815,18 @@ Cycle entry template (copy for each cycle):
   - Momentum (relative strength in a down tape): MU (+1.57%), AMD (+0.04%), AMAT (0.00%), LRCX (-0.22%). Each would still need relative strength of at least 2 points over peers and SPY, RVOL of at least 1.3, a cited catalyst and a held pullback with a higher low; none is confirmed.
 - Trades 0 (0 forced). Entries would start no earlier than 10:00 ET (mean-reversion) and 10:30 ET (momentum), and only if the balance is restored and verified.
 
+### Cycle 1628 - 2026-12-03 08:43 ET (pre-market; entries not allowed before 10:00 ET)
+- Dedupe: last commit 13:29:09Z, trigger 13:42:43Z (~13.6 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
+- Tape (extended-hours last trades ~13:42Z, vs official 12/2 closes SPY 738.86, QQQ 666.26, SMH 455.42): SPY 732.32 (-0.88%), QQQ 661.10 (-0.78%), SMH 452.74 (-0.59%). Slightly less negative than the 08:28 brief (SPY 731.75, QQQ 660.28, SMH 451.50). Regime label: Falling (pre-market), unconfirmed. Pre-market data is thin and indicative only. Entry windows closed until 10:00 ET and buying power is $0; scans and news searches skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-03 08:28 ET",
+  "as_of": "2026-12-03 08:43 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1836,7 +1841,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/3 pre-open: account still reads $0.00 (cause unverified); no trade possible. Pre-market vs official 12/2 closes: SPY 731.8 (-0.96%), QQQ 660.3 (-0.90%), SMH 451.5 (-0.86%), XLF -2.1%. No sourced dated cause found; regime Falling, unconfirmed.",
+  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Pre-market vs official 12/2 closes: SPY 732.3 (-0.88%), QQQ 661.1 (-0.78%), SMH 452.7 (-0.59%); regime Falling, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-03",
