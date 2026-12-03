@@ -2048,13 +2048,20 @@ Cycle entry template (copy for each cycle):
 - Regime: mixed, semis strong into the late session; unconfirmed.
 - Gate check: buying power $0, so no entry is possible. MR gate 1 and the momentum catalyst gate would also FAIL on the lack of a sourced cause. Scanner, RSI and EMA pulls skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1668 - 2026-12-03 15:23 ET (Tier C window open; momentum window open; entries end 15:30)
+- Dedupe: last commit 20:13:25Z, trigger fired 20:22:26Z, about 9.0 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape vs official 12/2 closes (20:22Z): SPY 738.54 (-0.04%), QQQ 671.87 (+0.84%), SMH 467.91 (+2.74%), NVDA 149.59 (-1.41%), AMD 490.42 (+7.14%), MU 763.23 (+6.08%), MSFT 467.27 (-1.95%), META 628.98 (-2.68%), XLF 56.49 (-1.27%).
+- Regime: mixed, semis strong; unconfirmed.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-03 15:13 ET",
+  "as_of": "2026-12-03 15:23 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2069,7 +2076,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 15:13 ET: SPY -0.04%, QQQ +0.88%, SMH +2.72% vs 12/2 closes; regime mixed, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 15:23 ET: SPY -0.04%, QQQ +0.84%, SMH +2.74% vs 12/2 closes; regime mixed, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-03",
