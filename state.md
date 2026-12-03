@@ -2062,13 +2062,20 @@ Cycle entry template (copy for each cycle):
 - Regime: mixed, semis strong; unconfirmed.
 - Entries are closed after 15:30 ET and buying power is $0, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1670 - 2026-12-03 15:43 ET (entry window closed; flat before the bell)
+- Dedupe: last commit 20:32:42Z, trigger fired 20:42:28Z, about 9.8 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty (nothing to flatten). Cause unverified; owner question on the $398.81 unanswered.
+- Tape vs official 12/2 closes (20:42Z): SPY 738.92 (+0.01%), QQQ 672.01 (+0.87%), SMH 467.30 (+2.61%), NVDA 149.75 (-1.30%), AMD 490.80 (+7.22%), MU 759.03 (+5.49%), MSFT 467.22 (-1.96%), META 630.34 (-2.47%), XLF 56.59 (-1.10%).
+- Regime: mixed, semis strong; unconfirmed.
+- Entries are closed after 15:30 ET and buying power is $0, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-03 15:33 ET",
+  "as_of": "2026-12-03 15:43 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2083,7 +2090,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 15:33 ET: SPY -0.01%, QQQ +0.91%, SMH +2.77% vs 12/2 closes; entry window closed; regime mixed, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 15:43 ET: SPY +0.01%, QQQ +0.87%, SMH +2.61% vs 12/2 closes; entry window closed; regime mixed, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-03",
