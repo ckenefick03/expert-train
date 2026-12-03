@@ -1962,13 +1962,20 @@ Cycle entry template (copy for each cycle):
 - Regime: rising, driven by semis; megacaps and financials weak; unconfirmed.
 - Gate check: buying power $0, so no entry is possible. MR gate 1 and the momentum catalyst gate would also FAIL on the lack of a sourced cause. Scanner, RSI and EMA pulls skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1656 - 2026-12-03 13:24 ET (Tier B window open; momentum window open)
+- Dedupe: last commit 18:13:43Z, trigger fired 18:23:07Z, about 9.4 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape vs official 12/2 closes (18:23Z): SPY 738.38 (-0.07%), QQQ 672.02 (+0.86%), SMH 466.51 (+2.43%), NVDA 149.69 (-1.34%), AMD 485.12 (+5.98%), MU 762.33 (+5.95%), MSFT 467.61 (-1.88%), META 630.36 (-2.46%), XLF 56.40 (-1.42%).
+- Regime: rising on semis, megacaps and financials weak; unconfirmed.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-03 13:03 ET",
+  "as_of": "2026-12-03 13:24 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1983,7 +1990,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Vs official 12/2 closes: SPY 739.9 (+0.14%), QQQ 673.8 (+1.14%), SMH 469.5 (+3.09%), SMH off its 12:53 high; regime rising, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 13:24 ET: SPY -0.07%, QQQ +0.86%, SMH +2.43% vs 12/2 closes; regime rising, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-03",
