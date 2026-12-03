@@ -1922,13 +1922,20 @@ Cycle entry template (copy for each cycle):
 - Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Cause unverified; owner question still unanswered.
 - Tape (regular session, 17:04Z, vs official 12/2 closes SPY 738.86, QQQ 666.26, SMH 455.42): SPY 738.98 (+0.02%), QQQ 673.18 (+1.04%), SMH 469.65 (+3.13%). Flat to slightly softer than 11:53 (SPY +0.03%, QQQ +1.09%, SMH +3.42%). Regime label: Rising, unconfirmed (no 5-minute bars pulled). No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1649 - 2026-12-03 12:13 ET (hourly full cycle; Tier B window open; momentum window open)
+- Dedupe: last commit 17:04:30Z, trigger 17:12:35Z (~8.1 min) -> proceed.
+- Reconcile: account 771144490 STILL reads $0.00 (total value, cash, buying power); no positions; open orders empty. Stop checks: no held names. Cause unverified; owner question still unanswered.
+- Tape (regular session, 17:12Z, vs official 12/2 closes): SPY 739.14 (+0.04%), QQQ 672.93 (+1.00%), SMH 468.96 (+2.97%). Semis and equipment: MU 765.74 (+6.43%), AMD 486.82 (+6.35%), LRCX 211.44 (+6.19%), MRVL 163.08 (+5.95%), AMAT 345.42 (+4.28%), CRDO 114.92 (+1.68%), AVGO 342.78 (+0.71%), NVDA 150.86 (-0.57%). Laggards: META 632.17 (-2.19%), MSFT 469.23 (-1.54%), XLF 56.54 (-1.18%), AMZN 259.56 (-1.11%). Same rotation as 11:13 (into semis and equipment, out of megacap platforms and financials), broadening to equipment names. Regime label: Rising for semis, unconfirmed (no 5-minute bars pulled).
+- News (one standard search): no item dated 12/3; results were older or other-session stories that conflict with each other, so I make no claim about the cause of today's rotation. Under the news rule, mean-reversion gate 1 and the momentum catalyst gate FAIL for every name.
+- Gate check in writing, on quotes only (no scanner run; no RSI or EMA data pulled; disclosed): Momentum, MU, AMD, LRCX, MRVL, AMAT: +4.3% to +6.4% intraday with no sourced catalyst and no held pullback/retest on file, so FAIL. Mean-reversion, META, MSFT, AMZN: drops of 2.2%, 1.5% and 1.1% are below the 3.5% Tier B threshold and no dated cause is sourced, so FAIL. Nothing passes. Independently, buying power is $0.00, so no entry is possible. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-03 12:04 ET",
+  "as_of": "2026-12-03 12:13 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -1943,7 +1950,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Vs official 12/2 closes: SPY 739.0 (+0.02%), QQQ 673.2 (+1.04%), SMH 469.7 (+3.13%), flat to softer vs 11:53; regime rising, unconfirmed.",
+  "status_note": "Account still reads $0.00 (cause unverified); no trade possible. Vs official 12/2 closes: SPY 739.1 (+0.04%), QQQ 672.9 (+1.00%), SMH 469.0 (+2.97%); semis/equipment lead (MU +6.4%, AMD +6.4%, LRCX +6.2%), META -2.2%. No sourced cause; no candidate passes gates.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-03",
