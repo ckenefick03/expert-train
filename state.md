@@ -2301,13 +2301,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling, with a small higher low after the 13:02 ET low; Stabilizing unconfirmed.
 - No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1703 - 2026-12-04 13:43 ET (Tier B window open; momentum window open)
+- Dedupe: last commit 18:32:52Z, trigger fired 18:43:05Z, about 10.2 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape (18:43Z) vs official 12/3 closes: SPY 729.12 (-1.36%), QQQ 656.57 (-2.32%), SMH 446.17 (-4.90%), NVDA 139.34 (-7.46%), AMD 451.11 (-8.02%), MU 733.41 (-3.64%), MSFT 448.63 (-3.95%), META 628.16 (+0.10%), XLF 56.42 (-0.33%). Flat versus 13:32 ET.
+- Regime: Falling and range-bound near the lows; Stabilizing unconfirmed.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 13:32 ET",
+  "as_of": "2026-12-04 13:43 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2322,7 +2329,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 13:32 ET: SPY -1.33%, QQQ -2.28%, SMH -4.87% vs official 12/3 closes; regime falling, small bounce unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 13:43 ET: SPY -1.36%, QQQ -2.32%, SMH -4.90% vs official 12/3 closes; regime falling, range-bound.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
