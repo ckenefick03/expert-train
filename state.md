@@ -2136,13 +2136,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling; semis still near their opening lows, no stabilization yet.
 - Entries are closed before 10:00 ET and buying power is $0, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1680 - 2026-12-04 09:53 ET (regular session; no entries before 10:00 ET)
+- Dedupe: last commit 14:42:58Z, trigger fired 14:52:51Z, about 9.9 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape (14:53Z) vs official 12/3 closes: SPY 732.72 (-0.87%), QQQ 659.39 (-1.90%), SMH 444.69 (-5.22%), NVDA 139.74 (-7.19%), AMD 446.51 (-8.96%), MU 716.46 (-5.87%), MSFT 456.43 (-2.29%), META 637.98 (+1.67%), XLF 56.85 (+0.43%). New lows for SPY and QQQ since the open.
+- Regime: Falling and still making lows; no stabilization.
+- Entries are closed before 10:00 ET and buying power is $0, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 09:43 ET",
+  "as_of": "2026-12-04 09:53 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2157,7 +2164,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 09:43 ET: SPY -0.63%, QQQ -1.49%, SMH -4.84% vs official 12/3 closes; regime falling.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 09:53 ET: SPY -0.87%, QQQ -1.90%, SMH -5.22% vs official 12/3 closes; regime falling, still making lows.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
