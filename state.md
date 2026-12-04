@@ -2076,13 +2076,23 @@ Cycle entry template (copy for each cycle):
 - Day recap 12/3: pre-open brief (Cycle 1627) plus regular 10-minute cycles 1628-1670 and this recap. Every delivered trigger was handled; one ran about 2 min after its schedule (12:04 ET) and is logged. Trades 0 (0 forced). P&L $0.00. Scanner, RSI and EMA pulls were skipped all day because buying power was $0 (disclosed). News searches (hourly) found nothing dated 12/3 and no cause was sourced for the semis rally (AMD, MU, MRVL, LRCX, AMAT about +4% to +7%) or the megacap and financials weakness (META, MSFT, XLF about -1% to -3%). Gates would have failed on that alone.
 - Open item: the $0.00 balance (was $398.81 at the 11/20 close) is unexplained. Trading resumes only if the balance is restored and verified. Trades 0 (0 forced).
 
+### Cycle 1672 - 2026-12-04 08:28 ET (PRE-OPEN brief; read-only, no orders)
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Stop checks: nothing held. Cause unverified; owner question on the $398.81 unanswered. Trading resumes only if the balance is restored and verified.
+- Official 12/3 closes (sip-list-exchange-close for all names): SPY 739.18 (+0.04% on the day), QQQ 672.16 (+0.89%), SMH 469.17 (+3.02%), NVDA 150.57, AMD 490.43, MU 761.10, AVGO 344.08, MSFT 467.11, META 627.51, AMZN 258.78, XLF 56.60, MRVL 161.45, LRCX 210.94, AMAT 344.08. The 12/3 close recap (Cycle 1671) quoted 15:47 ET last trades, as disclosed there.
+- Pre-market at 13:27Z vs those closes: SPY 735.13 (-0.55%), QQQ 661.20 (-1.63%), SMH 448.51 (-4.40%), NVDA 144.11 (-4.29%), AMD 466.30 (-4.92%), MU 730.00 (-4.09%), AVGO 327.05 (-4.95%), MRVL 151.91 (-5.91%), LRCX 199.58 (-5.39%), AMAT 327.95 (-4.69%), MSFT 456.00 (-2.38%), AMZN 256.66 (-0.82%), META 628.05 (+0.09%), XLF 57.17 (+1.01%). Extended-hours prints are thin; treat as indicative only.
+- News (one standard search): nothing dated 12/4 came back; results were from other dates (Sept 2026, Dec 2025). No cause sourced for the pre-market semis drop, so the news rule treats it as unverifiable (FAIL) and I make no claim.
+- Earnings: none of the watch names (NVDA, AMD, MU, AVGO, MSFT, META, AMZN, MRVL, LRCX, AMAT) report 12/4-12/6 per the earnings calendar.
+- Regime: Falling pre-market (semis -4% to -6%, QQQ -1.6%); under framework 4.1 that keeps MR and momentum off until it stabilizes. Unconfirmed until the open.
+- Watch list (informational only; the account cannot trade): MR candidates if the semis gap-down stabilizes: NVDA, AMD, MU, MRVL, LRCX. Each still needs a sourced dated cause, neutral-or-better fundamentals, a named 2R anchor and a non-downtrend read. Momentum candidates (relative strength vs a weak tape): XLF names (sector +1.0% pre-market), META (flat), AMZN. None would pass the catalyst gate today without a sourced catalyst.
+- No orders placed. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-03 15:47 ET",
+  "as_of": "2026-12-04 08:28 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2097,10 +2107,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Day closed flat, 0 trades, P&L $0.00. Account still $0.00 (cause unverified). 15:47 ET: SPY -0.05%, QQQ +0.75%, SMH +2.53% vs 12/2 closes (last trades, not official closes).",
+  "status_note": "Pre-open 12/4: account still $0.00 (cause unverified), no trade. Pre-market SPY -0.55%, QQQ -1.63%, SMH -4.40% vs official 12/3 closes; regime falling, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "start_equity": null,
     "trades": 0,
     "forced": 0
