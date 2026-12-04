@@ -2143,13 +2143,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling and still making lows; no stabilization.
 - Entries are closed before 10:00 ET and buying power is $0, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1681 - 2026-12-04 10:03 ET (Tier A window opens at 10:00; momentum earliest 10:30)
+- Dedupe: last commit 14:53:08Z, trigger fired 15:02:47Z, about 9.6 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape (15:02Z) vs official 12/3 closes: SPY 732.37 (-0.92%), QQQ 658.23 (-2.07%), SMH 441.81 (-5.83%), NVDA 138.72 (-7.87%), AMD 448.50 (-8.55%), MU 715.50 (-5.99%), MSFT 457.90 (-1.97%), META 635.53 (+1.28%), XLF 56.89 (+0.52%). New lows for SPY, QQQ and SMH.
+- Regime: Falling and still making lows; under framework 4.1 MR and momentum are off even if funded.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 09:53 ET",
+  "as_of": "2026-12-04 10:03 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2164,7 +2171,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 09:53 ET: SPY -0.87%, QQQ -1.90%, SMH -5.22% vs official 12/3 closes; regime falling, still making lows.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 10:03 ET: SPY -0.92%, QQQ -2.07%, SMH -5.83% vs official 12/3 closes; regime falling, still making lows.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
