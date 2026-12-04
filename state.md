@@ -2351,13 +2351,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling and range-bound; Stabilizing unconfirmed.
 - No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1710 - 2026-12-04 14:52 ET (Tier C window open; momentum window open)
+- Dedupe: last commit 19:42:51Z, trigger fired 19:52:38Z, about 9.8 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape (19:52Z) vs official 12/3 closes: SPY 729.62 (-1.29%), QQQ 657.20 (-2.22%), SMH 446.13 (-4.91%), NVDA 139.27 (-7.50%), AMD 454.89 (-7.25%), MU 737.69 (-3.07%), MSFT 450.81 (-3.49%), META 627.09 (-0.07%), XLF 56.49 (-0.19%). Flat versus 14:42 ET.
+- Regime: Falling and range-bound; Stabilizing unconfirmed.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 14:42 ET",
+  "as_of": "2026-12-04 14:52 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2372,7 +2379,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 14:42 ET: SPY -1.28%, QQQ -2.17%, SMH -4.80% vs official 12/3 closes; regime falling, range-bound.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 14:52 ET: SPY -1.29%, QQQ -2.22%, SMH -4.91% vs official 12/3 closes; regime falling, range-bound.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
