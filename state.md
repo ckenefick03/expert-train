@@ -2337,13 +2337,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling and range-bound near the lows; Stabilizing unconfirmed.
 - No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1708 - 2026-12-04 14:32 ET (Tier C window open at 14:30; momentum window open)
+- Dedupe: last commit 19:22:40Z, trigger fired 19:32:23Z, about 9.7 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape (19:32Z) vs official 12/3 closes: SPY 729.79 (-1.27%), QQQ 657.83 (-2.13%), SMH 446.85 (-4.76%), NVDA 139.45 (-7.39%), AMD 454.87 (-7.25%), MU 739.74 (-2.81%), MSFT 450.54 (-3.54%), META 628.42 (+0.14%), XLF 56.47 (-0.24%). Gently higher over three reads (SMH 445.2, 445.7, 446.9); lows are rising but the tape is still 1% to 7% down.
+- Regime: Falling with a slow upward drift; Stabilizing still unconfirmed.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 14:22 ET",
+  "as_of": "2026-12-04 14:32 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2358,7 +2365,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 14:22 ET: SPY -1.33%, QQQ -2.23%, SMH -4.99% vs official 12/3 closes; regime falling, range-bound.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 14:32 ET: SPY -1.27%, QQQ -2.13%, SMH -4.76% vs official 12/3 closes; regime falling, slow upward drift, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
