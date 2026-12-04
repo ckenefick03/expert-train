@@ -2394,13 +2394,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling into the close; Stabilizing not supported.
 - Entries are closed after 15:30 ET and buying power is $0, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1716 - 2026-12-04 15:47 ET (LAST cycle of the day; close recap; exempt from dedupe)
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Stop checks: nothing to check, no positions. Cause unverified; owner question on the $398.81 unanswered.
+- Overnight: NOTHING rolls overnight. The account is flat, so there is no thesis to defend. No new entries after 15:30 ET.
+- Tape at 15:47 ET vs official 12/3 closes (last trades, not official closes): SPY 728.20 (-1.49%), QQQ 654.76 (-2.59%), SMH 441.28 (-5.94%), NVDA 137.91 (-8.41%), AMD 451.55 (-7.93%), MU 731.62 (-3.88%), MSFT 448.43 (-3.99%), META 625.41 (-0.34%), XLF 56.44 (-0.29%). Official 12/4 closes get recorded in the next pre-open brief.
+- Day recap 12/4: pre-open brief (Cycle 1672) plus regular 10-minute cycles 1673-1715 and this recap. Every delivered trigger was handled and none ran late. Trades 0 (0 forced). P&L $0.00. Scanner, RSI and EMA pulls were skipped all day because buying power was $0 (disclosed). Hourly news searches found nothing dated 12/4/2026, so no cause was sourced for the semiconductor-led selloff (SMH about -6%, NVDA and AMD -8%, QQQ -2.6%, MSFT -4%); gates would have failed on that alone. The regime was Falling all session, with new lows into the close.
+- Open item: the $0.00 balance (was $398.81 at the 11/20 close) is unexplained. Trading resumes only if the balance is restored and verified. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 15:42 ET",
+  "as_of": "2026-12-04 15:47 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2415,7 +2422,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 15:42 ET: SPY -1.59%, QQQ -2.74%, SMH -6.20% vs official 12/3 closes; entry window closed; regime falling.",
+  "status_note": "Day closed flat, 0 trades, P&L $0.00. Account still $0.00 (cause unverified). 15:47 ET: SPY -1.49%, QQQ -2.59%, SMH -5.94% vs official 12/3 closes (last trades, not official closes).",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
