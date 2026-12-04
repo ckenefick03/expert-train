@@ -2215,13 +2215,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling, consolidating; Stabilizing not confirmed.
 - No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1691 - 2026-12-04 11:42 ET (Tier B window open; momentum window open)
+- Dedupe: last commit 16:32:58Z, trigger fired 16:42:26Z, about 9.5 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape (16:42Z) vs official 12/3 closes: SPY 731.54 (-1.03%), QQQ 658.64 (-2.01%), SMH 444.05 (-5.36%), NVDA 138.66 (-7.90%), AMD 451.32 (-7.97%), MU 728.40 (-4.29%), MSFT 453.63 (-2.88%), META 636.92 (+1.50%), XLF 56.64 (+0.07%). Semis keep grinding up off the lows (SMH 439.3 at 11:03, 444.1 now).
+- Regime: Falling but with a rising series of lows over about 40 minutes; Stabilizing is plausible but not yet confirmed by a held retest.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 11:32 ET",
+  "as_of": "2026-12-04 11:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2236,7 +2243,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 11:32 ET: SPY -1.10%, QQQ -2.19%, SMH -5.65% vs official 12/3 closes; regime falling, consolidating.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 11:42 ET: SPY -1.03%, QQQ -2.01%, SMH -5.36% vs official 12/3 closes; regime falling, lows rising, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
