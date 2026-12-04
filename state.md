@@ -2308,13 +2308,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling and range-bound near the lows; Stabilizing unconfirmed.
 - No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1704 - 2026-12-04 13:53 ET (Tier B window open; momentum window open)
+- Dedupe: last commit 18:43:21Z, trigger fired 18:52:52Z, about 9.5 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape (18:53Z) vs official 12/3 closes: SPY 728.85 (-1.40%), QQQ 656.21 (-2.38%), SMH 445.20 (-5.11%), NVDA 139.25 (-7.51%), AMD 450.63 (-8.11%), MU 731.75 (-3.86%), MSFT 448.34 (-4.01%), META 628.19 (+0.11%), XLF 56.45 (-0.27%). Flat; MSFT at a new low.
+- Regime: Falling and range-bound near the lows; Stabilizing unconfirmed.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 13:43 ET",
+  "as_of": "2026-12-04 13:53 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2329,7 +2336,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 13:43 ET: SPY -1.36%, QQQ -2.32%, SMH -4.90% vs official 12/3 closes; regime falling, range-bound.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 13:53 ET: SPY -1.40%, QQQ -2.38%, SMH -5.11% vs official 12/3 closes; regime falling, range-bound.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
