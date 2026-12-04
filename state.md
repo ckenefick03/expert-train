@@ -2165,13 +2165,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling; no stabilization.
 - No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1684 - 2026-12-04 10:32 ET (Tier A window open; momentum window open from 10:30)
+- Dedupe: last commit 15:22:39Z, trigger fired 15:32:29Z, about 9.8 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape (15:32Z) vs official 12/3 closes: SPY 730.25 (-1.21%), QQQ 655.26 (-2.52%), SMH 438.87 (-6.46%), NVDA 137.25 (-8.85%), AMD 445.55 (-9.15%), MU 712.28 (-6.41%), MSFT 453.93 (-2.82%), META 629.17 (+0.27%), XLF 56.84 (+0.42%). Semis are flat to slightly off the 10:22 ET lows, with no confirmed turn.
+- Regime: Falling; no stabilization confirmed.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 10:22 ET",
+  "as_of": "2026-12-04 10:32 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2186,7 +2193,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 10:22 ET: SPY -1.11%, QQQ -2.42%, SMH -6.51% vs official 12/3 closes; regime falling.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 10:32 ET: SPY -1.21%, QQQ -2.52%, SMH -6.46% vs official 12/3 closes; regime falling, no stabilization confirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
