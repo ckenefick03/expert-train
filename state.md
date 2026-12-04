@@ -2172,13 +2172,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling; no stabilization confirmed.
 - No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1685 - 2026-12-04 10:42 ET (Tier A window open; momentum window open)
+- Dedupe: last commit 15:32:46Z, trigger fired 15:42:29Z, about 9.7 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape (15:42Z) vs official 12/3 closes: SPY 731.21 (-1.08%), QQQ 656.51 (-2.33%), SMH 440.78 (-6.05%), NVDA 137.50 (-8.68%), AMD 446.38 (-8.98%), MU 718.99 (-5.53%), MSFT 454.11 (-2.78%), META 632.24 (+0.75%), XLF 56.88 (+0.49%). A small bounce off the 10:32 ET lows; no confirmed higher low yet.
+- Regime: Falling; stabilizing not yet confirmed.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 10:32 ET",
+  "as_of": "2026-12-04 10:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2193,7 +2200,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 10:32 ET: SPY -1.21%, QQQ -2.52%, SMH -6.46% vs official 12/3 closes; regime falling, no stabilization confirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 10:42 ET: SPY -1.08%, QQQ -2.33%, SMH -6.05% vs official 12/3 closes; regime falling, small bounce unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
