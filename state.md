@@ -2179,13 +2179,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling; stabilizing not yet confirmed.
 - No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1686 - 2026-12-04 10:53 ET (Tier A window open; momentum window open)
+- Dedupe: last commit 15:42:46Z, trigger fired 15:53:04Z, about 10.3 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape (15:53Z) vs official 12/3 closes: SPY 730.46 (-1.18%), QQQ 655.54 (-2.46%), SMH 439.56 (-6.31%), NVDA 137.23 (-8.86%), AMD 443.74 (-9.52%), MU 714.98 (-6.05%), MSFT 451.75 (-3.29%), META 630.03 (+0.40%), XLF 56.80 (+0.34%). The 10:42 ET bounce faded; AMD and MSFT made new lows.
+- Regime: Falling; no higher low confirmed.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 10:42 ET",
+  "as_of": "2026-12-04 10:53 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2200,7 +2207,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 10:42 ET: SPY -1.08%, QQQ -2.33%, SMH -6.05% vs official 12/3 closes; regime falling, small bounce unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 10:53 ET: SPY -1.18%, QQQ -2.46%, SMH -6.31% vs official 12/3 closes; regime falling, no higher low.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
