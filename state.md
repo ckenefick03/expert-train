@@ -2315,13 +2315,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling and range-bound near the lows; Stabilizing unconfirmed.
 - No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1705 - 2026-12-04 14:03 ET (Tier B window open; momentum window open)
+- Dedupe: last commit 18:53:08Z, trigger fired 19:02:35Z, about 9.5 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Tape (19:02Z) vs official 12/3 closes: SPY 728.62 (-1.43%), QQQ 655.81 (-2.43%), SMH 444.63 (-5.23%), NVDA 139.10 (-7.62%), AMD 451.42 (-7.95%), MU 730.18 (-4.06%), MSFT 447.98 (-4.09%), META 626.77 (-0.12%), XLF 56.44 (-0.29%). Flat; MSFT at another low and META has now gone slightly negative.
+- Regime: Falling and range-bound near the lows; Stabilizing unconfirmed.
+- No entry is possible at $0 buying power, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 13:53 ET",
+  "as_of": "2026-12-04 14:03 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2336,7 +2343,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 13:53 ET: SPY -1.40%, QQQ -2.38%, SMH -5.11% vs official 12/3 closes; regime falling, range-bound.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 14:03 ET: SPY -1.43%, QQQ -2.43%, SMH -5.23% vs official 12/3 closes; regime falling, range-bound.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
