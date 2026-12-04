@@ -2086,13 +2086,20 @@ Cycle entry template (copy for each cycle):
 - Watch list (informational only; the account cannot trade): MR candidates if the semis gap-down stabilizes: NVDA, AMD, MU, MRVL, LRCX. Each still needs a sourced dated cause, neutral-or-better fundamentals, a named 2R anchor and a non-downtrend read. Momentum candidates (relative strength vs a weak tape): XLF names (sector +1.0% pre-market), META (flat), AMZN. None would pass the catalyst gate today without a sourced catalyst.
 - No orders placed. Trades 0 (0 forced).
 
+### Cycle 1673 - 2026-12-04 08:43 ET (pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 13:28:02Z, trigger fired 13:42:41Z, about 14.6 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Pre-market (13:42Z) vs official 12/3 closes: SPY 736.73 (-0.33%), QQQ 662.93 (-1.37%), SMH 450.85 (-3.91%), NVDA 144.21 (-4.22%), AMD 469.25 (-4.32%), MU 729.90 (-4.10%), MSFT 455.58 (-2.47%), META 633.10 (+0.89%), XLF 57.25 (+1.15%). The tape is off its 13:27Z lows but still weak.
+- Regime: Falling pre-market, unconfirmed until the open.
+- Entries are closed before 10:00 ET and buying power is $0, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 08:28 ET",
+  "as_of": "2026-12-04 08:43 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2107,7 +2114,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Pre-open 12/4: account still $0.00 (cause unverified), no trade. Pre-market SPY -0.55%, QQQ -1.63%, SMH -4.40% vs official 12/3 closes; regime falling, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 08:43 ET pre-market: SPY -0.33%, QQQ -1.37%, SMH -3.91% vs official 12/3 closes; regime falling, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
