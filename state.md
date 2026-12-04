@@ -2093,13 +2093,20 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling pre-market, unconfirmed until the open.
 - Entries are closed before 10:00 ET and buying power is $0, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1674 - 2026-12-04 08:53 ET (pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 13:42:58Z, trigger fired 13:52:51Z, about 9.9 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Pre-market (13:52Z) vs official 12/3 closes: SPY 737.03 (-0.29%), QQQ 662.87 (-1.38%), SMH 450.00 (-4.09%), NVDA 143.98 (-4.38%), AMD 467.50 (-4.67%), MU 725.55 (-4.67%), MSFT 456.18 (-2.34%), META 632.78 (+0.84%), XLF 57.27 (+1.18%).
+- Regime: Falling pre-market, unconfirmed until the open.
+- Entries are closed before 10:00 ET and buying power is $0, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-04 08:43 ET",
+  "as_of": "2026-12-04 08:53 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2114,7 +2121,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 08:43 ET pre-market: SPY -0.33%, QQQ -1.37%, SMH -3.91% vs official 12/3 closes; regime falling, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 08:53 ET pre-market: SPY -0.29%, QQQ -1.38%, SMH -4.09% vs official 12/3 closes; regime falling, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-04",
