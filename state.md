@@ -2627,13 +2627,22 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling, with new lows on the index ETFs. MR and momentum off per section 4.1.
 - No entry is possible at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1745 - 2026-12-07 13:12 ET (hourly full cycle; regular session; MR Tier B open, momentum window open)
+- Wording note on Cycle 1744: its dashboard status_note said "new lows of the day"; the accurate phrase is "lowest of my 10-minute reads", since the tape is sampled, not continuous. The entry body already used the narrower wording.
+- Dedupe: last commit 18:02:43Z, trigger 18:12:17Z, about 9.6 min gap, so the cycle ran.
+- Reconcile: account 771144490 STILL $0.00 (total, cash, buying power). No positions, open orders empty. Cause unverified; owner question about the $398.81 remains unanswered.
+- Tape at 13:12 ET vs official 12/4 closes: SPY -1.12%, QQQ -1.81%, SMH -4.28%, NVDA -6.42%, AMD -5.46%, MU -7.73%, MSFT +0.34%, META +4.28%, XLF -0.24%. Small bounce from the 13:02 reads, still near the lows.
+- News search (one WebSearch, standard): nothing dated 12/7/2026 came back. The results were other-dated chip selloffs (June, July, May 2026, an April 2025 item) and one undated "Monday" report mentioning a US-Iran ceasefire and oil falling. That item is rejected: it is undated and conflicts with live data (indexes opened lower today, not higher), so it cannot be tied to 12/7. No dated cause sourced, so MR gate 1 stays FAIL (unverifiable = FAIL) and no causal claim is made.
+- Regime: Falling, no confirmed stabilization. MR and momentum off per section 4.1.
+- No entry is possible at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-07 13:02 ET",
+  "as_of": "2026-12-07 13:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2648,7 +2657,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 13:02 ET: SPY -1.21%, QQQ -1.95%, SMH -4.54% vs official 12/4 closes; new lows of the day on the index ETFs, regime falling.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 13:12 ET: SPY -1.12%, QQQ -1.81%, SMH -4.28% vs official 12/4 closes; small bounce near my lows, regime falling. No dated news cause found.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-07",
