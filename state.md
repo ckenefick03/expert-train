@@ -2496,13 +2496,21 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling, with tentative stabilization (semis higher for three straight reads) not yet confirmed. MR and momentum off per section 4.1.
 - No entry is possible at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1729 - 2026-12-07 10:32 ET (regular session; MR Tier A open, momentum window open from 10:30 ET)
+- Dedupe: last commit 15:22:49Z, trigger 15:32:35Z, about 9.8 min gap, so the cycle ran.
+- Reconcile: account 771144490 STILL $0.00 (total, cash, buying power). No positions, open orders empty. Cause unverified; owner question about the $398.81 remains unanswered.
+- Tape at 10:32 ET vs official 12/4 closes: SPY -0.59%, QQQ -1.17%, SMH -3.83%, NVDA -5.78%, AMD -4.97%, MU -7.47%, MSFT +1.30%, META +3.92%, XLF +0.28%. Flat to slightly lower than 10:22; the semis bounce stalled.
+- News: no search this cycle (non-hourly); the 10:12 search found no dated cause, so the news gate stays FAIL and no causal claim is made.
+- Regime: Falling, stabilization unconfirmed. MR and momentum off per section 4.1.
+- Momentum window is now open but no entry is possible at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-07 10:22 ET",
+  "as_of": "2026-12-07 10:32 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2517,7 +2525,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 10:22 ET: SPY -0.57%, QQQ -1.11%, SMH -3.58% vs official 12/4 closes; semis edging up off lows, regime falling, stabilization unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 10:32 ET: SPY -0.59%, QQQ -1.17%, SMH -3.83% vs official 12/4 closes; semis bounce stalled, regime falling, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-07",
