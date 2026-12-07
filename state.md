@@ -2448,13 +2448,21 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling (semis weak, unconfirmed pre-market). MR and momentum off per section 4.1.
 - No entry is possible at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1723 - 2026-12-07 09:32 ET (first minutes of regular session; no entries before 10:00 ET)
+- Dedupe: last commit 14:23:22Z, trigger 14:32Z, about 9 min gap, so the cycle ran.
+- Reconcile: account 771144490 STILL $0.00 (total, cash, buying power). No positions, open orders empty. Cause unverified; owner question about the $398.81 remains unanswered.
+- Tape at 09:32 ET (regular session) vs official 12/4 closes: SPY -0.80%, QQQ -1.85%, SMH -5.15%, NVDA -8.10%, AMD -6.33%, MU -8.81%, MSFT +0.78%, META +2.40%, XLF +0.73%. Semis are sharply lower versus the pre-market reads.
+- News: no search this cycle (non-hourly); no causal claim made, so the news gate stays FAIL.
+- Regime: Falling (new lows in semis and QQQ since the open). MR and momentum off per section 4.1.
+- No entry is possible at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-07 09:22 ET",
+  "as_of": "2026-12-07 09:32 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2469,7 +2477,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 09:22 ET pre-market: SPY -0.37%, QQQ -0.98%, SMH -3.50% vs official 12/4 closes; regime falling, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 09:32 ET open: SPY -0.80%, QQQ -1.85%, SMH -5.15% vs official 12/4 closes; regime falling.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-07",
