@@ -2464,13 +2464,21 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling (stabilization not confirmed). MR and momentum off per section 4.1.
 - No entry is possible at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1725 - 2026-12-07 09:53 ET (regular session; no entries before 10:00 ET)
+- Dedupe: last commit 14:42:49Z, trigger 14:52:58Z, about 10 min gap, so the cycle ran.
+- Reconcile: account 771144490 STILL $0.00 (total, cash, buying power). No positions, open orders empty. Cause unverified; owner question about the $398.81 remains unanswered.
+- Tape at 09:53 ET vs official 12/4 closes: SPY -0.75%, QQQ -1.55%, SMH -4.94%, NVDA -7.15%, AMD -6.43%, MU -9.58%, MSFT +1.18%, META +2.58%, XLF +0.40%. The 09:42 bounce faded; semis are drifting back toward the 09:32 lows.
+- News: no search this cycle (non-hourly); no causal claim made, so the news gate stays FAIL.
+- Regime: Falling. MR and momentum off per section 4.1.
+- No entry is possible at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-07 09:42 ET",
+  "as_of": "2026-12-07 09:53 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2485,7 +2493,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 09:42 ET: SPY -0.62%, QQQ -1.30%, SMH -4.58% vs official 12/4 closes; slight bounce off the lows, regime falling, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 09:53 ET: SPY -0.75%, QQQ -1.55%, SMH -4.94% vs official 12/4 closes; early bounce faded, regime falling.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-07",
