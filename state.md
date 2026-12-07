@@ -2758,13 +2758,27 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling, with a mild late-session lift that is not confirmed.
 - No entries are allowed after 15:30 ET. Nothing is held, so nothing to flatten. Scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1761 - 2026-12-07 15:47 ET (LAST cycle of the day, close recap)
+- Dedupe: close recap is exempt; last commit 20:42:36Z anyway.
+- Stop checks: none needed, no positions. Reconcile: account 771144490 STILL $0.00 (total, cash, buying power). No positions, open orders empty. Cause unverified; owner question about the $398.81 remains unanswered.
+- Tape at 15:47 ET vs official 12/4 closes: SPY -1.03%, QQQ -1.64%, SMH -4.03%, NVDA -6.30%, AMD -5.26%, MU -7.24%, MSFT +1.89%, META +4.34%, XLF -0.24%. These are 15:47 prints, NOT official closes; the official 12/7 closes will be recorded at the 12/8 pre-open brief.
+- Overnight: NOTHING rolls overnight. The account is flat (no positions, no open orders), so there is no thesis to check and nothing to flatten.
+- Regime at the close: Falling (semis and QQQ near their lows of the day; indexes -1% to -1.6%, SMH -4%). No dated cause was ever sourced, so no causal claim is made.
+- Day recap, Mon 12/7:
+  - What ran: the pre-open brief (Cycle 1717) and every 10-minute and hourly cycle through this one (1718 to 1761); every delivered trigger was handled. Hourly news searches ran at 10:12, 11:12, 12:12, 13:12, 14:12 and 15:12 ET and found nothing dated 12/7 each time (news gate FAIL, no causal claim).
+  - Trades: 0 (0 forced). Skips: every entry window (Tier A, Tier B, Tier C, momentum) passed with no entry because buying power was $0.00, not because a gate was loosened; scans and RSI/EMA pulls were skipped as moot and disclosed each cycle.
+  - P&L: $0.00 realized and unrealized; no equity point charted (account at $0.00, cause unverified).
+  - Missed cycles: none logged for 12/7. No dedupe skips.
+  - Errors disclosed today and corrected in later entries: Cycle 1731 overstated that QQQ was at a low (corrected in 1732); Cycle 1737 used the unsupported phrase "low-volume base" (corrected in 1738); Cycle 1744 status_note said "new lows of the day" instead of "lowest of my reads" (corrected in 1745). RobinhoodMCP disconnected and reconnected three times (Cycles 1735, 1753, 1755); each time tools were reloaded before any pull.
+  - Open: was the $398.81 withdrawn or transferred on purpose? Trading resumes only if the balance is restored and verified.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-07 15:42 ET",
+  "as_of": "2026-12-07 15:47 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2779,7 +2793,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 15:42 ET: SPY -1.01%, QQQ -1.63%, SMH -4.13% vs official 12/4 closes; mild late lift, entries closed, nothing held.",
+  "status_note": "12/7 recap: 0 trades, P&L $0.00, flat overnight. Account still $0.00 (cause unverified). 15:47 ET (not official closes): SPY -1.03%, QQQ -1.64%, SMH -4.03% vs 12/4 closes; regime falling.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-07",
