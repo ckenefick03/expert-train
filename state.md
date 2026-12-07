@@ -2432,13 +2432,21 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling pre-market, unconfirmed until the open.
 - Entries are closed before 10:00 ET and buying power is $0, so scans and news searches are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1721 - 2026-12-07 09:12 ET (hourly full cycle; pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 14:03:34Z, trigger fired 14:12:26Z, about 8.9 min, so proceed.
+- Reconcile: account 771144490 STILL $0.00 (total value, cash, buying power all 0). No positions, open orders empty. Cause unverified; owner question on the $398.81 unanswered.
+- Pre-market (14:12Z) vs official 12/4 closes: SPY 725.31 (-0.38%), QQQ 647.65 (-1.03%), SMH 426.04 (-3.34%), NVDA 131.11 (-5.55%), AMD 425.75 (-5.63%), MU 687.08 (-5.50%), AVGO 308.98 (-2.58%), MRVL 145.16 (-4.44%), LRCX 190.24 (-3.19%), AMAT 312.60 (-2.80%), MSFT 453.16 (+0.70%), AMZN 255.55 (+0.40%), META 636.61 (+1.74%), XLF 56.63 (+0.31%).
+- News search (one, standard mode): no result is dated 12/7/2026. An undated Benzinga item says Broadcom fell nearly 5% premarket on a Monday ahead of its Dec 9 report, but its date is not shown and AVGO is -2.6% in the live quote, so I cannot tie it to today and I do not use it. The other hits are from December 2025 and June 2026. No cause sourced; news gate FAIL, and I make no claim. AVGO's own report (12/9 after the close) is the only dated event I could verify this cycle (via the earnings calendar).
+- Regime: Falling pre-market, unconfirmed until the open.
+- Gate check: buying power $0 and entries are closed before 10:00 ET, so no entry is possible. MR gate 1 (sourced dated cause) would also FAIL, as would the momentum catalyst gate. Scanner, RSI and EMA pulls skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-07 09:03 ET",
+  "as_of": "2026-12-07 09:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2453,7 +2461,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 09:03 ET pre-market: SPY -0.40%, QQQ -1.08%, SMH -3.42% vs official 12/4 closes; regime falling, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 09:12 ET pre-market: SPY -0.38%, QQQ -1.03%, SMH -3.34% vs official 12/4 closes; regime falling, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-07",
