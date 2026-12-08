@@ -2792,13 +2792,21 @@ Cycle entry template (copy for each cycle):
 - Regime (pre-market, unconfirmed): Stabilizing at best; the regular-session open decides.
 - No entry is possible before 10:00 ET or at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1764 - 2026-12-08 08:52 ET (pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 13:42:30Z, trigger 13:52:40Z, about 10 min gap, so the cycle ran.
+- Reconcile: account 771144490 STILL $0.00 (total, cash, buying power). No positions, open orders empty. Cause unverified; owner question about the $398.81 remains unanswered.
+- Pre-market tape at 08:52 ET vs official 12/7 closes: SPY +0.23%, QQQ +0.37%, SMH +1.21%, NVDA +0.81%, AMD +1.26%, MU +1.25%, MSFT -0.01%, META +2.18%. XLF's last extended-hours trade is stale (13:25Z, 56.43); its bid/ask is 56.31/56.42, so it is roughly +0.1% to +0.3%, not a clean read. The bounce is fading slightly versus 08:42 on every name.
+- News: no search this cycle (non-hourly); the pre-open search found no dated cause, so the news gate stays FAIL and no causal claim is made.
+- Regime (pre-market, unconfirmed): Stabilizing at best; the regular-session open decides.
+- No entry is possible before 10:00 ET or at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-08 08:42 ET",
+  "as_of": "2026-12-08 08:52 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2813,7 +2821,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 08:42 ET pre-market: SPY +0.31%, QQQ +0.51%, SMH +1.41% vs official 12/7 closes; regime unconfirmed. AVGO reports 12/9 (excluded).",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 08:52 ET pre-market: SPY +0.23%, QQQ +0.37%, SMH +1.21% vs official 12/7 closes; bounce fading slightly, regime unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-08",
