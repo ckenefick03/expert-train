@@ -3131,13 +3131,29 @@ Cycle entry template (copy for each cycle):
 - Regime: stable to rising, unconfirmed.
 - Entries closed after 15:30 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced). Close recap expected from the ~20:47Z trigger.
 
+### Cycle 1806 - 2026-12-08 15:47 ET (LAST cycle of the day; close recap; dedupe-exempt)
+- Dedupe: close-recap trigger is exempt; last commit 20:42:42Z, this run 20:47:25Z.
+- Stop checks / reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. No stops to check.
+- Overnight: NOTHING rolls overnight. The account is flat, so there is no thesis to hold or defend and no hold decision to log. Cause of the $0 balance still unverified.
+- Tape at 15:47 ET (vs official 12/7 closes; these are 15:47 prints, NOT official closes, which I will record at the 12/9 pre-open): SPY 724.91 (+0.52%), QQQ 649.96 (+0.90%), SMH 423.01 (-0.07%), NVDA 129.96 (-0.70%), AMD 418.27 (-2.43%), MU 668.94 (-1.36%), MSFT 476.65 (+3.94%), META 661.60 (+1.69%), XLF 56.41 (+0.28%).
+- No new entries (window closed 15:30 ET; buying power $0). Trades 0 (0 forced).
+
+#### Day recap - 2026-12-08
+- What ran: pre-open brief (Cycle 1762), then the 10-minute cycles 1763-1805, the hourly full cycles at the :12 triggers (one WebSearch each) and this close recap (1806). I recorded no skipped cycle in these entries.
+- Trades and skips: 0 trades, 0 forced. Every cycle was a reconcile plus a nine-name tape read only. Scans, RSI/EMA pulls and non-hourly news searches were skipped as moot because buying power was $0.00 all day (disclosed in each entry).
+- P&L: $0.00 realized and unrealized; no positions; start_equity remains null and no equity point is charted.
+- Tape: SPY, QQQ and XLF were up modestly (about +0.5%, +0.9%, +0.3% at 15:47), MSFT and META strong (+3.9% and +1.7%), and AMD, MU and NVDA weak (-2.4%, -1.4%, -0.7%). Regime read as stabilizing to rising all day, never confirmed. No name reached the 3.5% drop needed for a Tier B or C candidate among the nine I quoted (a tape read, not a scan).
+- News: every hourly search returned no dated 12/8/2026 coverage; other-dated items were rejected, so no causal claim was made and any news-based gate would have failed.
+- Watch items: AVGO reports 12/9 after the close (verified earlier), so it is excluded from candidates.
+- Open: the account has read $0.00 since the 11/20 close, when it was $398.81. Cause unverified (possible owner withdrawal or transfer, or a data fault). Question for the owner: was the $398.81 withdrawn or transferred on purpose? Trading resumes only if the balance is restored and verified.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-08 15:42 ET",
+  "as_of": "2026-12-08 15:47 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3152,7 +3168,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 15:42 ET: SPY +0.54%, QQQ +0.94%, SMH +0.06% vs official 12/7 closes (15:42 prints, not closes); MSFT +3.9%, META +1.7%, AMD -2.2%; entries closed.",
+  "status_note": "Day recap 12/8: account still $0.00 (cause unverified), 0 trades, P&L $0.00, flat overnight. 15:47 ET prints (not closes): SPY +0.52%, QQQ +0.90%, SMH -0.07% vs official 12/7 closes; regime stabilizing, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-08",
