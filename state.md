@@ -2856,13 +2856,21 @@ Cycle entry template (copy for each cycle):
 - Regime: Stabilizing, unconfirmed and wobbling (a late-morning reversal off the highs). MR would need Stabilizing confirmed; momentum is not open until 10:30 ET.
 - Tier A is open. On the nine names I quote, none is down 5% or more intraday (the weakest, AMD, is -2.42% vs the prior close) and the sector ETF SMH is not at -2%, so no Tier A candidate shows on this partial read; this is a tape read, not a scan. No entry is possible at $0 buying power in any case, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1772 - 2026-12-08 10:12 ET (hourly full cycle; regular session; MR Tier A open, momentum opens 10:30 ET)
+- Dedupe: last commit 15:02:49Z, trigger 15:12:18Z, about 9.5 min gap, so the cycle ran.
+- Reconcile: account 771144490 STILL $0.00 (total, cash, buying power). No positions, open orders empty. Cause unverified; owner question about the $398.81 remains unanswered.
+- Tape at 10:12 ET vs official 12/7 closes: SPY +0.18%, QQQ +0.47%, SMH +0.26%, NVDA +0.16%, AMD -2.10%, MU -0.82%, MSFT +2.10%, META +1.63%, XLF -0.10%. Roughly flat versus 10:02; the indexes hold modest gains, AMD and MU are weak, MSFT and META are up.
+- News search (one WebSearch, standard): nothing dated 12/8/2026 came back. The results were from late July 2026 (a Microsoft-earnings rally) and 2024. These are rejected as other-dated: MSFT does not report this week (get_earnings_calendar, 12/8 to 12/11), so the July item cannot explain today's MSFT move. No dated catalyst is sourced for MSFT, META or the AMD weakness, so the momentum catalyst gate and MR gate 1 stay FAIL (unverifiable = FAIL) and no causal claim is made.
+- Regime: Stabilizing, unconfirmed (indexes modestly up but choppy). Momentum is not open until 10:30 ET.
+- Tier A is open. None of the nine names I quote is down 5% or more intraday (AMD is -2.10%) and SMH is not at -2%, so no Tier A candidate shows on this partial tape read (not a scan). No entry is possible at $0 buying power in any case, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-08 10:02 ET",
+  "as_of": "2026-12-08 10:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2877,7 +2885,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 10:02 ET: SPY +0.20%, QQQ +0.49%, SMH +0.17% vs official 12/7 closes; gains reversed from 09:52 highs, AMD -2.42%, regime stabilizing, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 10:12 ET: SPY +0.18%, QQQ +0.47%, SMH +0.26% vs official 12/7 closes; choppy, AMD -2.10%, MSFT +2.10%, regime stabilizing, unconfirmed. No dated news cause found.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-08",
