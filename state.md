@@ -2952,13 +2952,22 @@ Cycle entry template (copy for each cycle):
 - Regime: Possibly Stabilizing: indexes have drifted up for four reads and semis are improving off their lows, but semis and financials are still below yesterday's close, so stabilization is not confirmed. MR would need Stabilizing confirmed; momentum would need a stable or rising regime plus a cited catalyst (none sourced).
 - Tier B is open. Nothing in the nine names I quote is down 3.5% or more versus the prior close (the weakest, AMD, is -2.41%), so no Tier B candidate shows on this partial tape read (not a scan). No entry is possible at $0 buying power in any case, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1784 - 2026-12-08 12:12 ET (hourly full cycle; regular session; MR Tier B open, momentum window open)
+- Correction to Cycle 1783: it said SPY and QQQ were at their best "since the 09:52 highs". That holds for QQQ (647.35 vs 647.34 at 10:32) but not for SPY (722.60 at 12:02 vs 722.81 at 10:22). No decision depended on it.
+- Dedupe: last commit 17:02:42Z, trigger 17:12:17Z, about 9.6 min gap, so the cycle ran.
+- Reconcile: account 771144490 STILL $0.00 (total, cash, buying power). No positions, open orders empty. Cause unverified; owner question about the $398.81 remains unanswered.
+- Tape at 12:12 ET vs official 12/7 closes: SPY +0.16%, QQQ +0.44%, SMH -0.34%, NVDA -0.67%, AMD -2.57%, MU -2.34%, MSFT +2.60%, META +2.14%, XLF -0.38%. Essentially flat versus 12:02: a narrow range with indexes slightly positive and semis and financials slightly negative.
+- News search (one WebSearch, standard): nothing dated 12/8/2026 came back. The results were from July 2026 (a Microsoft-earnings rally and Meta guidance miss) and 2024. Rejected as other-dated: Microsoft and Meta do not report this week (get_earnings_calendar for 12/8 to 12/11 showed only AVGO), so those items cannot explain today's MSFT and META strength. No dated catalyst sourced, so MR gate 1 and the momentum catalyst gate stay FAIL (unverifiable = FAIL) and no causal claim is made.
+- Regime: Stabilizing not confirmed (narrow range). MR and momentum off per section 4.1.
+- Tier B is open. Nothing in the nine names I quote is down 3.5% or more versus the prior close (the weakest, AMD, is -2.57%), so no Tier B candidate shows on this partial tape read (not a scan). No entry is possible at $0 buying power in any case, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-08 12:02 ET",
+  "as_of": "2026-12-08 12:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2973,7 +2982,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 12:02 ET: SPY +0.20%, QQQ +0.50%, SMH -0.23% vs official 12/7 closes; slow index drift up, semis improving, regime possibly stabilizing, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 12:12 ET: SPY +0.16%, QQQ +0.44%, SMH -0.34% vs official 12/7 closes; narrow range, regime stabilizing unconfirmed. No dated news cause found.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-08",
