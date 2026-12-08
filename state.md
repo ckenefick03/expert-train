@@ -3050,13 +3050,21 @@ Cycle entry template (copy for each cycle):
 - Regime: stabilizing, unconfirmed; flat tape for the fourth read in a row.
 - No entry is possible at $0 buying power in any case, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1796 - 2026-12-08 14:12 ET (hourly full cycle; regular session; MR Tier B open until 14:30, momentum window open)
+- Dedupe: last commit 19:02:43Z, this run 19:12:37Z (about 10 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (vs official 12/7 closes, 19:12Z prints): SPY 724.32 (+0.45%), QQQ 649.37 (+0.81%), SMH 424.08 (+0.18%), NVDA 131.28 (+0.31%), AMD 420.77 (-1.85%), MU 670.87 (-1.07%), MSFT 474.19 (+3.40%), META 664.21 (+2.09%), XLF 56.21 (-0.08%). No name at a 3.5%+ drop (tape read of nine names, not a scan). SPY and QQQ at their session highs of my reads (+0.45% / +0.81%).
+- News (one WebSearch, standard mode): no 12/8/2026 session coverage. Results were 12/8/2025 articles (a year earlier) and 12/1-12/2/2026 Zacks/Anadolu items; all rejected as other-dated. No dated cause sourced for any move, so any news-based gate would FAIL (unverifiable).
+- Regime: stable to slightly rising, unconfirmed; indices at the high end of the day's range, semis flat to slightly positive, AMD and MU still lagging.
+- No entry is possible at $0 buying power in any case, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-08 14:02 ET",
+  "as_of": "2026-12-08 14:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3071,7 +3079,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 14:02 ET: SPY +0.37%, QQQ +0.72%, SMH +0.02% vs official 12/7 closes; MSFT +3.2%, META +2.3%, AMD -2.0%; regime stabilizing, unconfirmed, flat tape.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 14:12 ET: SPY +0.45%, QQQ +0.81%, SMH +0.18% vs official 12/7 closes; MSFT +3.4%, META +2.1%, AMD -1.8%; regime stable to rising, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-08",
