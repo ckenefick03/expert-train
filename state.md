@@ -3058,13 +3058,21 @@ Cycle entry template (copy for each cycle):
 - Regime: stable to slightly rising, unconfirmed; indices at the high end of the day's range, semis flat to slightly positive, AMD and MU still lagging.
 - No entry is possible at $0 buying power in any case, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1797 - 2026-12-08 14:22 ET (regular session; MR Tier B open until 14:30, momentum window open)
+- Dedupe: last commit 19:12:49Z, this run 19:22:22Z (about 10 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (vs official 12/7 closes, 19:22Z prints): SPY 724.83 (+0.52%), QQQ 650.06 (+0.92%), SMH 424.78 (+0.34%), NVDA 131.57 (+0.53%), AMD 421.26 (-1.73%), MU 671.84 (-0.93%), MSFT 475.96 (+3.79%), META 663.76 (+2.03%), XLF 56.21 (-0.07%). No name at a 3.5%+ drop (tape read of nine names, not a scan). Indices and semis grinding higher for a second read.
+- News: no search this cycle (hourly search ran at 14:12 ET and found no dated 12/8/2026 coverage). Any news-based gate would FAIL as unverifiable.
+- Regime: rising, unconfirmed; indices and SMH up for two straight reads.
+- No entry is possible at $0 buying power in any case, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-08 14:12 ET",
+  "as_of": "2026-12-08 14:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3079,7 +3087,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 14:12 ET: SPY +0.45%, QQQ +0.81%, SMH +0.18% vs official 12/7 closes; MSFT +3.4%, META +2.1%, AMD -1.8%; regime stable to rising, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 14:22 ET: SPY +0.52%, QQQ +0.92%, SMH +0.34% vs official 12/7 closes; MSFT +3.8%, META +2.0%, AMD -1.7%; regime rising, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-08",
