@@ -2772,13 +2772,25 @@ Cycle entry template (copy for each cycle):
   - Errors disclosed today and corrected in later entries: Cycle 1731 overstated that QQQ was at a low (corrected in 1732); Cycle 1737 used the unsupported phrase "low-volume base" (corrected in 1738); Cycle 1744 status_note said "new lows of the day" instead of "lowest of my reads" (corrected in 1745). RobinhoodMCP disconnected and reconnected three times (Cycles 1735, 1753, 1755); each time tools were reloaded before any pull.
   - Open: was the $398.81 withdrawn or transferred on purpose? Trading resumes only if the balance is restored and verified.
 
+### Cycle 1762 - 2026-12-08 08:28 ET (PRE-OPEN brief; read-only, no orders)
+- Note on 12/7: the 20:52Z cycle trigger (15:52 ET) was skipped silently by the 6-minute dedupe rule (it arrived about 4.6 min after the close recap commit). The 12/7 recap's "no dedupe skips" line was true when written and is superseded by this note.
+- Reconcile: account 771144490 STILL $0.00 (total, cash, buying power). No positions, open orders empty, so no held names to stop-check. Cause unverified; owner question about the $398.81 remains unanswered.
+- OFFICIAL 12/7 closes (source "sip-list-exchange-close"): SPY 721.14, QQQ 644.16, SMH 423.32, NVDA 130.87, AMD 428.69, MU 678.12, AVGO 310.22, MSFT 458.57, META 650.60, AMZN 255.26, XLF 56.25, MRVL 146.71, LRCX 190.42, AMAT 312.06. Correction to the 12/7 recap, which quoted 15:47 prints: official closes were a bit different (for example SPY 721.14 vs 720.57, NVDA 130.87 vs 130.07, MU 678.12 vs 674.46, META 650.60 vs 652.86). Official 12/7 change vs the 12/4 closes: SPY -0.95%, QQQ -1.57%, SMH -3.97%, NVDA -5.72%, AMD -4.98%, MU -6.74%, AVGO -2.19%, MSFT +1.90%, META +3.98%.
+- Pre-market tape at 08:28 ET vs official 12/7 closes: SPY +0.36%, QQQ +0.58%, SMH +1.45%, NVDA +1.44%, AMD +1.91%, MU +1.70%, AVGO +0.57%, MSFT +0.44%, META +2.45%, AMZN +0.64%, XLF +0.32%, MRVL +1.87%, LRCX +1.87%, AMAT +1.47%. A broad pre-market bounce, led by semis and META, after yesterday's selloff.
+- Earnings (get_earnings_calendar, 12/8 to 12/11, watched names): only AVGO reports, 12/9 after the close (verified). AVGO is excluded from all candidate lists. NVDA, AMD, MU, MSFT, META, AMZN, MRVL, LRCX and AMAT do not report in the window.
+- News (one WebSearch, standard): nothing dated 12/8/2026 came back. Results were from June and July 2026 and earlier; an undated Finimize item ("tech and chip stocks led a premarket bounce") is rejected as undated and cannot be tied to today. No dated cause sourced, so MR gate 1 is FAIL for any name today until a dated source is found (unverifiable = FAIL), and no causal claim is made.
+- Regime (pre-market, unconfirmed): Stabilizing at best, since pre-market is up after a falling session; the regular-session open decides. MR would be allowed only if the regime is confirmed Stabilizing and every gate passes; momentum needs a stable or rising regime.
+- Watch list, mean-reversion (informational only; each needs a >=5% intraday drop in Tier A, RSI(14,d)<35, a sector ETF <=-2%, a dated cause, and not a multi-week downtrend): NVDA, AMD, MU, MRVL, LRCX. NVDA and AMD are in a multi-day downtrend (likely gate 4 FAIL). A pre-market bounce makes a Tier A drop unlikely at the open.
+- Watch list, momentum (informational only; needs relative strength >=2 pts over peers and SPY, RVOL >=1.3, spread <=0.3%, a real cited catalyst, held pullback with higher low): META, MSFT, AMZN, XLF names. META is the relative-strength leader (+3.98% over the 12/4 close, +2.45% pre-market) but has no sourced catalyst; none passes the catalyst gate today without a source.
+- No orders are placed in a pre-open cycle, and none would be possible at $0 buying power. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-07 15:47 ET",
+  "as_of": "2026-12-08 08:28 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2793,10 +2805,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/7 recap: 0 trades, P&L $0.00, flat overnight. Account still $0.00 (cause unverified). 15:47 ET (not official closes): SPY -1.03%, QQQ -1.64%, SMH -4.03% vs 12/4 closes; regime falling.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 08:28 ET pre-market: SPY +0.36%, QQQ +0.58%, SMH +1.45% vs official 12/7 closes; broad bounce, regime unconfirmed. AVGO reports 12/9 (excluded).",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "start_equity": null,
     "trades": 0,
     "forced": 0
