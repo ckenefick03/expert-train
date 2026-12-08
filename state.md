@@ -2816,13 +2816,21 @@ Cycle entry template (copy for each cycle):
 - Regime (pre-market, unconfirmed): Stabilizing at best; the regular-session open decides.
 - No entry is possible before 10:00 ET or at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1767 - 2026-12-08 09:22 ET (pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 14:12:37Z, trigger 14:22:26Z, about 9.8 min gap, so the cycle ran.
+- Reconcile: account 771144490 STILL $0.00 (total, cash, buying power). No positions, open orders empty. Cause unverified; owner question about the $398.81 remains unanswered.
+- Pre-market tape at 09:22 ET vs official 12/7 closes: SPY +0.26%, QQQ +0.47%, SMH +1.17%, NVDA +1.03%, AMD +1.45%, MU +1.59%, MSFT +0.05%, META +2.33%, XLF +0.23%. The pre-market bounce firmed again versus 09:12 (it had faded between 08:28 and 09:12), so it is range-bound rather than fading.
+- News: no search this cycle (non-hourly); the 09:12 search found no dated cause, so the news gate stays FAIL and no causal claim is made.
+- Regime (pre-market, unconfirmed): Stabilizing at best; the regular-session open decides.
+- No entry is possible before 10:00 ET or at $0 buying power, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-08 09:12 ET",
+  "as_of": "2026-12-08 09:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2837,7 +2845,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 09:12 ET pre-market: SPY +0.21%, QQQ +0.35%, SMH +0.96% vs official 12/7 closes; bounce fading, regime unconfirmed. No dated news cause found.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 09:22 ET pre-market: SPY +0.26%, QQQ +0.47%, SMH +1.17% vs official 12/7 closes; range-bound bounce, regime unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-08",
