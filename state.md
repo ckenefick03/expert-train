@@ -2880,13 +2880,21 @@ Cycle entry template (copy for each cycle):
 - Regime: Stabilizing, unconfirmed (indexes flat to modestly up). The momentum window is open, but momentum needs a stable or rising regime plus a real, cited catalyst; MSFT (+2.18%) and META (+1.84%) lead but no dated catalyst is sourced for either (MSFT does not report this week), so the catalyst gate would FAIL.
 - No Tier A candidate shows on my partial tape read (nothing down 5% or more; not a scan). No entry is possible at $0 buying power in any case, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1775 - 2026-12-08 10:42 ET (regular session; MR Tier A open, momentum window open)
+- Dedupe: last commit 15:32:39Z, trigger 15:42:20Z, about 9.7 min gap, so the cycle ran.
+- Reconcile: account 771144490 STILL $0.00 (total, cash, buying power). No positions, open orders empty. Cause unverified; owner question about the $398.81 remains unanswered.
+- Tape at 10:42 ET vs official 12/7 closes: SPY -0.14%, QQQ +0.08%, SMH -0.51%, NVDA -0.50%, AMD -2.85%, MU -2.30%, MSFT +1.95%, META +1.17%, XLF -0.63%. The morning bounce is gone: SPY is now below yesterday's close, SMH and the semis names are lower, and XLF turned negative. Only MSFT and META are still clearly up.
+- News: no search this cycle (non-hourly); the 10:12 search found no dated cause, so the news gate stays FAIL and no causal claim is made.
+- Regime: the Stabilizing read from the open is failing (indexes back to flat or negative, semis rolling over); unconfirmed either way, so treated as not-Stabilizing. MR and momentum would be off under section 4.1 until stabilization is confirmed.
+- Tier A is open. Nothing in the nine names I quote is down 5% or more (the weakest, AMD, is -2.85%) and SMH is not at -2% (it is -0.51%), so no Tier A candidate shows on this partial tape read (not a scan). No entry is possible at $0 buying power in any case, so scans and RSI/EMA pulls are skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-08 10:32 ET",
+  "as_of": "2026-12-08 10:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -2901,7 +2909,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 10:32 ET: SPY +0.18%, QQQ +0.49%, SMH +0.21% vs official 12/7 closes; narrow range, regime stabilizing, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 10:42 ET: SPY -0.14%, QQQ +0.08%, SMH -0.51% vs official 12/7 closes; morning bounce gone, semis rolling over, regime not confirmed stabilizing.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-08",
