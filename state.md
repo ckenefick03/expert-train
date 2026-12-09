@@ -3160,13 +3160,21 @@ Cycle entry template (copy for each cycle):
   - Momentum (earliest 10:30 ET; needs a real cited catalyst, relative strength at least 2 pts over peers and SPY, RVOL at least 1.3): NVDA (+1.52% pre-market, no sourced catalyst), MU (flat, +0.16%), XLF names (flat), AMZN; none has a cited catalyst, so all would FAIL the catalyst gate today. META is down pre-market, not a candidate.
 - No entry is possible (buying power $0) and nothing was scanned (disclosed). Trades 0 (0 forced).
 
+### Cycle 1808 - 2026-12-09 08:42 ET (pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 13:28:16Z, this run 13:42:26Z (about 14 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (latest extended-hours prints vs official 12/8 closes; thin pre-market, indicative only): SPY 722.81 (-0.21%), QQQ 646.74 (-0.46%), SMH 422.89 (0.00%; last print 13:41:48Z), NVDA 131.77 (+1.47%), AMD 416.61 (-0.56%), MU 666.64 (+0.22%), MSFT 462.82 (-2.95%), META 657.00 (-0.55%; last print 13:40:11Z), XLF 56.42 (+0.09%; last print 13:40:32Z). MSFT remains the biggest pre-market mover with no sourced cause (see 08:28 ET brief).
+- News: no search this cycle (the 08:28 ET brief found no dated 12/9/2026 coverage; hourly search is on the :12 trigger).
+- Regime: unconfirmed; pre-market leaning slightly down, will be read after 10:00 ET.
+- No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-09 08:28 ET",
+  "as_of": "2026-12-09 08:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3181,7 +3189,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Pre-open 12/9: account still $0.00 (cause unverified), no trade possible. Official 12/8 closes: SPY 724.36, QQQ 649.73, SMH 422.91. Pre-market SPY -0.25%, QQQ -0.50%, MSFT -2.76% (no sourced cause). AVGO and ADBE report 12/9 after the close.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 08:42 ET pre-market vs official 12/8 closes: SPY -0.21%, QQQ -0.46%, SMH 0.00%, MSFT -2.95% (no sourced cause), NVDA +1.47%; regime unconfirmed. AVGO and ADBE report 12/9 after the close.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-09",
