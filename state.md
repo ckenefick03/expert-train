@@ -3328,13 +3328,21 @@ Cycle entry template (copy for each cycle):
 - Regime: index drifting lower, unconfirmed; semis still firm vs prior close, large-cap software/internet weak. Not Falling by any threshold I can document, since the index is only about -0.2%.
 - No entry is possible at $0 buying power in any case. Trades 0 (0 forced).
 
+### Cycle 1829 - 2026-12-09 12:12 ET (hourly full cycle; regular session; MR Tier B open 11:30-14:30; momentum window open)
+- Dedupe: last commit 17:02:41Z, this run 17:12:32Z (about 10 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (regular-session prints at 17:12Z vs official 12/8 closes): SPY 722.56 (-0.25%), QQQ 650.02 (+0.04%), SMH 429.20 (+1.49%), NVDA 132.47 (+2.01%), AMD 432.76 (+3.29%), MU 730.09 (+9.76%), MSFT 457.33 (-4.10%), META 645.19 (-2.34%), XLF 56.35 (-0.04%). The index is at its lows of my reads today (SPY -0.25%); semis are easing from the highs; MSFT (-4.10%) and META (-2.34%) keep sliding. MSFT meets the Tier B 3.5% drop on price only and is short of Tier A's 5% (Tier A closed 11:30 anyway). It is not a tradable candidate ($0 buying power; gate 1 would FAIL per the news result below; RSI, fundamentals, 2R and downtrend checks skipped as moot, disclosed). Tape read of nine names, not a scan.
+- News (one WebSearch, standard mode, on the MSFT/META weakness and the Nvidia/Micron strength): no source dated 12/9/2026 was found. The results were articles from other dates (2024, 2025, and Apr, Jun, Jul 2026); I rejected all as other-dated and attached none of those causes to today's moves. So no move today has a sourced cause (the fourth hourly search in a row to find nothing dated), and a dated-cause or catalyst gate would FAIL (unverifiable).
+- Regime: index drifting lower (SPY about -0.25%, the weakest read today), semis still up vs the prior close but easing, large-cap software/internet weak; unconfirmed.
+- No entry is possible at $0 buying power in any case; scans and RSI/EMA pulls skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-09 12:02 ET",
+  "as_of": "2026-12-09 12:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3349,7 +3357,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 12:02 ET vs official 12/8 closes: SPY -0.21%, QQQ +0.15%, SMH +1.66%, MU +10.2%, MSFT -3.97%, META -2.25% (no sourced causes); regime drifting lower, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 12:12 ET vs official 12/8 closes: SPY -0.25%, QQQ +0.04%, SMH +1.49%, MU +9.8%, MSFT -4.10%, META -2.34% (no sourced causes); regime drifting lower, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-09",
