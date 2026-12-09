@@ -3464,13 +3464,21 @@ Cycle entry template (copy for each cycle):
 - Regime: unconfirmed; index about -0.65% and steady, semis firm.
 - No entry is possible at $0 buying power in any case. Entries end at 15:30 ET. Trades 0 (0 forced).
 
+### Cycle 1846 - 2026-12-09 15:02 ET (regular session; MR Tier C open 14:30-15:30; momentum window open)
+- Dedupe: last commit 19:52:53Z, this run 20:02:31Z (about 9.6 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (regular-session prints at 20:02Z vs official 12/8 closes): SPY 720.92 (-0.48%), QQQ 649.28 (-0.07%), SMH 428.82 (+1.40%), NVDA 131.28 (+1.09%), AMD 430.27 (+2.70%), MU 728.02 (+9.45%), MSFT 455.25 (-4.54%), META 648.43 (-1.85%), XLF 56.18 (-0.34%; last print 20:02:26Z). The index and financials recovered further (SPY -0.65% to -0.48%, XLF -0.55% to -0.34%, QQQ -0.25% to -0.07%); MSFT is little changed (-4.43% to -4.54%) and short of 5%. No sourced cause for the dip or the recovery. MSFT is not a tradable candidate ($0 buying power; no dated 12/9/2026 cause sourced, so gate 1 would FAIL; other gate checks skipped as moot, disclosed). Tape read of nine names, not a scan.
+- News: no search this cycle (the 14:12 ET hourly search found nothing dated 12/9/2026; next due at 15:12 ET).
+- Regime: recovering from the 14:30 lows, unconfirmed.
+- No entry is possible at $0 buying power in any case. Entries end at 15:30 ET. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-09 14:52 ET",
+  "as_of": "2026-12-09 15:02 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3485,7 +3493,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 14:52 ET vs official 12/8 closes: SPY -0.65%, QQQ -0.25%, SMH +1.24%, XLF -0.55%, MSFT -4.43%, META -2.18% (no sourced causes); regime unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 15:02 ET vs official 12/8 closes: SPY -0.48%, QQQ -0.07%, SMH +1.40%, XLF -0.34%, MSFT -4.54%, META -1.85% (no sourced causes); regime recovering, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-09",
