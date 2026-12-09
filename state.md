@@ -3147,13 +3147,26 @@ Cycle entry template (copy for each cycle):
 - Watch items: AVGO reports 12/9 after the close (verified earlier), so it is excluded from candidates.
 - Open: the account has read $0.00 since the 11/20 close, when it was $398.81. Cause unverified (possible owner withdrawal or transfer, or a data fault). Question for the owner: was the $398.81 withdrawn or transferred on purpose? Trading resumes only if the balance is restored and verified.
 
+### Cycle 1807 - 2026-12-09 08:28 ET (PRE-OPEN brief, read-only, no orders; pre-market tape)
+- Correction/disclosure (12/8): the :52 cycle at 20:52Z on 12/8 was skipped silently by the 6-minute dedupe rule (last commit, the 1806 close recap, was about 5 minutes old). No other 12/8 cycle was skipped that I recorded. Also, 1806 quoted 15:47 ET prints, which are not official closes; official closes are recorded below.
+- Reconcile (live): account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Nothing to stop-check. Cause of the $0 balance (was $398.81 at the 11/20 close) still unverified.
+- Official closes 12/8 (sip-list-exchange-close): SPY 724.36, QQQ 649.73, SMH 422.91, NVDA 129.86, AMD 418.96, MU 665.15, AVGO 312.04, MSFT 476.88, META 660.62, AMZN 259.43, XLF 56.37, MRVL 146.79, LRCX 188.965, AMAT 316.38. Day change vs 12/7 closes: SPY +0.45%, QQQ +0.87%, SMH -0.10%, NVDA -0.77%, AMD -2.27%, MU -1.91%, AVGO +0.59%, MSFT +3.99%, META +1.54%, AMZN +1.63%, XLF +0.21%, MRVL +0.06%, LRCX -0.76%, AMAT +1.38%.
+- Pre-market tape (13:27Z, latest extended-hours prints vs the 12/8 closes): SPY 722.53 (-0.25%), QQQ 646.47 (-0.50%), SMH 423.23 (+0.08%; last print 13:26:33Z), NVDA 131.83 (+1.52%), AMD 415.75 (-0.77%), MU 666.23 (+0.16%), AVGO 309.80 (-0.72%), MSFT 463.72 (-2.76%), META 656.50 (-0.62%), AMZN 258.55 (-0.34%), XLF 56.35 (-0.04%; last print 13:08Z, stale), MRVL 145.90 (-0.61%), LRCX 186.93 (-1.08%), AMAT 312.36 (-1.27%). Thin pre-market prints, indicative only.
+- News (one WebSearch, standard): no dated 12/9/2026 coverage of the MSFT pre-market drop was found. Results were other-dated (Jan, Jun and earlier 2026) and one undated Benzinga item; all rejected. So MSFT's -2.76% has no sourced cause, and any news-based gate would FAIL (unverifiable). I make no causal claim.
+- Earnings (get_earnings_calendar, high-market-cap, 12/9-12/11, verified flags as returned): 12/9 am CHWY, CPB (both reported), PLAB; 12/9 pm AVGO (EPS est 3.75, verified), ADBE (est 6.09, verified), MTN; 12/10 am BIRK, CIEN, UEC, EMLAF; 12/10 pm RH, COST, FIZZ, PL. Names reporting within 2 trading days are excluded from candidates: AVGO, ADBE, COST, CIEN, RH and the other listed names. Of my watched names only AVGO reports in the window.
+- Regime: pre-market tape leaning down (SPY -0.25%, QQQ -0.50%, MSFT -2.76%), semis mixed (NVDA up, AMAT/LRCX down); regime for the open is unconfirmed and will be read after 10:00 ET.
+- Watch list (informational, nothing is tradable at $0 buying power): 
+  - Mean-reversion (needs Tier A: at least 5% intraday drop, RSI(14,d) under 35, sector ETF at -2% or worse; Tier B 3.5%/RSI under 45): MSFT (largest pre-market drop but ran +3.99% yesterday, no sourced cause, so gate 1 would fail), AMAT, LRCX, AMD, MRVL. Gate 4 (not a multi-week downtrend) is unchecked for all; NVDA and AMD were in multi-day downtrends earlier, so likely FAIL. NVDA is up pre-market, so not a candidate.
+  - Momentum (earliest 10:30 ET; needs a real cited catalyst, relative strength at least 2 pts over peers and SPY, RVOL at least 1.3): NVDA (+1.52% pre-market, no sourced catalyst), MU (flat, +0.16%), XLF names (flat), AMZN; none has a cited catalyst, so all would FAIL the catalyst gate today. META is down pre-market, not a candidate.
+- No entry is possible (buying power $0) and nothing was scanned (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-08 15:47 ET",
+  "as_of": "2026-12-09 08:28 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3168,10 +3181,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Day recap 12/8: account still $0.00 (cause unverified), 0 trades, P&L $0.00, flat overnight. 15:47 ET prints (not closes): SPY +0.52%, QQQ +0.90%, SMH -0.07% vs official 12/7 closes; regime stabilizing, unconfirmed.",
+  "status_note": "Pre-open 12/9: account still $0.00 (cause unverified), no trade possible. Official 12/8 closes: SPY 724.36, QQQ 649.73, SMH 422.91. Pre-market SPY -0.25%, QQQ -0.50%, MSFT -2.76% (no sourced cause). AVGO and ADBE report 12/9 after the close.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "start_equity": null,
     "trades": 0,
     "forced": 0
