@@ -3192,13 +3192,21 @@ Cycle entry template (copy for each cycle):
 - Regime: unconfirmed; pre-market flat to slightly lower, will be read after 10:00 ET.
 - No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
 
+### Cycle 1812 - 2026-12-09 09:22 ET (pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 14:12:52Z, this run 14:22:30Z (about 9.5 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (latest extended-hours prints vs official 12/8 closes; thin pre-market, indicative only): SPY 723.32 (-0.14%), QQQ 647.76 (-0.30%), SMH 423.85 (+0.22%; last print 14:21:14Z), NVDA 131.60 (+1.34%), AMD 418.03 (-0.22%), MU 668.00 (+0.43%), MSFT 464.44 (-2.61%), META 658.97 (-0.25%; last print 14:21:38Z), XLF 56.42 (+0.09%). Essentially unchanged from 09:12; MSFT is still the largest laggard with no sourced cause.
+- News: no search this cycle (the 09:12 ET hourly search found nothing dated 12/9/2026).
+- Regime: unconfirmed; flat to slightly lower pre-market, will be read after 10:00 ET.
+- No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-09 09:12 ET",
+  "as_of": "2026-12-09 09:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3213,7 +3221,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 09:12 ET pre-market vs official 12/8 closes: SPY -0.13%, QQQ -0.31%, SMH +0.17%, NVDA +1.84%, MSFT -2.75% (no sourced cause); regime unconfirmed. AVGO and ADBE report 12/9 after the close.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 09:22 ET pre-market vs official 12/8 closes: SPY -0.14%, QQQ -0.30%, SMH +0.22%, NVDA +1.34%, MSFT -2.61% (no sourced cause); regime unconfirmed. AVGO and ADBE report 12/9 after the close.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-09",
