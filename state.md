@@ -3232,13 +3232,21 @@ Cycle entry template (copy for each cycle):
 - Regime: rising on the index with semis strong, unconfirmed.
 - Buying power is $0, so no entry is possible in any case and scans and RSI/EMA pulls were skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1817 - 2026-12-09 10:12 ET (hourly full cycle; regular session; MR Tier A open until 11:30; momentum not before 10:30 ET)
+- Dedupe: last commit 15:02:35Z, this run 15:12:37Z (about 10 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (regular-session prints at 15:12Z vs official 12/8 closes): SPY 727.27 (+0.40%), QQQ 654.80 (+0.78%), SMH 432.19 (+2.19%), NVDA 132.39 (+1.95%), AMD 431.71 (+3.04%), MU 727.70 (+9.40%), MSFT 463.26 (-2.86%), META 660.50 (-0.02%), XLF 56.71 (+0.60%). Semis and the indices are at the highest of my reads today; MSFT is the weakest at -2.86%, short of the 5% Tier A drop. No name qualifies for mean-reversion (tape read of nine names, not a scan).
+- News (one WebSearch, standard mode, on MU's move): no source dated 12/9/2026 was found. The results were Micron articles from other dates (Jan 16, Aug 12 and Nov 27, 2026, plus undated pieces); I rejected all of them as other-dated and did not attach any of those causes to today's +9.40%. The result for Aug 12 also showed an internally inconsistent figure. So MU's and the semis' strength and MSFT's weakness have no sourced cause today; a momentum catalyst gate would FAIL (unverifiable).
+- Regime: rising, semis leading, unconfirmed.
+- Buying power is $0, so no entry is possible in any case and scans and RSI/EMA pulls were skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-09 10:02 ET",
+  "as_of": "2026-12-09 10:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3253,7 +3261,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 10:02 ET vs official 12/8 closes: SPY +0.34%, QQQ +0.63%, SMH +1.88%, MU +8.5%, XLF +0.70%, MSFT -2.4% (no sourced causes); regime rising, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 10:12 ET vs official 12/8 closes: SPY +0.40%, QQQ +0.78%, SMH +2.19%, MU +9.4% (no sourced cause), MSFT -2.9%; regime rising, semis leading, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-09",
