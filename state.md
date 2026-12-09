@@ -3184,13 +3184,21 @@ Cycle entry template (copy for each cycle):
 - Regime: unconfirmed; pre-market mixed to slightly lower, will be read after 10:00 ET.
 - No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
 
+### Cycle 1811 - 2026-12-09 09:12 ET (hourly full cycle; pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 14:02:32Z, this run 14:12:35Z (about 10 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (latest extended-hours prints vs official 12/8 closes; thin pre-market, indicative only): SPY 723.45 (-0.13%), QQQ 647.70 (-0.31%), SMH 423.62 (+0.17%; last print 14:10:43Z), NVDA 132.25 (+1.84%), AMD 418.70 (-0.06%), MU 670.50 (+0.80%), MSFT 463.75 (-2.75%), META 657.08 (-0.54%; last print 14:11:01Z), XLF 56.41 (+0.07%; last print 13:42:53Z, about 30 min stale, not a current read). Little change from 09:02.
+- News (one WebSearch, standard mode): no source dated 12/9/2026 was found. Results were undated or other-dated (2023-2025 and other 2026 months). One undated futures preview mentioned a Microsoft and Alphabet earnings report after the close, which does not fit a December date, so I rejected it; an undated item mentioned an Adobe report with no confirmable date, so I rely only on the earnings calendar (ADBE and AVGO verified for 12/9 after the close). No source confirms a Fed decision date, so the earlier 12/8-12/9 Fed-meeting note remains unverified. MSFT's -2.75% has no sourced cause; any news-based gate would FAIL (unverifiable).
+- Regime: unconfirmed; pre-market flat to slightly lower, will be read after 10:00 ET.
+- No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-09 09:02 ET",
+  "as_of": "2026-12-09 09:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3205,7 +3213,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 09:02 ET pre-market vs official 12/8 closes: SPY -0.19%, QQQ -0.40%, SMH +0.14%, NVDA +1.47%, MSFT -2.91% (no sourced cause); regime unconfirmed. AVGO and ADBE report 12/9 after the close.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 09:12 ET pre-market vs official 12/8 closes: SPY -0.13%, QQQ -0.31%, SMH +0.17%, NVDA +1.84%, MSFT -2.75% (no sourced cause); regime unconfirmed. AVGO and ADBE report 12/9 after the close.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-09",
