@@ -3424,13 +3424,21 @@ Cycle entry template (copy for each cycle):
 - Regime: index softening (SPY -0.37%, the weakest read of the day), semis firm, unconfirmed.
 - No entry is possible at $0 buying power in any case. Trades 0 (0 forced).
 
+### Cycle 1841 - 2026-12-09 14:12 ET (hourly full cycle; regular session; MR Tier B open until 14:30; momentum window open)
+- Dedupe: last commit 19:02:36Z, this run 19:12:39Z (about 10 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (regular-session prints at 19:12Z vs official 12/8 closes): SPY 718.89 (-0.76%), QQQ 647.43 (-0.35%), SMH 427.40 (+1.06%; last print 19:12:36Z), NVDA 131.03 (+0.90%), AMD 429.07 (+2.41%), MU 728.50 (+9.52%), MSFT 455.60 (-4.46%), META 642.35 (-2.77%), XLF 55.99 (-0.68%). A clear step down in 10 minutes (SPY -0.37% to -0.76%, QQQ +0.13% to -0.35%, XLF -0.36% to -0.68%, MSFT -4.01% to -4.46%, NVDA +1.75% to +0.90%); SPY and XLF are at the lows of the day and QQQ is negative for the first time today. MSFT is approaching but still short of the 5% mark (Tier A, closed since 11:30 anyway) and past Tier B's 3.5% on price only; it is not a tradable candidate ($0 buying power; gate 1 would FAIL per the news result below; other gate checks skipped as moot, disclosed). Tape read of nine names, not a scan.
+- News (one WebSearch, standard mode, on a possible Fed decision): no source dated 12/9/2026 was found. Results covered the Jun, Sep and Oct 28 2026 Fed meetings (Oct 28: a 10-2 hold at 3.75%-4%; Sep: a hike) and the Dec 2025 cut; I rejected all as other-dated. One result titled "FOMC meeting, December 9-10" has no year I could confirm (the December 2025 meeting was also Dec 9-10), so I do not treat a 12/9/2026 decision as confirmed, and I make no claim that the selloff is a Fed reaction. The decision, if this meeting is 12/9-12/10, would more likely land on 12/10, but that is unverified. No move today has a sourced cause (sixth hourly search in a row with nothing dated), so a dated-cause or catalyst gate would FAIL (unverifiable).
+- Regime: Falling possible, unconfirmed: the index and financials are at the lows of the day and QQQ has turned negative. If it is Falling, per framework §4.1 mean-reversion and momentum would both be off; I have not re-read framework thresholds this cycle, so I label this unconfirmed rather than assert it.
+- No entry is possible at $0 buying power in any case; scans and RSI/EMA pulls skipped as moot (disclosed). Tier B closes at 14:30 ET and Tier C opens then. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-09 14:02 ET",
+  "as_of": "2026-12-09 14:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3445,7 +3453,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 14:02 ET vs official 12/8 closes: SPY -0.37%, QQQ +0.13%, SMH +1.69%, XLF -0.36%, MU +10.4%, MSFT -4.01% (no sourced causes); regime index softening, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 14:12 ET vs official 12/8 closes: SPY -0.76%, QQQ -0.35%, SMH +1.06%, XLF -0.68%, MSFT -4.46%, META -2.77% (no sourced causes); regime possibly Falling, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-09",
