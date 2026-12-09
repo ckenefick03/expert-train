@@ -3432,13 +3432,21 @@ Cycle entry template (copy for each cycle):
 - Regime: Falling possible, unconfirmed: the index and financials are at the lows of the day and QQQ has turned negative. If it is Falling, per framework §4.1 mean-reversion and momentum would both be off; I have not re-read framework thresholds this cycle, so I label this unconfirmed rather than assert it.
 - No entry is possible at $0 buying power in any case; scans and RSI/EMA pulls skipped as moot (disclosed). Tier B closes at 14:30 ET and Tier C opens then. Trades 0 (0 forced).
 
+### Cycle 1842 - 2026-12-09 14:22 ET (regular session; MR Tier B open until 14:30; Tier C next; momentum window open)
+- Dedupe: last commit 19:13:00Z, this run 19:22:20Z (about 9.3 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (regular-session prints at 19:22Z vs official 12/8 closes): SPY 718.36 (-0.83%), QQQ 647.03 (-0.42%), SMH 426.49 (+0.85%), NVDA 130.92 (+0.82%), AMD 427.77 (+2.10%), MU 724.14 (+8.87%), MSFT 455.07 (-4.57%), META 642.25 (-2.78%), XLF 55.89 (-0.85%). The slide continued but at a slower pace (SPY -0.76% to -0.83%, XLF -0.68% to -0.85%, SMH +1.06% to +0.85%, MU +9.52% to +8.87%); SPY, QQQ and XLF are at new lows of the day. MSFT (-4.57%) is the weakest and still short of 5%; it is not a tradable candidate ($0 buying power; no dated 12/9/2026 cause sourced, so gate 1 would FAIL; other gate checks skipped as moot, disclosed). Tape read of nine names, not a scan.
+- News: no search this cycle (the 14:12 ET hourly search found nothing dated 12/9/2026; next due at 15:12 ET). No sourced cause for the selloff.
+- Regime: Falling is plausible and unconfirmed (index and financials at new lows, semis fading); not asserted since the framework §4.1 thresholds were not re-read this cycle.
+- No entry is possible at $0 buying power in any case. Tier B closes at 14:30 ET and Tier C opens then. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-09 14:12 ET",
+  "as_of": "2026-12-09 14:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3453,7 +3461,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 14:12 ET vs official 12/8 closes: SPY -0.76%, QQQ -0.35%, SMH +1.06%, XLF -0.68%, MSFT -4.46%, META -2.77% (no sourced causes); regime possibly Falling, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 14:22 ET vs official 12/8 closes: SPY -0.83%, QQQ -0.42%, SMH +0.85%, XLF -0.85%, MSFT -4.57%, META -2.78% (no sourced causes); regime possibly Falling, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-09",
