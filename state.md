@@ -3288,13 +3288,21 @@ Cycle entry template (copy for each cycle):
 - Regime: stable to rising with semis leading, unconfirmed.
 - Buying power is $0, so no entry is possible in any case and scans and RSI/EMA pulls were skipped as moot (disclosed). Trades 0 (0 forced).
 
+### Cycle 1824 - 2026-12-09 11:22 ET (regular session; MR Tier A open until 11:30; momentum window open)
+- Dedupe: last commit 16:12:50Z, this run 16:22:29Z (about 9.5 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (regular-session prints at 16:22Z vs official 12/8 closes): SPY 724.73 (+0.05%), QQQ 652.85 (+0.48%), SMH 431.62 (+2.06%), NVDA 133.20 (+2.57%), AMD 434.80 (+3.78%), MU 735.00 (+10.50%), MSFT 459.71 (-3.60%), META 651.40 (-1.40%), XLF 56.53 (+0.28%). The index and semis gave back part of the 11:12 gains (SPY +0.19% to +0.05%, SMH +2.52% to +2.06%). MSFT is now past -3.5% (-3.30% to -3.60%), the only name near a mean-reversion threshold: it does not meet Tier A (5% drop), and Tier B opens at 11:30 ET (next cycle). Even then its gate 1 (a dated external cause sourced that cycle) would FAIL as unverifiable, since no 12/9/2026 coverage has been found, and RSI and the 4-gate checks are unrun. Tape read of nine names, not a scan.
+- News: no search this cycle (hourly search ran at 11:12 ET and found nothing dated 12/9/2026; next due at 12:12 ET).
+- Regime: stable, index softening, unconfirmed.
+- Buying power is $0, so no entry is possible in any case and scans and RSI/EMA pulls were skipped as moot (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-09 11:12 ET",
+  "as_of": "2026-12-09 11:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3309,7 +3317,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 11:12 ET vs official 12/8 closes: SPY +0.19%, QQQ +0.73%, SMH +2.52%, MU +11.1%, MSFT -3.30% (no sourced cause); regime stable to rising, unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 11:22 ET vs official 12/8 closes: SPY +0.05%, QQQ +0.48%, SMH +2.06%, MU +10.5%, MSFT -3.60% (no sourced cause); regime stable, unconfirmed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-09",
