@@ -3496,13 +3496,21 @@ Cycle entry template (copy for each cycle):
 - Regime: unconfirmed; bouncing after a sharp 15:22 low.
 - Entries are closed after 15:30 ET (no entries after 15:30) and buying power is $0 in any case, so no scans were run (disclosed). Trades 0 (0 forced). Close recap is expected from the ~20:47Z trigger.
 
+### Cycle 1850 - 2026-12-09 15:42 ET (regular session; entry window closed)
+- Dedupe: last commit 20:32:45Z, this run 20:42:26Z (about 9.7 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Nothing to flatten before the bell. Cause of the $0 balance still unverified.
+- Tape (regular-session prints at 20:42Z vs official 12/8 closes; these are 15:42 prints, not closes): SPY 719.45 (-0.68%), QQQ 646.84 (-0.45%), SMH 425.18 (+0.54%), NVDA 129.91 (+0.04%), AMD 424.94 (+1.43%), MU 713.88 (+7.33%), MSFT 456.09 (-4.36%), META 647.03 (-2.06%), XLF 56.02 (-0.63%). The bounce from the 15:22 lows continued (SPY -0.92% to -0.68%, QQQ -0.69% to -0.45%, MSFT -4.59% to -4.36%).
+- News: no search this cycle (the 15:12 ET hourly search found nothing dated 12/9/2026).
+- Regime: unconfirmed; recovering into the close.
+- Entries closed after 15:30 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced). Close recap expected from the ~20:47Z trigger.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-09 15:32 ET",
+  "as_of": "2026-12-09 15:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3517,7 +3525,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 15:32 ET vs official 12/8 closes: SPY -0.92%, QQQ -0.69%, SMH +0.36%, XLF -0.81%, MSFT -4.59%, META -2.38% (no sourced causes); entries closed, regime unconfirmed.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 15:42 ET vs official 12/8 closes (15:42 prints, not closes): SPY -0.68%, QQQ -0.45%, SMH +0.54%, XLF -0.63%, MSFT -4.36%, META -2.06%; entries closed.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-09",
