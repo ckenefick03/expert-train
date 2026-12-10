@@ -3589,13 +3589,20 @@ Cycle entry template (copy for each cycle):
 - Regime: rebounding to flat/up since the open; unconfirmed, no label change before 10:00 ET.
 - No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
 
+### Cycle 1860 - 2026-12-10 09:52 ET (regular session; no entries before 10:00 ET)
+- Dedupe: last commit 14:42:52Z, run 14:52Z (9.8 min), proceed.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at 14:52Z vs official 12/9 closes: SPY 723.45 (-0.18%), QQQ 655.83 (+0.33%), SMH 436.27 (+0.12%), NVDA 131.25 (-1.18%), AMD 441.90 (+0.92%), MU 772.83 (+4.57%), MSFT 459.79 (+0.41%), META 670.04 (+2.90%), XLF 56.02 (-0.33%). SPY slipped back from flat (+0.03% at 09:42) while QQQ and SMH held gains; NVDA is the laggard. No sourced cause (no search this cycle; the next hourly search is 10:12 ET).
+- Regime: choppy near flat, unconfirmed; no label change before 10:00 ET.
+- No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 09:42 ET",
+  "as_of": "2026-12-10 09:52 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3610,7 +3617,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 09:42 ET vs official 12/9 closes: SPY +0.03%, QQQ +0.46%, SMH +0.15%, NVDA -0.87%, AMD +0.64%, MU +4.71%, META +3.01% (pre-market loss fully reversed; no sourced causes); regime unconfirmed. COST and RH report 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 09:52 ET vs official 12/9 closes: SPY -0.18%, QQQ +0.33%, SMH +0.12%, NVDA -1.18%, AMD +0.92%, MU +4.57%, META +2.90% (choppy near flat; no sourced causes); regime unconfirmed. COST and RH report 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-10",
