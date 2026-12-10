@@ -3806,13 +3806,20 @@ Cycle entry template (copy for each cycle):
 - Regime: falling, rangebound near the lows; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label change is claimed (disclosed).
 - Tier C is live (14:30-15:30); I have not re-read Tier C's thresholds or its gate set (disclosed). Gate 1 (a dated external cause sourced this cycle) fails regardless: no 12/10 source exists. Gates 2-4 were not evaluated. Buying power is $0, so no preview_scan runs were made and nothing could be bought in any case (disclosed). Trades 0 (0 forced).
 
+### Cycle 1890 - 2026-12-10 14:52 ET (Tier C window; momentum window open; no entries after 15:30)
+- Dedupe: last commit 19:42:41Z, run 19:52Z (10.0 min), proceed. RobinhoodMCP disconnected and reconnected at the start of this cycle; tools were reloaded with ToolSearch and every read below came from the live account.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at 19:52Z vs official 12/9 closes: SPY 706.26 (-2.55%), QQQ 635.87 (-2.73%), SMH 418.97 (-3.85%), NVDA 126.52 (-4.75%), AMD 414.39 (-5.36%), MU 728.27 (-1.46%), MSFT 442.46 (-3.37%), META 648.23 (-0.45%), XLF 54.89 (-2.33%). A mild upward drift in semis and mega-caps vs 14:42 (AMD +0.4 pt, MU +0.6 pt, NVDA +0.1 pt, SMH +0.3 pt), with SPY/QQQ roughly flat (-2.53%/-2.80% at 14:42); MSFT is the only name lower (-3.14% to -3.37%). Still inside the 14:02-14:42 range, no confirmed turn. No sourced cause (no search this cycle; the 14:12 search found nothing dated 12/10; next search 15:12 ET).
+- Regime: falling, drifting up inside the lows; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label change is claimed (disclosed).
+- Tier C is live (14:30-15:30; entries end 15:30); I have not re-read Tier C's thresholds or its gate set (disclosed). Gate 1 (a dated external cause sourced this cycle) fails regardless: no 12/10 source exists. Gates 2-4 were not evaluated. Buying power is $0, so no preview_scan runs were made and nothing could be bought in any case (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 14:42 ET",
+  "as_of": "2026-12-10 14:52 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3827,7 +3834,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 14:42 ET vs official 12/9 closes: SPY -2.53%, QQQ -2.80%, SMH -4.17%, NVDA -4.88%, AMD -5.73%, MU -2.05%, MSFT -3.14%, META -0.70%, XLF -2.17% (14:32 bounce mostly faded, rangebound near the lows; no sourced causes, gate 1 fails); regime falling, unconfirmed. COST and RH report 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 14:52 ET vs official 12/9 closes: SPY -2.55%, QQQ -2.73%, SMH -3.85%, NVDA -4.75%, AMD -5.36%, MU -1.46%, MSFT -3.37%, META -0.45%, XLF -2.33% (mild upward drift in semis inside the lows, no confirmed turn; no sourced causes, gate 1 fails); regime falling, unconfirmed. COST and RH report 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-10",
