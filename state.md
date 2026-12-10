@@ -3841,13 +3841,19 @@ Cycle entry template (copy for each cycle):
 - Tape at 20:32Z vs official 12/9 closes: SPY 705.69 (-2.63%), QQQ 635.57 (-2.77%), SMH 419.46 (-3.74%), NVDA 126.83 (-4.51%), AMD 416.59 (-4.86%), MU 725.76 (-1.80%), MSFT 442.16 (-3.44%), META 646.80 (-0.67%), XLF 54.79 (-2.52%). A small bounce off the 15:22 lows (SPY -2.75% to -2.63%, AMD -5.57% to -4.86%, SMH -4.08% to -3.74%) heading into the final half hour; the day's lows stand at SPY -2.75%, QQQ -2.99% and AMD -5.91%. No sourced cause (no search this cycle).
 - No new entries are allowed after 15:30 ET, so there was no gate check or scan (disclosed), and buying power is $0 in any case. The account is flat, so no hold-or-flat decision applies. Trades 0 (0 forced).
 
+### Cycle 1895 - 2026-12-10 15:42 ET (entry window closed at 15:30; close recap due ~15:47 ET)
+- Dedupe: last commit 20:32:48Z, run 20:42Z (9.65 min), proceed.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at 20:42Z vs official 12/9 closes: SPY 705.63 (-2.64%), QQQ 635.39 (-2.80%), SMH 418.77 (-3.90%), NVDA 126.70 (-4.61%), AMD 415.38 (-5.13%), MU 723.23 (-2.14%), MSFT 442.23 (-3.42%), META 647.52 (-0.56%), XLF 54.78 (-2.53%). Flat to slightly lower vs 15:32 (SPY -2.63%, QQQ -2.77%, AMD -4.86%); the small bounce stalled, still above the 15:22 lows. No sourced cause (no search this cycle).
+- No new entries are allowed after 15:30 ET, so there was no gate check or scan (disclosed), and buying power is $0 in any case. The account is flat, so no hold-or-flat decision applies. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 15:32 ET",
+  "as_of": "2026-12-10 15:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3862,7 +3868,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 15:32 ET vs official 12/9 closes: SPY -2.63%, QQQ -2.77%, SMH -3.74%, NVDA -4.51%, AMD -4.86%, MU -1.80%, MSFT -3.44%, META -0.67%, XLF -2.52% (small bounce off the 15:22 lows; entry window closed 15:30, no sourced causes); regime falling, unconfirmed. COST and RH report 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 15:42 ET vs official 12/9 closes: SPY -2.64%, QQQ -2.80%, SMH -3.90%, NVDA -4.61%, AMD -5.13%, MU -2.14%, MSFT -3.42%, META -0.56%, XLF -2.53% (bounce stalled above the 15:22 lows; entry window closed 15:30, no sourced causes); regime falling, unconfirmed. COST and RH report 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-10",
