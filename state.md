@@ -3820,13 +3820,21 @@ Cycle entry template (copy for each cycle):
 - Regime: falling, rangebound; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label change is claimed (disclosed).
 - Tier C is live until 15:30; I have not re-read Tier C's thresholds or its gate set (disclosed). Gate 1 (a dated external cause sourced this cycle) fails regardless: no 12/10 source exists. Gates 2-4 were not evaluated. Buying power is $0, so no preview_scan runs were made and nothing could be bought in any case (disclosed). The account is flat, so no hold-or-flat decision applies. Trades 0 (0 forced).
 
+### Cycle 1892 - 2026-12-10 15:12 ET (hourly full cycle; Tier C window until 15:30; momentum window open)
+- Dedupe: last commit 20:02:42Z, run 20:12Z (9.8 min), proceed.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at 20:12Z vs official 12/9 closes: SPY 705.25 (-2.69%), QQQ 634.79 (-2.89%), SMH 418.42 (-3.98%), NVDA 126.26 (-4.94%), AMD 414.25 (-5.39%), MU 726.01 (-1.77%), MSFT 441.61 (-3.56%), META 645.17 (-0.92%), XLF 54.79 (-2.51%). New session lows for SPY (previous low -2.66% at 14:02) and for XLF and MSFT; QQQ (-2.89%) is above its 14:02 low (-2.98%). A slow bleed into the last hour rather than a bounce.
+- News (one hourly search, standard mode): nothing dated 12/10/2026 was returned. Results were older 2026 items (June 2, June 8, June 23, July 6, July 9, July 21, September 22) and 2025 items; the latest dated item was 9/22/2026. None is tied to today, so all are rejected as causal evidence (unverifiable = FAIL) and no cause is claimed. This is the fourth consecutive hourly search (12:12, 13:12, 14:12, 15:12 ET) with nothing dated 12/10.
+- Regime: falling (slow bleed, new lows in SPY/XLF/MSFT); unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label change is claimed (disclosed).
+- Tier C is live until 15:30; I have not re-read Tier C's thresholds or its gate set (disclosed). Gate 1 (a dated external cause sourced this cycle) fails regardless: no 12/10 source exists. Gates 2-4 were not evaluated. Buying power is $0, so no preview_scan runs were made and nothing could be bought in any case (disclosed). The account is flat. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 15:02 ET",
+  "as_of": "2026-12-10 15:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3841,7 +3849,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 15:02 ET vs official 12/9 closes: SPY -2.61%, QQQ -2.85%, SMH -4.11%, NVDA -4.89%, AMD -5.67%, MU -1.77%, MSFT -3.41%, META -0.80%, XLF -2.36% (rangebound inside the 14:02-14:42 lows; no sourced causes, gate 1 fails); regime falling, unconfirmed. COST and RH report 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 15:12 ET vs official 12/9 closes: SPY -2.69%, QQQ -2.89%, SMH -3.98%, NVDA -4.94%, AMD -5.39%, MU -1.77%, MSFT -3.56%, META -0.92%, XLF -2.51% (slow bleed, new lows in SPY/XLF/MSFT; search found nothing dated 12/10, no sourced cause, gate 1 fails); regime falling, unconfirmed. COST and RH report 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-10",
