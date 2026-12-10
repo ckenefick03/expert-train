@@ -3646,13 +3646,21 @@ Cycle entry template (copy for each cycle):
 - Regime: falling (new lows, broad). Per §4.1 a Falling label turns MR and momentum off; I have not re-read the §4.1 thresholds this cycle, so the label stays unconfirmed (disclosed).
 - Buying power is $0, so no preview_scan runs were made (disclosed). Even with capital, AMD and NVDA would need the full MR gate set: gate 1 (a dated external cause sourced this cycle) has no source and would fail, and the Falling regime blocks MR. Trades 0 (0 forced).
 
+### Cycle 1868 - 2026-12-10 11:12 ET (hourly full cycle; Tier A window until 11:30; momentum window open)
+- Dedupe: last commit 16:02:41Z, run 16:12Z (9.8 min), proceed.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at 16:12Z vs official 12/9 closes: SPY 712.39 (-1.71%), QQQ 642.25 (-1.75%), SMH 422.63 (-3.01%), NVDA 127.65 (-3.89%), AMD 419.47 (-4.20%), MU 747.86 (+1.19%), MSFT 452.15 (-1.25%), META 655.37 (+0.65%), XLF 55.26 (-1.68%). A modest bounce off the 11:02 lows (SPY -1.85%, AMD -4.73%), still near the session lows; AMD and NVDA have not reached the Tier A 5% mark.
+- News (one hourly search, standard mode): nothing dated 12/10/2026 was returned. Results were older AMD items (2/4/2026, 4/29, 5/6/2026) and undated pieces, none tied to today. Rejected as causal evidence (unverifiable = FAIL); no cause is claimed.
+- Regime: falling, stabilizing slightly off the lows; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label change is claimed (disclosed).
+- Buying power is $0, so no preview_scan runs were made (disclosed). Even with capital, gate 1 (a dated external cause sourced this cycle) would fail for every candidate, so no entry was possible. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 11:02 ET",
+  "as_of": "2026-12-10 11:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3667,7 +3675,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 11:02 ET vs official 12/9 closes: SPY -1.85%, QQQ -1.99%, SMH -3.35%, NVDA -4.28%, AMD -4.73%, MU +0.13%, META +0.09%, XLF -1.66% (new session lows, AMD/NVDA nearing a 5% drop; no sourced causes); regime falling, unconfirmed. COST and RH report 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 11:12 ET vs official 12/9 closes: SPY -1.71%, QQQ -1.75%, SMH -3.01%, NVDA -3.89%, AMD -4.20%, MU +1.19%, META +0.65%, XLF -1.68% (modest bounce off 11:02 lows; search found nothing dated 12/10, no sourced cause); regime falling/stabilizing, unconfirmed. COST and RH report 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-10",
