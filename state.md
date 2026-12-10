@@ -3559,13 +3559,21 @@ Cycle entry template (copy for each cycle):
 - Regime: pre-market lower and steady, unconfirmed; to be read after 10:00 ET.
 - No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
 
+### Cycle 1856 - 2026-12-10 09:12 ET (hourly full cycle; pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 14:02:58Z, this run 14:12:39Z (about 9.7 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (latest extended-hours prints vs official 12/9 closes; thin pre-market, indicative only): SPY 717.21 (-1.04%), QQQ 645.59 (-1.24%), SMH 428.00 (-1.78%; last print 14:12:17Z), NVDA 131.48 (-1.01%), AMD 426.13 (-2.68%), MU 725.76 (-1.80%), MSFT 453.00 (-1.07%; last print 14:12:27Z), META 656.13 (+0.76%; last print 14:12:15Z), XLF 55.67 (-0.94%; last print 14:02:08Z, about 10 min stale, not a current read). Essentially unchanged from 09:02; steady weakness, no recovery in the last 30 minutes.
+- News (one WebSearch, standard mode): no source dated 12/10/2026 about pre-market futures was found. The results were undated or other-dated Benzinga/AOL/Stocktwits items (one undated Benzinga item pointed to late Oct 2026 by its content); all rejected. So the pre-market weakness has no sourced cause (eighth hourly search in a row to find nothing dated), and any news-based gate would FAIL (unverifiable). The earlier Fed-decision note remains unverified.
+- Regime: pre-market lower and steady (SPY about -1.0%), unconfirmed; to be read after 10:00 ET.
+- No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 09:02 ET",
+  "as_of": "2026-12-10 09:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3580,7 +3588,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 09:02 ET pre-market vs official 12/9 closes: SPY -1.02%, QQQ -1.18%, SMH -1.61%, AMD -2.41%, META +0.95% (no sourced causes); regime unconfirmed. COST and RH report 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 09:12 ET pre-market vs official 12/9 closes: SPY -1.04%, QQQ -1.24%, SMH -1.78%, AMD -2.68%, META +0.76% (no sourced causes); regime unconfirmed. COST and RH report 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-10",
