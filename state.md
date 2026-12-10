@@ -3697,13 +3697,20 @@ Cycle entry template (copy for each cycle):
 - Regime: falling (bounce failed, new lows in QQQ and NVDA). I have not re-read the §4.1 thresholds this cycle, so the label stays unconfirmed (disclosed).
 - Tier B: AMD (-4.54%), NVDA (-4.52%) and SMH (-3.39%, just under 3.5%) are at or near the 3.5% price leg on the day-over-day measure only; RSI and the intraday-open reference were not pulled (disclosed). Gate 1 (a dated external cause sourced this cycle) fails: no 12/10 source exists. Buying power is $0, so no preview_scan runs were made and nothing could be bought in any case (disclosed). Trades 0 (0 forced).
 
+### Cycle 1875 - 2026-12-10 12:22 ET (Tier B window; momentum window open)
+- Dedupe: last commit 17:12:59Z, run 17:22Z (9.6 min), proceed.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at 17:22Z vs official 12/9 closes: SPY 709.68 (-2.08%), QQQ 639.65 (-2.15%), SMH 421.24 (-3.33%), NVDA 126.87 (-4.48%), AMD 418.71 (-4.37%), MU 738.17 (-0.12%), MSFT 447.90 (-2.18%), META 648.19 (-0.46%), XLF 55.10 (-1.97%). Flat vs 12:12 (SPY -2.07%): the index is sitting on the -2.10% session low in a narrow range, no breakdown and no bounce. No sourced cause (no search this cycle; the 12:12 search found nothing dated 12/10; next search 13:12 ET).
+- Regime: falling, consolidating on the lows; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label change is claimed (disclosed).
+- Tier B: AMD (-4.37%) and NVDA (-4.48%) pass the 3.5% price leg on the day-over-day measure only (SMH -3.33% just short); RSI and the intraday-open reference were not pulled (disclosed). Gate 1 (a dated external cause sourced this cycle) fails: no 12/10 source exists. Buying power is $0, so no preview_scan runs were made and nothing could be bought in any case (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 12:12 ET",
+  "as_of": "2026-12-10 12:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3718,7 +3725,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 12:12 ET vs official 12/9 closes: SPY -2.07%, QQQ -2.17%, SMH -3.39%, NVDA -4.52%, AMD -4.54%, MU +0.02%, META -0.45%, XLF -1.82% (12:02 bounce faded, QQQ/NVDA new lows; search found nothing dated 12/10, no sourced cause, gate 1 fails); regime falling, unconfirmed. COST and RH report 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 12:22 ET vs official 12/9 closes: SPY -2.08%, QQQ -2.15%, SMH -3.33%, NVDA -4.48%, AMD -4.37%, MU -0.12%, META -0.46%, XLF -1.97% (consolidating on the lows, unchanged vs 12:12; no sourced causes, gate 1 fails); regime falling, unconfirmed. COST and RH report 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-10",
