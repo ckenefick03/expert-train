@@ -3521,13 +3521,27 @@ Cycle entry template (copy for each cycle):
 - Next-day watch (informational): AVGO and ADBE report 12/9 after the close (verified per the calendar); COST, RH, CIEN and others report 12/10, so those names are excluded from candidates on 12/10.
 - Open: the account has read $0.00 since the 11/20 close, when it was $398.81. Cause unverified (possible owner withdrawal or transfer, or a data fault). Question for the owner: was the $398.81 withdrawn or transferred on purpose? Trading resumes only if the balance is restored and verified.
 
+### Cycle 1852 - 2026-12-10 08:28 ET (PRE-OPEN brief, read-only, no orders; pre-market tape)
+- Correction/disclosure (12/9): (1) the :52 cycle at 20:52Z on 12/9 was skipped silently by the 6-minute dedupe rule (the 1851 close recap was about 5 minutes old); no other 12/9 cycle was skipped that I recorded. (2) Cycle 1851 quoted 15:47 ET prints, which are not closes; the official closes below differ materially: the market rallied hard in the last 13 minutes (e.g. SPY 15:47 print 720.56 vs official close 724.75; MU 716.37 vs 739.08; SMH 425.95 vs 435.76; MSFT 456.25 vs 457.89). My recap's wording "partial recovery" understated that; the official day change is in the next bullet.
+- Reconcile (live): account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Nothing to stop-check. Cause of the $0 balance (was $398.81 at the 11/20 close) still unverified.
+- Official closes 12/9 (sip-list-exchange-close): SPY 724.75, QQQ 653.69, SMH 435.76, NVDA 132.82, AMD 437.85, MU 739.08, AVGO 316.37, MSFT 457.89, META 651.17, AMZN 257.55, XLF 56.20, MRVL 153.88, LRCX 191.72, AMAT 325.98. Day change vs the 12/8 closes: SPY +0.05%, QQQ +0.61%, SMH +3.04%, NVDA +2.28%, AMD +4.51%, MU +11.11%, AVGO +1.39%, MSFT -3.98%, META -1.43%, AMZN -0.73%, XLF -0.30%, MRVL +4.83%, LRCX +1.46%, AMAT +3.04%.
+- Pre-market tape (13:27Z, latest extended-hours prints vs the 12/9 closes; thin, indicative): SPY 721.93 (-0.39%), QQQ 649.92 (-0.58%), SMH 433.00 (-0.63%; last print 13:26:46Z), NVDA 133.43 (+0.46%), AMD 431.00 (-1.56%), MU 729.30 (-1.32%), AVGO 325.11 (+2.76%), MSFT 456.00 (-0.41%), META 661.47 (+1.58%), AMZN 255.18 (-0.92%), XLF 56.02 (-0.32%; last print 13:25:32Z), MRVL 152.29 (-1.03%), LRCX 188.00 (-1.94%; last print 13:27:24Z), AMAT 319.96 (-1.85%; last print 13:25:37Z).
+- News (one WebSearch, standard): no source dated 12/9 or 12/10/2026 about Broadcom's or Adobe's results was found. Results were Broadcom reports from Jun 2026 and Dec 2025 and other-dated items; all rejected. So AVGO's +2.76% and META's +1.58% pre-market have no sourced cause, and I do not claim AVGO's results or reaction. The earlier calendar entry (AVGO and ADBE reporting 12/9 pm, verified) stands; AVGO's actual results are unverified.
+- Earnings (get_earnings_calendar, high-market-cap, 12/10-12/12, verified flags as returned): 12/10 am BIRK, EMLAF, KEN, UEC, CIEN (CIEN EPS 1.89 vs est 1.66, already reported); 12/10 pm RH, COST (est 4.93), FIZZ, PL; SKHSY 12/10 (timing not given). Names reporting within 2 trading days are excluded from candidates: COST, RH, FIZZ, PL, SKHSY. AVGO and ADBE reported (per the calendar) after the 12/9 close, so I treat AVGO as a post-earnings name with an unsourced gap and exclude it from candidates today.
+- Fed: possible Fed decision this week is unverified (a 12/9-12/10 meeting was only suggested by an untitled-year result); if it is today at 14:00 ET it is a volatility risk. No confirmation found.
+- Regime: pre-market tape lower (SPY -0.39%, QQQ -0.58%, semis weaker ex-NVDA); unconfirmed, to be read after 10:00 ET.
+- Watch list (informational; nothing is tradable at $0 buying power): 
+  - Mean-reversion (Tier A needs a 5% intraday drop, RSI(14,d) under 35, sector ETF down 2% or more; Tier B 3.5%/RSI under 45): LRCX (-1.94% pre), AMAT (-1.85%), AMD (-1.56%), MU (-1.32%, after +11.1% yesterday), MRVL (-1.03%). None is near a 5% drop; gate 1 (dated external cause sourced that cycle) would fail for all as nothing dated is sourced. Gate 4 (not a multi-week downtrend) is unchecked.
+  - Momentum (earliest 10:30 ET; needs a cited catalyst, relative strength at least 2 pts over peers and SPY, RVOL at least 1.3): META (+1.58% pre), NVDA (+0.46%), AVGO (+2.76%, post-earnings, excluded as above); none has a sourced catalyst, so all would FAIL the catalyst gate today.
+- No entry is possible ($0 buying power) and nothing was scanned (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-09 15:47 ET",
+  "as_of": "2026-12-10 08:28 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3542,10 +3556,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Day recap 12/9: account still $0.00 (cause unverified), 0 trades, P&L $0.00, flat overnight. 15:47 ET prints (not closes) vs official 12/8 closes: SPY -0.52%, QQQ -0.29%, SMH +0.72%, MU +7.7%, MSFT -4.33%; regime unconfirmed.",
+  "status_note": "Pre-open 12/10: account still $0.00 (cause unverified), no trade possible. Official 12/9 closes: SPY 724.75, QQQ 653.69, SMH 435.76, MSFT 457.89. Pre-market SPY -0.39%, QQQ -0.58%, AVGO +2.8% and META +1.6% (no sourced causes); COST and RH report 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "start_equity": null,
     "trades": 0,
     "forced": 0
