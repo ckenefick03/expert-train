@@ -3828,13 +3828,20 @@ Cycle entry template (copy for each cycle):
 - Regime: falling (slow bleed, new lows in SPY/XLF/MSFT); unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label change is claimed (disclosed).
 - Tier C is live until 15:30; I have not re-read Tier C's thresholds or its gate set (disclosed). Gate 1 (a dated external cause sourced this cycle) fails regardless: no 12/10 source exists. Gates 2-4 were not evaluated. Buying power is $0, so no preview_scan runs were made and nothing could be bought in any case (disclosed). The account is flat. Trades 0 (0 forced).
 
+### Cycle 1893 - 2026-12-10 15:22 ET (Tier C window until 15:30; last full entry cycle of the day)
+- Dedupe: last commit 20:12:47Z, run 20:22Z (9.6 min), proceed.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at 20:22Z vs official 12/9 closes: SPY 704.83 (-2.75%), QQQ 634.13 (-2.99%), SMH 418.00 (-4.08%), NVDA 126.43 (-4.81%), AMD 413.45 (-5.57%), MU 723.14 (-2.16%), MSFT 442.01 (-3.47%), META 645.20 (-0.92%), XLF 54.77 (-2.54%). The bleed continues into the last hour: new session lows for SPY, XLF and QQQ (QQQ -2.99% is a hair past the 14:02 low of -2.98%). NVDA (-4.81%) and AMD (-5.57%) are above their intraday lows. No sourced cause (no search this cycle; the 15:12 search found nothing dated 12/10; the next hourly search would be 16:12 ET, after the close).
+- Regime: falling, with the index at the day's lows into the close; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label change is claimed (disclosed).
+- Tier C closes at 15:30 ET, eight minutes from this log; there are no entries after that. I have not re-read Tier C's thresholds or its gate set (disclosed). Gate 1 (a dated external cause sourced this cycle) fails regardless: no 12/10 source exists. Gates 2-4 were not evaluated. Buying power is $0, so no preview_scan runs were made and nothing could be bought in any case (disclosed). The account is flat. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 15:12 ET",
+  "as_of": "2026-12-10 15:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3849,7 +3856,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 15:12 ET vs official 12/9 closes: SPY -2.69%, QQQ -2.89%, SMH -3.98%, NVDA -4.94%, AMD -5.39%, MU -1.77%, MSFT -3.56%, META -0.92%, XLF -2.51% (slow bleed, new lows in SPY/XLF/MSFT; search found nothing dated 12/10, no sourced cause, gate 1 fails); regime falling, unconfirmed. COST and RH report 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 15:22 ET vs official 12/9 closes: SPY -2.75%, QQQ -2.99%, SMH -4.08%, NVDA -4.81%, AMD -5.57%, MU -2.16%, MSFT -3.47%, META -0.92%, XLF -2.54% (bleed continues, new lows in SPY/QQQ/XLF; no sourced causes, gate 1 fails); regime falling, unconfirmed. COST and RH report 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-10",
