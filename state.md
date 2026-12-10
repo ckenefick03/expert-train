@@ -3543,13 +3543,21 @@ Cycle entry template (copy for each cycle):
 - Regime: pre-market lower and weakening, unconfirmed; to be read after 10:00 ET.
 - No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
 
+### Cycle 1854 - 2026-12-10 08:52 ET (pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 13:42:49Z, this run 13:52:47Z (about 10 min), proceed.
+- Reconcile: account 771144490 total value $0.00, cash $0.00, buying power $0.00; positions none; open orders none. Cause of the $0 balance still unverified.
+- Tape (latest extended-hours prints vs official 12/9 closes; thin pre-market, indicative only): SPY 717.44 (-1.01%), QQQ 645.08 (-1.32%), SMH 428.20 (-1.74%; last print 13:51:16Z), NVDA 131.85 (-0.73%), AMD 426.00 (-2.71%), MU 724.00 (-2.04%), MSFT 452.68 (-1.14%; last print 13:52:29Z), META 656.10 (+0.76%), XLF 55.74 (-0.82%; last print 13:52:00Z). The pre-market weakness deepened again (SPY -0.87% to -1.01%, QQQ -1.06% to -1.32%, SMH -1.40% to -1.74%, AMD -2.21% to -2.71%, MU -1.10% to -2.04%). No sourced cause (no dated 12/9 or 12/10/2026 coverage found so far); I do not attribute it to any event.
+- News: no search this cycle (the hourly search is on the :12 trigger, due at 09:12 ET).
+- Regime: pre-market clearly lower, unconfirmed; to be read after 10:00 ET.
+- No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 08:42 ET",
+  "as_of": "2026-12-10 08:52 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3564,7 +3572,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 08:42 ET pre-market vs official 12/9 closes: SPY -0.87%, QQQ -1.06%, SMH -1.40%, AMD -2.21%, META +0.82% (no sourced causes); regime unconfirmed. COST and RH report 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 08:52 ET pre-market vs official 12/9 closes: SPY -1.01%, QQQ -1.32%, SMH -1.74%, AMD -2.71%, MU -2.04%, META +0.76% (no sourced causes); regime unconfirmed. COST and RH report 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-10",
