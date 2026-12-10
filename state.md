@@ -3847,13 +3847,27 @@ Cycle entry template (copy for each cycle):
 - Tape at 20:42Z vs official 12/9 closes: SPY 705.63 (-2.64%), QQQ 635.39 (-2.80%), SMH 418.77 (-3.90%), NVDA 126.70 (-4.61%), AMD 415.38 (-5.13%), MU 723.23 (-2.14%), MSFT 442.23 (-3.42%), META 647.52 (-0.56%), XLF 54.78 (-2.53%). Flat to slightly lower vs 15:32 (SPY -2.63%, QQQ -2.77%, AMD -4.86%); the small bounce stalled, still above the 15:22 lows. No sourced cause (no search this cycle).
 - No new entries are allowed after 15:30 ET, so there was no gate check or scan (disclosed), and buying power is $0 in any case. The account is flat, so no hold-or-flat decision applies. Trades 0 (0 forced).
 
+### Cycle 1896 - 2026-12-10 15:50 ET (LAST cycle of the day, close recap; entry window closed at 15:30)
+- Run time: the recap trigger fired 20:50:43Z (15:50 ET); the last commit was 20:42:35Z, and this cycle is exempt from the 6-minute dedupe rule. The scheduled :52 cycle that follows will land inside the 6-minute window of this commit and is expected to be skipped silently by the dedupe rule; that skip will be disclosed at the 12/11 pre-open.
+- Stop checks and reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. There are no stops to check because nothing is held. Account still $0 since the 11/20 close (cause unverified).
+- Positions rolling overnight: NONE. The account is flat, so there is no thesis to defend and no hold-or-flat decision to log.
+- Late-session tape at 20:50Z (regular-session prints at 15:50 ET, NOT official closes) vs official 12/9 closes: SPY 705.28 (-2.69%), QQQ 635.26 (-2.82%), SMH 417.94 (-4.09%), NVDA 126.63 (-4.66%), AMD 414.26 (-5.39%), MU 720.56 (-2.51%), MSFT 442.31 (-3.40%), META 648.56 (-0.40%), XLF 54.74 (-2.61%). The official closes are not yet available and will be recorded at the 12/11 pre-open.
+- Day recap, 2026-12-10:
+  - What ran: every scheduled cycle (pre-open brief at 08:28 ET plus regular cycles from 08:38 ET through this recap, Cycles 1852-1896) ran and was logged and pushed; no cycle was missed. RobinhoodMCP disconnected and reconnected at three points (about 11:42, 14:52 and an earlier episode) and Claude_Docs and claude-code-remote disconnected once each; tools were reloaded each time and no stale data was used.
+  - Trades and skips: 0 trades, 0 forced. No scans were run because buying power was $0 all day; the entry gates were assessed on paper only, and gate 1 (a dated external cause sourced that cycle) would have failed every cycle because the hourly searches (09:12, 10:12, 11:12, 12:12, 13:12, 14:12, 15:12 ET) returned nothing dated 12/10/2026.
+  - Market: a broad, steady decline against the 12/9 closes. SPY traded from about -0.3% at the open to -2.75% at the 15:22 low (about -2.7% at 15:50); QQQ low -2.99%; SMH about -4%; AMD low -5.91% and NVDA about -4.5% to -5.4% on the day-over-day measure. MU and META held gains into 10:42 ET and then faded. No cause was sourced. Tier A (10:00-11:30), Tier B (11:30-14:30) and Tier C (14:30-15:30) windows passed with no entry; the Falling regime would have blocked mean-reversion in any case, though I did not re-read the §4.1 or Tier C thresholds today and the regime label was never confirmed (disclosed).
+  - P&L: $0.00 realized and unrealized. Start equity null (not charted, as account value is $0).
+  - Errors and disclosures: Cycle 1885's tape line carries a stray "NVDA 125.24 not used" fragment from drafting; the only NVDA print used there is 126.24 (-4.95%), as noted in that entry. RSI, intraday-open references and gates 2-4 were not evaluated on any cycle because buying power was $0.
+  - Open item: the account has read $0.00 since the 11/20 close (it held $398.81 then); whether the funds were withdrawn or transferred on purpose, or the reading is a data fault, is unverified and unanswered. No trade is possible until a balance is restored and verified.
+- Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 15:42 ET",
+  "as_of": "2026-12-10 15:50 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3868,7 +3882,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 15:42 ET vs official 12/9 closes: SPY -2.64%, QQQ -2.80%, SMH -3.90%, NVDA -4.61%, AMD -5.13%, MU -2.14%, MSFT -3.42%, META -0.56%, XLF -2.53% (bounce stalled above the 15:22 lows; entry window closed 15:30, no sourced causes); regime falling, unconfirmed. COST and RH report 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade; flat, nothing rolls overnight. 12/10 recap: 0 trades, P&L $0.00, steady decline (SPY about -2.7% at 15:50 ET vs official 12/9 closes; prints are not official closes), no sourced causes. COST and RH reported 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-10",
