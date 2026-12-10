@@ -3732,13 +3732,21 @@ Cycle entry template (copy for each cycle):
 - Regime: falling (persistent, broad, no bounce of size since 12:02). Per §4.1 a Falling label turns MR and momentum off; I have not re-read the §4.1 thresholds this cycle, so the label stays unconfirmed (disclosed).
 - Tier B (the live tier; Tier A's window ended 11:30): AMD (-5.12%), NVDA (-4.99%) and SMH (-3.80%) pass the 3.5% price leg on the day-over-day measure only; RSI and the intraday-open reference were not pulled (disclosed). Gate 1 (a dated external cause sourced this cycle) fails: no 12/10 source exists. Gate 4 (not a multi-week downtrend) and the neutral-or-better fundamental datapoint were not checked. Buying power is $0, so no preview_scan runs were made and nothing could be bought in any case (disclosed). Trades 0 (0 forced).
 
+### Cycle 1880 - 2026-12-10 13:12 ET (hourly full cycle; Tier B window; momentum window open)
+- Dedupe: last commit 18:02:43Z, run 18:12Z (9.9 min), proceed.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at 18:12Z vs official 12/9 closes: SPY 706.80 (-2.48%), QQQ 636.18 (-2.68%), SMH 418.24 (-4.02%), NVDA 125.97 (-5.16%), AMD 413.92 (-5.47%), MU 728.49 (-1.43%), MSFT 444.35 (-2.96%), META 646.01 (-0.79%), XLF 54.94 (-2.25%). Another leg lower for the semis and the Nasdaq (new session lows in SMH, NVDA, AMD, QQQ, SPY, MU); MSFT, META and XLF are roughly flat vs 13:02. NVDA and AMD are now both past -5% on the day-over-day measure.
+- News (one hourly search, standard mode): nothing dated 12/10/2026 was returned. Results were older tech selloffs (2/3/2026, June 2026, an undated CBS report on a two-day AI-profits selloff naming Alphabet, SpaceX and Nvidia, a Kiplinger piece with no date) and 2025 items. None is tied to today, so all are rejected as causal evidence (unverifiable = FAIL) and no cause is claimed.
+- Regime: falling (semis leading, persistent lower lows, no bounce of size since 12:02). Per §4.1 a Falling label turns MR and momentum off; I have not re-read the §4.1 thresholds this cycle, so the label stays unconfirmed (disclosed).
+- Tier B: NVDA (-5.16%), AMD (-5.47%) and SMH (-4.02%) clear the 3.5% price leg on the day-over-day measure only; RSI and the intraday-open reference were not pulled (disclosed). Gate 1 (a dated external cause sourced this cycle) fails: no 12/10 source exists. Gates 2-4 were not evaluated. Buying power is $0, so no preview_scan runs were made and nothing could be bought in any case (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 13:02 ET",
+  "as_of": "2026-12-10 13:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3753,7 +3761,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade. 13:02 ET vs official 12/9 closes: SPY -2.45%, QQQ -2.60%, SMH -3.80%, NVDA -4.99%, AMD -5.12%, MU -1.10%, META -0.90%, XLF -2.31% (grind lower continues, new session lows in all names; no sourced causes, gate 1 fails); regime falling, unconfirmed. COST and RH report 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade. 13:12 ET vs official 12/9 closes: SPY -2.48%, QQQ -2.68%, SMH -4.02%, NVDA -5.16%, AMD -5.47%, MU -1.43%, META -0.79%, XLF -2.25% (another leg lower in semis; search found nothing dated 12/10, no sourced cause, gate 1 fails); regime falling, unconfirmed. COST and RH report 12/10 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-10",
