@@ -4014,13 +4014,20 @@ Cycle entry template (copy for each cycle):
 - Regime: rising, with a first pullback; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label is claimed (disclosed).
 - Tier B (mean-reversion): nothing on my list is down 3.5% on the day (the weakest, MSFT, is -0.02%), so the price leg is not met anywhere. Momentum: the catalyst gate (a real cited catalyst, sourced this cycle) fails; relative-strength, RVOL, spread and higher-low checks were not run (disclosed). Buying power is $0, so no scans were run and nothing could be bought in any case. Trades 0 (0 forced).
 
+### Cycle 1917 - 2026-12-11 11:52 ET (Tier B window; momentum window open)
+- Dedupe: last commit 16:42:37Z, run 16:52Z (10.0 min), proceed.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at 16:52Z (regular-session prints) vs the official 12/10 closes: SPY 709.16 (+0.80%), QQQ 642.23 (+1.52%), SMH 425.69 (+2.95%), NVDA 126.23 (+0.53%), AMD 420.21 (+3.13%), MU 757.10 (+6.67%), MSFT 440.19 (-0.32%), META 683.00 (+5.18%), XLF 54.80 (+0.23%). Flat to slightly lower vs 11:42 (SPY +0.87% to +0.80%, QQQ +1.59% to +1.52%); a narrow consolidation below the 11:32 highs. MSFT drifted back to -0.32%. No sourced cause (no search this cycle; the 11:12 search found nothing dated 12/10 or 12/11; next search 12:12 ET).
+- Regime: rising, consolidating; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label is claimed (disclosed).
+- Tier B (mean-reversion): nothing on my list is down 3.5% on the day (the weakest, MSFT, is -0.32%), so the price leg is not met anywhere. Momentum: the catalyst gate (a real cited catalyst, sourced this cycle) fails; relative-strength, RVOL, spread and higher-low checks were not run (disclosed). Buying power is $0, so no scans were run and nothing could be bought in any case. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-11 11:42 ET",
+  "as_of": "2026-12-11 11:52 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4035,7 +4042,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade; flat. 11:42 ET vs official 12/10 closes: SPY +0.87%, QQQ +1.59%, SMH +2.87%, NVDA +0.45%, AMD +3.00%, MU +6.42%, META +5.20%, MSFT -0.02%, XLF +0.31% (first pullback since 10:32; no sourced causes, catalyst gate fails; nothing down 3.5% for Tier B); regime unconfirmed. ORCL reports 12/14 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade; flat. 11:52 ET vs official 12/10 closes: SPY +0.80%, QQQ +1.52%, SMH +2.95%, NVDA +0.53%, AMD +3.13%, MU +6.67%, META +5.18%, MSFT -0.32%, XLF +0.23% (narrow consolidation below the 11:32 highs; no sourced causes, catalyst gate fails; nothing down 3.5% for Tier B); regime unconfirmed. ORCL reports 12/14 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-11",
