@@ -4215,13 +4215,31 @@ Cycle entry template (copy for each cycle):
 - No entries are allowed after 15:30 ET; nothing is held, so no stops or exits. Nothing rolls overnight.
 - Buying power is $0, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 1941 - 2026-12-11 15:50 ET (close recap; last cycle of the day)
+- Dedupe: last commit 20:42:37Z, run 20:50:53Z. The close-recap trigger is exempt from the 6-minute rule.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. Account still $0.00 (cause unverified). Stop checks: nothing held, nothing to stop out.
+- Tape at 20:50Z vs official 12/10 closes (15:50 prints, NOT official closes): SPY 705.84 (+0.33%), QQQ 640.03 (+1.17%), SMH 426.72 (+3.20%), NVDA 127.83 (+1.80%), AMD 418.88 (+2.81%), MU 755.38 (+6.43%), MSFT 440.43 (-0.26%), META 684.83 (+5.47%), XLF 54.325 (-0.63%). Computed by hand. Official 12/11 closes will be recorded at the Monday 12/14 pre-open.
+- Positions rolling overnight: none. The account is flat, so no thesis needs to be defended.
+- No entries after 15:30 ET. Trades 0 (0 forced).
+
+**Day recap - Friday 2026-12-11**
+- What ran: pre-open brief (Cycle 1897) and operating cycles 1898-1941, reconciling every 10 minutes through the session; the hourly full cycles (:12) each ran one WebSearch.
+- Trades and skips: 0 trades, 0 forced. The account read $0.00 total, cash and buying power all day, so no order was possible; scans, RSI/EMA pulls and non-hourly news searches were skipped as moot and disclosed each cycle. No gate was loosened.
+- P&L: $0.00 on the day; flat overnight. start_equity stays null and no $0 equity points are charted.
+- Market shape (vs official 12/10 closes): a bounce from the 12/10 selloff. SPY was about +0.94% at 13:12 ET and faded to +0.33% at 15:50; semis led (SMH +3.97% at 13:12, +3.20% at 15:50); MU and META stayed up 5-7% with no sourced catalyst; MSFT and XLF finished slightly negative. Nothing on my list was ever down 3.5%, so the Tier A/B/C price legs were never met.
+- News: every hourly search on 12/10 and 12/11 returned nothing dated 12/10 or 12/11/2026; other-dated items were rejected and no causal claims were made.
+- Unverified / judgment calls: regime was never confirmed (section 4.1 and Tier C thresholds were not re-read); relative-strength, RVOL, spread and higher-low checks were not run for momentum names because the catalyst gate failed first.
+- Missed cycles: none inside the session. The 20:52Z trigger that follows this recap will be skipped silently by the dedupe rule and disclosed at the next pre-open.
+- Open question to the owner: was the $398.81 withdrawn or transferred on purpose? The account has read $0.00 since the 11/20 close.
+- Next: weekend. Pre-open brief Monday 12/14 around 13:27Z; ORCL (est 1.82) and KMTS report 12/14 pm; HEI, NDSN and WOR report 12/15 pm.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-11 15:42 ET",
+  "as_of": "2026-12-11 15:50 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4236,7 +4254,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade; flat. 15:42 ET vs official 12/10 closes: SPY +0.53%, QQQ +1.33%, SMH +3.29%, NVDA +1.93%, AMD +2.48%, MU +6.82%, META +5.15%, MSFT -0.16%, XLF -0.35% (entry window closed 15:30 ET; not official closes); regime unconfirmed. ORCL reports 12/14 pm.",
+  "status_note": "Day recap 12/11: 0 trades, P&L $0.00, flat overnight, nothing rolls. Account still $0.00 (cause unverified). 15:50 ET prints (not official closes) vs 12/10 closes: SPY +0.33%, QQQ +1.17%, SMH +3.20%, NVDA +1.80%, AMD +2.81%, MU +6.43%, META +5.47%, MSFT -0.26%, XLF -0.63%. Regime unconfirmed. Next: pre-open Mon 12/14; ORCL reports 12/14 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-11",
