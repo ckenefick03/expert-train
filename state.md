@@ -3935,13 +3935,20 @@ Cycle entry template (copy for each cycle):
 - Regime: bouncing, semis leading; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label is claimed (disclosed).
 - No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
 
+### Cycle 1906 - 2026-12-11 10:02 ET (Tier A window opens; momentum not before 10:30 ET)
+- Dedupe: last commit 14:52:51Z, run 15:02Z (9.8 min), proceed.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at 15:02Z (regular-session prints) vs the official 12/10 closes: SPY 702.77 (-0.10%), QQQ 633.07 (+0.07%), SMH 415.60 (+0.51%), NVDA 124.75 (-0.65%), AMD 408.17 (+0.18%), MU 728.35 (+2.62%), MSFT 438.02 (-0.81%), META 666.15 (+2.59%), XLF 54.54 (-0.24%). The 09:52 semis spike faded back by about two-thirds (SMH +1.51% to +0.51%, AMD +1.57% to +0.18%, MU +4.37% to +2.62%, QQQ +0.50% to +0.07%); the index is slightly below Thursday's close. A choppy, two-way tape with no trend yet. No sourced cause (no search this cycle; the 09:12 search found nothing dated 12/10 or 12/11; next search 10:12 ET).
+- Regime: choppy, flat; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label is claimed (disclosed).
+- Tier A opens at 10:00 ET, but buying power is $0, so no scans were run and nothing could be bought (disclosed). For the record, no name on my list is down 5% on the day (the weakest, NVDA, is -0.65%), so the Tier A price leg is not met on any of them. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-11 09:52 ET",
+  "as_of": "2026-12-11 10:02 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3956,7 +3963,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade; flat. 09:52 ET vs official 12/10 closes: SPY +0.09%, QQQ +0.50%, SMH +1.51%, NVDA +0.14%, AMD +1.57%, MU +4.37%, META +3.34%, MSFT -0.94%, XLF -0.37% (semis rallying hard after the 09:42 fade; no sourced causes); regime unconfirmed. ORCL reports 12/14 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade; flat. 10:02 ET vs official 12/10 closes: SPY -0.10%, QQQ +0.07%, SMH +0.51%, NVDA -0.65%, AMD +0.18%, MU +2.62%, META +2.59%, MSFT -0.81%, XLF -0.24% (09:52 semis spike faded, choppy; no sourced causes); regime unconfirmed. ORCL reports 12/14 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-11",
