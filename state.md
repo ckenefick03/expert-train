@@ -3964,13 +3964,20 @@ Cycle entry template (copy for each cycle):
 - Regime: rising; unconfirmed. Per §4.1 a rising or stable regime would turn momentum on and mean-reversion off, but I have not re-read the §4.1 thresholds this cycle, so no label is claimed (disclosed).
 - Momentum (earliest 10:30 ET) is now live in principle: the strongest names on my list are MU (+5.74%), META (+4.34%), SMH (+2.11%) and AMD (+2.31%), but I did not run relative-strength, RVOL, spread or higher-low checks, and the catalyst gate (a real cited catalyst) has no source; it fails. Mean-reversion has nothing down 5% on the day. Buying power is $0, so no scans were run and nothing could be bought in any case (disclosed). Trades 0 (0 forced).
 
+### Cycle 1910 - 2026-12-11 10:42 ET (Tier A window; momentum window open)
+- Dedupe: last commit 15:32:55Z, run 15:42Z (9.6 min), proceed.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at 15:42Z (regular-session prints) vs the official 12/10 closes: SPY 707.11 (+0.51%), QQQ 638.50 (+0.93%), SMH 421.40 (+1.91%), NVDA 125.64 (+0.06%), AMD 414.12 (+1.64%), MU 749.41 (+5.58%), MSFT 440.52 (-0.24%), META 676.39 (+4.16%), XLF 54.87 (+0.36%). Holding the 10:32 gains with a slight give-back in the Nasdaq and semis (QQQ +1.02% to +0.93%, SMH +2.11% to +1.91%, AMD +2.31% to +1.64%); SPY unchanged at +0.51%. No sourced cause (no search this cycle; the 10:12 search found nothing dated 12/10 or 12/11; next search 11:12 ET).
+- Regime: firm, consolidating the morning gains; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label is claimed (disclosed).
+- Momentum: MU (+5.58%) and META (+4.16%) lead, but the catalyst gate (a real cited catalyst) has no source and fails, and relative-strength, RVOL, spread and higher-low checks were not run (disclosed). Mean-reversion: nothing is down 5% on the day. Buying power is $0, so no scans were run and nothing could be bought in any case. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-11 10:32 ET",
+  "as_of": "2026-12-11 10:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3985,7 +3992,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade; flat. 10:32 ET vs official 12/10 closes: SPY +0.51%, QQQ +1.02%, SMH +2.11%, NVDA +0.18%, AMD +2.31%, MU +5.74%, META +4.34%, MSFT -0.35%, XLF +0.29% (broad lift to session highs; no sourced causes, momentum catalyst gate would fail); regime unconfirmed, leaning rising. ORCL reports 12/14 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade; flat. 10:42 ET vs official 12/10 closes: SPY +0.51%, QQQ +0.93%, SMH +1.91%, NVDA +0.06%, AMD +1.64%, MU +5.58%, META +4.16%, MSFT -0.24%, XLF +0.36% (holding gains, slight give-back in semis; no sourced causes, catalyst gate would fail); regime unconfirmed. ORCL reports 12/14 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-11",
