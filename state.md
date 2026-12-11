@@ -3892,13 +3892,20 @@ Cycle entry template (copy for each cycle):
 - Regime: flat pre-market; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label is claimed (disclosed).
 - No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
 
+### Cycle 1900 - 2026-12-11 09:02 ET (pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 13:52:54Z, run 14:02Z (9.7 min), proceed.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified).
+- Tape at about 14:02Z (extended-hours prints) vs the official 12/10 closes: SPY 703.08 (-0.06%), QQQ 633.53 (+0.15%), SMH 416.18 (+0.65%), NVDA 126.07 (+0.40%), AMD 410.50 (+0.75%), MU 726.26 (+2.32%), MSFT 438.50 (-0.70%), META 659.67 (+1.59%), XLF 54.67 (0.00%, last print 13:56:41Z, about 6 minutes old). Unchanged in shape from 08:52 ET: the index is flat on the 12/10 close, semis and META modestly up, MSFT modestly down; thin pre-market volume, no confirmation. No sourced cause (no search this cycle; the hourly search is due at the 09:12 ET trigger).
+- Regime: flat pre-market; unconfirmed. I have not re-read the §4.1 thresholds this cycle, so no label is claimed (disclosed).
+- No entries are allowed before 10:00 ET and buying power is $0, so no scans were run (disclosed). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-11 08:52 ET",
+  "as_of": "2026-12-11 09:02 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3913,7 +3920,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade; flat. 08:52 ET pre-market vs official 12/10 closes: SPY +0.01%, QQQ +0.19%, SMH +0.73%, NVDA +0.32%, AMD +0.63%, MU +2.35%, META +1.42%, MSFT -0.68%, XLF -0.02% (flat vs 08:42; no sourced causes); regime unconfirmed. ORCL reports 12/14 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade; flat. 09:02 ET pre-market vs official 12/10 closes: SPY -0.06%, QQQ +0.15%, SMH +0.65%, NVDA +0.40%, AMD +0.75%, MU +2.32%, META +1.59%, MSFT -0.70%, XLF 0.00% (unchanged in shape vs 08:52; no sourced causes); regime unconfirmed. ORCL reports 12/14 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-11",
