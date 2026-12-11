@@ -4089,13 +4089,22 @@ Cycle entry template (copy for each cycle):
 - Tier B: nothing down 3.5%. Momentum: no sourced catalyst for MU or META; gate fails.
 - Buying power is $0, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 1927 - 2026-12-11 13:32 ET (Tier B window; momentum window open)
+- Dedupe: last commit 18:22:43Z, run 18:32:42Z, about 10 min, passed.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. Account still $0.00 (cause unverified).
+- Tape at 18:32Z vs official 12/10 closes: SPY 709.44 (+0.84%), QQQ 643.46 (+1.72%), SMH 428.96 (+3.74%), NVDA 128.29 (+2.17%), AMD 420.51 (+3.20%), MU 759.86 (+7.06%), MSFT 441.77 (+0.04%), META 684.80 (+5.46%), XLF 54.635 (-0.06%). Computed by hand; flat-to-firm midday range.
+- News: no search this cycle (not the hourly cycle, no passing candidate). The 13:12 search found nothing dated 12/10 or 12/11.
+- Regime: unconfirmed (section 4.1 thresholds not re-read).
+- Tier B: nothing down 3.5%. Momentum: no sourced catalyst for MU or META; gate fails.
+- Buying power is $0, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-11 13:22 ET",
+  "as_of": "2026-12-11 13:32 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4110,7 +4119,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade; flat. 13:22 ET vs official 12/10 closes: SPY +0.82%, QQQ +1.65%, SMH +3.63%, NVDA +1.81%, AMD +3.16%, MU +6.96%, META +5.52%, MSFT -0.05%, XLF -0.03% (no sourced causes, catalyst gate fails; nothing down 3.5% for Tier B); regime unconfirmed. ORCL reports 12/14 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade; flat. 13:32 ET vs official 12/10 closes: SPY +0.84%, QQQ +1.72%, SMH +3.74%, NVDA +2.17%, AMD +3.20%, MU +7.06%, META +5.46%, MSFT +0.04%, XLF -0.06% (no sourced causes, catalyst gate fails; nothing down 3.5% for Tier B); regime unconfirmed. ORCL reports 12/14 pm.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-11",
