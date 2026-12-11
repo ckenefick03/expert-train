@@ -3861,13 +3861,30 @@ Cycle entry template (copy for each cycle):
   - Open item: the account has read $0.00 since the 11/20 close (it held $398.81 then); whether the funds were withdrawn or transferred on purpose, or the reading is a data fault, is unverified and unanswered. No trade is possible until a balance is restored and verified.
 - Trades 0 (0 forced).
 
+### Cycle 1897 - 2026-12-11 08:28 ET PRE-OPEN BRIEF (read-only, no orders; no entries before 10:00 ET)
+- Run: the pre-open trigger fired 13:27:20Z (08:27 ET); the last commit was 12/10 20:51:10Z (the close recap), so the dedupe rule does not apply.
+- Disclosures about 12/10 (corrections, appended per the append-only rule):
+  - The scheduled 20:52Z cycle on 12/10 was skipped silently by the 6-minute dedupe rule (the recap commit landed at 20:51:10Z).
+  - The 12/10 close recap (Cycle 1896) used 15:50 ET prints, which are not official closes, and its framing understated the final leg. The official 12/10 closes are below: SPY 703.50 (-2.93% vs 12/9), against the 15:50 print of 705.28 (-2.69%). So the day's low was the close itself, not the 15:22 low (SPY -2.75%) that the recap named, and the closing ten minutes fell about another 0.25%. The recap's phrase "SPY low -2.75% at 15:22" should read "intraday low into the close; official close -2.93%".
+  - The same recap said RobinhoodMCP disconnected "at three points (about 11:42, 14:52 and an earlier episode)". Only two reconnects are confirmed in this log (Cycle 1871 at 11:42 ET and Cycle 1890 at 14:52 ET); the "three" and "an earlier episode" were not verified.
+- Reconcile: total $0.00, cash $0.00, buying power $0.00, no positions, no open orders. Account still $0 since the 11/20 close (cause unverified). Nothing is held, so there are no stop checks.
+- Official 12/10 closes (sip-list-exchange-close) and day change vs the official 12/9 closes: SPY 703.50 (-2.93%), QQQ 632.60 (-3.23%), SMH 413.49 (-5.11%), NVDA 125.57 (-5.46%), AMD 407.45 (-6.94%), MU 709.77 (-3.97%), AVGO 322.66 (+1.99%), MSFT 441.60 (-3.56%), META 649.34 (-0.28%), AMZN 249.89 (-2.97%), XLF 54.67 (-2.72%), MRVL 145.17 (-5.66%), LRCX 177.87 (-7.22%), AMAT 296.90 (-8.92%).
+- Pre-market tape at about 13:27Z (extended-hours prints; XLF's last print is 13:09Z, about 18 minutes old, so treat it as stale) vs the official 12/10 closes: SPY 704.46 (+0.14%), QQQ 635.13 (+0.40%), SMH 417.88 (+1.06%), NVDA 126.20 (+0.50%), AMD 411.93 (+1.10%), MU 728.48 (+2.64%), AVGO 327.01 (+1.35%), MSFT 440.00 (-0.36%), META 664.00 (+2.26%), AMZN 251.22 (+0.53%), XLF 54.70 (+0.05%, stale), MRVL 146.00 (+0.57%), LRCX 180.68 (+1.58%, last print 13:24Z), AMAT 301.15 (+1.43%). A modest bounce after the 12/10 selloff, led by semis and META; nothing here is a confirmed turn.
+- News (one search this cycle, standard mode): nothing dated 12/11/2026 or 12/10/2026 was returned. Results were older premarket reports (4/24/2026, 6/8/2026, 9/8/2026 and 2025 items). None is tied to today, so all are rejected as causal evidence (unverifiable = FAIL) and no cause is claimed for the 12/10 selloff or this pre-market bounce. This is the first search on 12/11 and the eighth consecutive search with nothing dated 12/10 or 12/11.
+- Earnings (get_earnings_calendar, high market cap): nothing for 12/11-12/13. ORCL reports 12/14 after the close (est EPS 1.82, verified), so ORCL is excluded under the two-trading-day rule, and I treat AI/semis names as sympathy-sensitive to it; KMTS also 12/14 pm, HEI, NDSN and WOR 12/15 pm.
+- Regime: pre-market bounce after a broad 12/10 selloff (SPY -2.93%); unconfirmed. I have not re-read the §4.1 thresholds, so no label is claimed (disclosed). No entries are possible before 10:00 ET and buying power is $0, so no scans were run (disclosed).
+- Watch candidates (informational only; the account has no buying power, and gate 1 would fail without a dated, sourced cause):
+  - Mean-reversion (day-over-day drops from the official closes): AMAT (-8.92%), LRCX (-7.22%), AMD (-6.94%), MRVL (-5.66%), NVDA (-5.46%). All are bouncing pre-market (+0.5% to +1.6%), so a 12/11 drop test would start from higher prints; no cause is sourced.
+  - Momentum: META (+2.26% pre-market, no sourced catalyst, 12/10 only -0.28% vs peers -3% to -7%, relative strength for the day), MU (+2.64% pre-market, but -3.97% on 12/10, held by no catalyst), AMZN (+0.53% pre-market). AVGO (+1.35% pre-market) is excluded as post-earnings. Foreign ADRs fail; cap and volume screens not re-verified today.
+- Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-10 15:50 ET",
+  "as_of": "2026-12-11 08:28 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -3882,10 +3899,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Account still $0.00 (cause unverified), no trade; flat, nothing rolls overnight. 12/10 recap: 0 trades, P&L $0.00, steady decline (SPY about -2.7% at 15:50 ET vs official 12/9 closes; prints are not official closes), no sourced causes. COST and RH reported 12/10 pm.",
+  "status_note": "Account still $0.00 (cause unverified), no trade; flat. Official 12/10 closes: SPY 703.50 (-2.93% on the day), QQQ -3.23%, SMH -5.11%, AMD -6.94%, AMAT -8.92%. 08:28 ET pre-market bounce vs those closes: SPY +0.14%, QQQ +0.40%, SMH +1.06%, AMD +1.10%, META +2.26% (no sourced causes); regime unconfirmed. ORCL reports 12/14 pm.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "start_equity": null,
     "trades": 0,
     "forced": 0
