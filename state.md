@@ -4367,13 +4367,21 @@ Cycle entry template (copy for each cycle):
 - Regime: unconfirmed (section 4.1 thresholds not re-read).
 - Tier A: nothing on my list is down 5% (weakest META -1.61%). Momentum: no sourced catalyst for MU or AMD, and the leaders are fading; the catalyst gate fails. No scans were run, since buying power is $0. Trades 0 (0 forced).
 
+### Cycle 1958 - 2026-12-14 11:12 ET (hourly full cycle; Tier A window; momentum window open)
+- Dedupe: last commit 16:02:41Z, run 16:12:31Z, about 9.8 min, passed.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. Nothing to stop-check.
+- Tape at 16:12Z (regular session) vs official 12/11 closes: SPY 708.13 (+0.40%), QQQ 645.27 (+0.73%), SMH 430.18 (+0.74%), NVDA 127.845 (+0.25%), AMD 427.195 (+1.65%), MU 787.06 (+4.01%), MSFT 436.39 (-0.80%), META 676.80 (-1.53%), XLF 54.20 (-0.20%). Computed by hand; small bounce from 11:02, MSFT and META still the weak spots.
+- News (hourly search, one WebSearch, aimed at the META/MSFT weakness): nothing dated 12/14/2026. Every result was from 2023-2026 earnings-season coverage (for example the January 29, 2026 MSFT/META moves) and does not describe today; rejected. No cause is claimed for the META/MSFT weakness; catalyst gate fails (unverifiable = FAIL).
+- Regime: unconfirmed (section 4.1 thresholds not re-read).
+- Tier A: nothing on my list is down 5% (weakest META -1.53%). Tier B opens at 11:30. Momentum: no sourced catalyst for MU or AMD; gate fails. No scans were run, since buying power is $0. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-14 11:02 ET",
+  "as_of": "2026-12-14 11:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4388,7 +4396,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/14: account $0.00 (owner withdrew the money on purpose), no trade; flat. 11:02 ET vs official 12/11 closes: SPY +0.33%, QQQ +0.63%, SMH +0.58%, NVDA +0.18%, AMD +1.64%, MU +3.49%, MSFT -0.74%, META -1.61%, XLF -0.17% (morning gains fading; nothing down 5% for Tier A; no sourced cause). ORCL reports 12/14 pm, MU 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/14: account $0.00 (owner withdrew the money on purpose), no trade; flat. 11:12 ET vs official 12/11 closes: SPY +0.40%, QQQ +0.73%, SMH +0.74%, NVDA +0.25%, AMD +1.65%, MU +4.01%, MSFT -0.80%, META -1.53%, XLF -0.20% (small bounce; nothing down 5% for Tier A; no sourced cause, search found nothing dated 12/14). ORCL reports 12/14 pm, MU 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-14",
