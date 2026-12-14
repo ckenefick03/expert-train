@@ -4593,13 +4593,32 @@ Cycle entry template (copy for each cycle):
 - Regime: unconfirmed (section 4.1 thresholds not re-read).
 - No entries are allowed after 15:30 ET; nothing is held, so no stops or exits. Nothing rolls overnight. Buying power is $0, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 1986 - 2026-12-14 15:50 ET (close recap; last cycle of the day)
+- Dedupe: last commit 20:42:37Z, run 20:50:57Z. The close-recap trigger is exempt from the 6-minute rule.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. Stop checks: nothing held, nothing to stop out.
+- Tape at 20:50Z vs official 12/11 closes (15:50 prints, NOT official closes): SPY 699.90 (-0.76%), QQQ 635.27 (-0.83%), SMH 419.44 (-1.78%), NVDA 124.91 (-2.06%), AMD 412.64 (-1.82%), MU 763.645 (+0.91%), MSFT 428.82 (-2.52%), META 661.375 (-3.78%), XLF 53.78 (-0.98%). Computed by hand. Official 12/14 closes will be recorded at the Tuesday 12/15 pre-open.
+- Positions rolling overnight: none. The account is flat, so no thesis needs to be defended.
+- No entries after 15:30 ET. Trades 0 (0 forced).
+
+**Day recap - Monday 2026-12-14**
+- What ran: pre-open brief (Cycle 1942) and operating cycles 1943-1985, reconciling every 10 minutes through the session; the hourly full cycles (:12) each ran one WebSearch (09:12 through 15:12 ET).
+- Trades and skips: 0 trades, 0 forced. The account read $0.00 total, cash and buying power all day (the owner withdrew the money; logged in Cycle 1942), so no order was possible; scans, RSI/EMA pulls and non-hourly news searches were skipped as moot and disclosed each cycle. No gate was loosened.
+- P&L: $0.00 on the day; flat overnight. start_equity stays null and no $0 equity points are charted.
+- Market shape (vs official 12/11 closes): the day opened with a rally led by semis (SPY about +0.8% and MU about +5.5% around 09:42-09:52 ET), then faded steadily through midday and made new lows into the close (15:50 prints: SPY -0.76%, SMH -1.78%, MSFT -2.52%, META -3.78%). META first touched the -3.5% mark around 12:22 ET and hovered near it; MU stayed positive all day but gave back most of its morning gain.
+- News: every hourly search returned nothing dated 12/14/2026 describing the market or any cause; other-dated items were rejected or used as background only. No causal claims were made.
+- Unverified / judgment calls: regime was never confirmed (section 4.1 and Tier A/B/C thresholds were not re-read); META's days-low drop was never tested against RSI or the Tier B/C legs beyond the price line, because gate 1 (a dated external cause) failed and the account had no buying power.
+- Disclosures: Cycle 1963's tape line carried a stray drafting fragment ("NVDA 125.25... corrected"), corrected in the same entry. RobinhoodMCP disconnected and reconnected at Cycle 1979; tools were reloaded and no data was lost. The Friday 12/11 recap's 15:50 prints differed from the official closes (corrected in Cycle 1942).
+- Missed cycles: none inside the session. The 20:52Z trigger that follows this recap will be skipped silently by the dedupe rule and disclosed at the next pre-open.
+- Owner: the owner said on 12/11 that they withdrew the money on purpose. They have not yet answered whether to keep logging, pause the scheduled cycles, or leave them running; no schedule was changed.
+- Next: Tuesday 12/15 pre-open around 13:27Z. ORCL (est 1.82) and KMTS reported after the close today; I have no result and will not guess. NDSN, HEI and WOR report 12/15 pm; JBL, ABM, TTC, LEN and MLKN on 12/16; MU (est 38.26) and NKE on 12/17 pm.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-14 15:42 ET",
+  "as_of": "2026-12-14 15:50 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4614,7 +4633,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/14: account $0.00 (owner withdrew the money on purpose), no trade; flat. 15:42 ET vs official 12/11 closes: SPY -0.75%, QQQ -0.81%, SMH -1.65%, NVDA -2.06%, AMD -1.67%, MU +1.26%, MSFT -2.53%, META -3.92%, XLF -0.91% (slide into the close; not official closes; no sourced cause). ORCL reports 12/14 pm, MU 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "Day recap 12/14: 0 trades, P&L $0.00, flat overnight, nothing rolls. Account $0.00 (owner withdrew the money on purpose). 15:50 ET prints (not official closes) vs 12/11 closes: SPY -0.76%, QQQ -0.83%, SMH -1.78%, NVDA -2.06%, AMD -1.82%, MU +0.91%, MSFT -2.52%, META -3.78%, XLF -0.98%. Regime unconfirmed. Awaiting the owner on whether to pause the cycles. Next: pre-open Tue 12/15; ORCL reported after the close (result not known).",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-14",
