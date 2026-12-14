@@ -4271,13 +4271,21 @@ Cycle entry template (copy for each cycle):
 - Regime: unconfirmed (section 4.1 thresholds not re-read).
 - Entry windows are closed until 10:00 ET and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 1946 - 2026-12-14 09:12 ET (hourly full cycle; pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 14:02:55Z, run 14:12:31Z, about 9.6 min, passed.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. Nothing to stop-check.
+- Tape at 14:12Z (extended-hours last trades) vs official 12/11 closes: SPY 707.91 (+0.37%), QQQ 642.21 (+0.26%), SMH 427.30 (+0.06%), NVDA 127.50 (-0.02%), AMD 420.80 (+0.12%), MU 767.04 (+1.36%), MSFT 439.60 (-0.07%), META 685.00 (-0.34%), XLF 54.62 (+0.57%, last trade 13:56Z, stale). Computed by hand; thin pre-market, gently green.
+- News (hourly search, one WebSearch): the only items dated this week were two Newsquawk earnings previews, "Weekly US Earnings Estimates: 14-18th December 2026" (highlights ORCL, MU, NKE) and "Daily US Earnings Estimates - 14th December 2026: ORCL". They agree with the verified earnings calendar (ORCL reports 12/14 pm, MU 12/17 pm). Nothing in the results was dated 12/14 describing market moves or a cause for any move; several results were from 2025 and were rejected, and I did not use summary claims I could not tie to a dated title. No causal claims made.
+- Regime: unconfirmed (section 4.1 thresholds not re-read).
+- Entry windows are closed until 10:00 ET and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-14 09:02 ET",
+  "as_of": "2026-12-14 09:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4292,7 +4300,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Pre-market 12/14: account $0.00 (owner withdrew the money on purpose), no trade; flat. 09:02 ET vs official 12/11 closes: SPY +0.31%, QQQ +0.18%, SMH -0.01%, NVDA -0.14%, AMD 0.00%, MU +1.52%, META -0.46%, MSFT -0.23%, XLF +0.57% (thin pre-market; no sourced causes). ORCL reports 12/14 pm, MU 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "Pre-market 12/14: account $0.00 (owner withdrew the money on purpose), no trade; flat. 09:12 ET vs official 12/11 closes: SPY +0.37%, QQQ +0.26%, SMH +0.06%, NVDA -0.02%, AMD +0.12%, MU +1.36%, META -0.34%, MSFT -0.07% (thin pre-market; no sourced cause for moves). Earnings confirmed by calendar and Newsquawk previews: ORCL 12/14 pm, MU 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-14",
