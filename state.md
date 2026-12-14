@@ -4233,13 +4233,27 @@ Cycle entry template (copy for each cycle):
 - Open question to the owner: was the $398.81 withdrawn or transferred on purpose? The account has read $0.00 since the 11/20 close.
 - Next: weekend. Pre-open brief Monday 12/14 around 13:27Z; ORCL (est 1.82) and KMTS report 12/14 pm; HEI, NDSN and WOR report 12/15 pm.
 
+### Cycle 1942 - 2026-12-14 08:27 ET (PRE-OPEN brief, read-only; no orders)
+- Dedupe: last commit 323c024 at 2026-12-11T20:51:08Z; run 13:27:38Z. Pre-open is read-only and exempt.
+- Disclosure of the skipped cycle: the 12/11 20:52Z :52 trigger fired about 1.5 min after the close recap and was skipped silently by the 6-minute dedupe rule. No entry was written for it.
+- Owner message (12/11 after the close): the owner said they removed the money from the account because I "did not listen" and was "not profiting". This answers the open question about the $398.81: it was withdrawn on purpose by the owner. I could not tell from this session which instruction I missed (earlier history was compacted) and I did not guess; I asked the owner to say which. The owner has not yet chosen whether to log only, pause the scheduled cycles, or leave them running. I have not paused or changed any schedule.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. Nothing to stop-check.
+- Official 12/11 closes (sip-list-exchange-close): SPY 705.29, QQQ 640.57, SMH 427.03, NVDA 127.53, AMD 420.28, MU 756.75, AVGO 350.80, MSFT 439.91, META 687.34, AMZN 252.39, XLF 54.31, MRVL 148.86, LRCX 182.15, AMAT 309.87. These differ from the 15:50 prints I used in the 12/11 recap (for example SPY 705.84 then, official 705.29; day change vs 12/10 was +0.25%, not +0.33%). The recap said they were not official closes; this corrects the figures.
+- 12/11 official day change vs 12/10 closes: SPY +0.25%, QQQ +1.26%, SMH +3.27%, NVDA +1.56%, AMD +3.15%, MU +6.62%, AVGO +8.72%, MSFT -0.38%, META +5.85%, AMZN +1.00%, XLF -0.66%, MRVL +2.54%, LRCX +2.41%, AMAT +4.37%. The late fade took SPY from about +0.9% midday to +0.25% at the close.
+- Pre-market tape at about 13:27Z vs the 12/11 official closes (extended-hours last trades; XLF's last was 11:56Z and is stale): SPY 706.77 (+0.21%), QQQ 640.73 (+0.03%), SMH 425.67 (-0.32%), NVDA 127.10 (-0.34%), AMD 419.00 (-0.30%), MU 765.07 (+1.10%), AVGO 350.55 (-0.07%), MSFT 438.50 (-0.32%), META 684.10 (-0.47%), AMZN 253.14 (+0.30%), MRVL 151.17 (+1.55%), LRCX 180.90 (-0.69%), AMAT 307.70 (-0.70%), XLF 54.62 at 11:56Z (+0.57%, stale). Computed by hand; thin pre-market, indicative only.
+- News (one WebSearch): nothing dated 12/14/2026. The closest results were a 12/7 and a 11/30 piece, which describe other weeks; rejected. No causal claims made.
+- Earnings (calendar, verified): ORCL (est 1.82) and KMTS report 12/14 pm; NDSN, HEI, WOR 12/15 pm; JBL, ABM, TTC 12/16 am, LEN, MLKN 12/16 pm; MU (est 38.26) reports 12/17 pm; NKE 12/17 pm. ORCL is excluded today under the two-trading-day rule. MU's report is three trading days out; it would fall inside the exclusion window from 12/16 on.
+- Regime: unconfirmed (section 4.1 thresholds not re-read). Pre-market is mixed: semis slightly red, MU and MRVL green.
+- Watch list (informational only; the account is $0.00 so nothing can be traded): mean-reversion: AMAT, LRCX, AMD, NVDA, SMH-complex names red pre-market; none is near the 5% or 3.5% drop thresholds yet. Momentum: MU (note the 12/17 pm report), MRVL, AMZN; AVGO excluded as post-earnings. No catalyst sourced for any of them, so the catalyst gate would fail today.
+- Buying power is $0, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-11 15:50 ET",
+  "as_of": "2026-12-14 08:27 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4254,10 +4268,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Day recap 12/11: 0 trades, P&L $0.00, flat overnight, nothing rolls. Account still $0.00 (cause unverified). 15:50 ET prints (not official closes) vs 12/10 closes: SPY +0.33%, QQQ +1.17%, SMH +3.20%, NVDA +1.80%, AMD +2.81%, MU +6.43%, META +5.47%, MSFT -0.26%, XLF -0.63%. Regime unconfirmed. Next: pre-open Mon 12/14; ORCL reports 12/14 pm.",
+  "status_note": "Pre-open 12/14: account $0.00 (owner says they withdrew the money on purpose), no trade; flat. Official 12/11 closes: SPY 705.29, QQQ 640.57, SMH 427.03, NVDA 127.53, AMD 420.28, MU 756.75. Pre-market is mixed and thin (SPY +0.21%, SMH -0.32%, MU +1.10%); no sourced catalyst. ORCL reports 12/14 pm, MU 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "start_equity": null,
     "trades": 0,
     "forced": 0
