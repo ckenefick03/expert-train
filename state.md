@@ -4480,13 +4480,21 @@ Cycle entry template (copy for each cycle):
 - Regime: unconfirmed (section 4.1 and Tier B thresholds not re-read).
 - Tier B: META is down 3.55% against the official close, which just meets the 3.5% price leg on price alone; gate 1 (a dated external cause sourced this cycle) fails and RSI(14,d)<45 was not pulled. No other name on my list is down 3.5%. There is no buying power, so no order is possible and no scan was run. Tier B closes at 14:30 ET. Momentum: no sourced catalyst for MU; gate fails. Trades 0 (0 forced).
 
+### Cycle 1972 - 2026-12-14 13:32 ET (Tier B window; momentum window open)
+- Dedupe: last commit 18:23:04Z, run 18:32:43Z, about 9.65 min, passed.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. Nothing to stop-check.
+- Tape at 18:32Z (regular session) vs official 12/11 closes: SPY 702.31 (-0.42%), QQQ 637.96 (-0.41%), SMH 422.805 (-0.99%), NVDA 125.355 (-1.71%), AMD 416.56 (-0.88%), MU 772.30 (+2.05%), MSFT 431.975 (-1.80%), META 663.28 (-3.50%, right at the line), XLF 53.955 (-0.65%). Computed by hand; a gentle bounce.
+- News: no search this cycle (not the hourly cycle). The 13:12 search found nothing dated 12/14; no cause is claimed. The next hourly search is at 14:12.
+- Regime: unconfirmed (section 4.1 and Tier B thresholds not re-read).
+- Tier B: META is at -3.50% against the official close, essentially exactly on the 3.5% line (663.28 vs a threshold price of about 663.28), so the price leg is borderline; gate 1 (a dated external cause sourced this cycle) fails and RSI(14,d)<45 was not pulled. No other name on my list is down 3.5%. There is no buying power, so no order is possible and no scan was run. Tier B closes at 14:30 ET. Momentum: no sourced catalyst for MU; gate fails. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-14 13:22 ET",
+  "as_of": "2026-12-14 13:32 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4501,7 +4509,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/14: account $0.00 (owner withdrew the money on purpose), no trade; flat. 13:22 ET vs official 12/11 closes: SPY -0.54%, QQQ -0.55%, SMH -1.27%, NVDA -1.79%, AMD -1.15%, MU +1.75%, MSFT -1.85%, META -3.55%, XLF -0.80% (mild bounce; META barely meets the Tier B price leg, no sourced cause, no buying power). ORCL reports 12/14 pm, MU 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/14: account $0.00 (owner withdrew the money on purpose), no trade; flat. 13:32 ET vs official 12/11 closes: SPY -0.42%, QQQ -0.41%, SMH -0.99%, NVDA -1.71%, AMD -0.88%, MU +2.05%, MSFT -1.80%, META -3.50%, XLF -0.65% (gentle bounce; META right at the Tier B price line, no sourced cause, no buying power). ORCL reports 12/14 pm, MU 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-14",
