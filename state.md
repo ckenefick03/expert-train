@@ -4923,13 +4923,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read). The tape is range-bound.
 - Tier C is open (14:30-15:30), but nothing in the tape set meets even the Tier B 3.5% intraday drop (the weakest is NVDA at -2.40%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 2025 - 2026-12-15 14:52 ET (Tier C open)
+- Dedupe: last commit 19:42:41Z, run 19:52:36Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (14:52 ET, computed by hand vs official 12/14 closes): SPY 693.61 (-0.55%), QQQ 632.39 (+0.09%), SMH 415.79 (+0.22%), NVDA 120.42 (-2.59%), AMD 422.56 (+3.44%), MU 760.12 (+2.77%), MSFT 425.29 (-0.68%), META 667.98 (+1.34%), XLF 53.10 (-1.05%), ORCL 109.27 (+10.82%). Flat against 14:42; NVDA made a new session low at -2.59%.
+- News: no search this cycle (next at 15:12 ET). The 14:12 search was thin and unverified (continued AI-stock weakness led by Nvidia while Oracle rose on earnings; no MSFT-specific cause); nothing new is claimed.
+- Regime: not confirmed (thresholds not re-read). The tape is range-bound.
+- Tier C is open (14:30-15:30), but nothing in the tape set meets even the Tier B 3.5% intraday drop (the weakest is NVDA at -2.59%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-15 14:42 ET",
+  "as_of": "2026-12-15 14:52 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4944,7 +4952,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/15 14:42 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.52%, QQQ +0.16%, SMH +0.27%, NVDA -2.40%, AMD +3.40%, MU +2.94%, MSFT -0.69%, META +1.52%, XLF -1.09%, ORCL +10.47% (flat vs 14:32; backdrop per the 14:12 search: thin, AI-stock weakness led by Nvidia, Oracle up on earnings, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/15 14:52 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.55%, QQQ +0.09%, SMH +0.22%, NVDA -2.59%, AMD +3.44%, MU +2.77%, MSFT -0.68%, META +1.34%, XLF -1.05%, ORCL +10.82% (flat vs 14:42, NVDA at a new session low; backdrop per the 14:12 search: thin, AI-stock weakness led by Nvidia, Oracle up on earnings, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-15",
