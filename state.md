@@ -4795,13 +4795,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read). The tape is range-bound.
 - Tier B (3.5% intraday drop, RSI under 45) is open, but nothing in the tape set is down 3.5% or more (the weakest is NVDA at -1.35%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 2009 - 2026-12-15 12:12 ET (hourly full cycle; Tier B open)
+- Dedupe: last commit 17:02:42Z, run 17:12:35Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (12:12 ET, computed by hand vs official 12/14 closes): SPY 693.82 (-0.52%), QQQ 633.36 (+0.25%), SMH 416.96 (+0.50%), NVDA 121.75 (-1.52%), AMD 416.12 (+1.87%), MU 767.45 (+3.76%), MSFT 424.96 (-0.75%), META 670.87 (+1.78%), XLF 52.93 (-1.37%), ORCL 108.66 (+10.20%). SPY is at its session low again; SMH and AMD are holding gains; MSFT and XLF are weak.
+- News (one search this hour; I did not open the pages, so figures are unverified): midday coverage points to a sell-off in the broad market on sticky inflation, with November producer prices reported soft headline but hot core and rate pressure in focus, while Oracle surged on a fiscal Q2 beat and upbeat guidance ([Motley Fool midday, 12/15](https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/), [Washington Times, 12/15](https://www.washingtontimes.com/news/2026/dec/15/stocks-wavering-wall-street-big-tech-remains-unsteady-following), [Journal Arta, PPI](https://journalarta.com/en/2026/12/15/sp-500-slips-as-hot-core-producer-prices-keep-rate-pressure-in-focus/)). The 10-year yield is reported flat near 4.86%. Micron's report is confirmed by the search as Thursday after the close, matching the earnings calendar. One Yahoo live blog carried a pre-open timestamp with numbers that do not match the midday reports, so it is rejected. This is a dated, multi-source cause for the broad-market softness (hot core PPI and rate pressure) and for ORCL; it is not a cause for any single name's move.
+- Regime: not confirmed (thresholds not re-read). With rate pressure and SPY at session lows, the tape leans to falling or at best range-bound, but no label was verified against the framework.
+- Tier B (3.5% intraday drop, RSI under 45) is open, but nothing in the tape set is down 3.5% or more (the weakest is MSFT at -0.75% apart from XLF's -1.37%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-15 12:02 ET",
+  "as_of": "2026-12-15 12:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4816,7 +4824,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/15 12:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.39%, QQQ +0.37%, SMH +0.57%, NVDA -1.35%, AMD +1.71%, MU +4.06%, MSFT -0.67%, META +1.98%, XLF -1.28%, ORCL +10.76% (quiet, range-bound; ORCL gap sourced to its 12/14 after-close FQ2 beat per a search, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/15 12:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.52%, QQQ +0.25%, SMH +0.50%, NVDA -1.52%, AMD +1.87%, MU +3.76%, MSFT -0.75%, META +1.78%, XLF -1.37%, ORCL +10.20% (hourly search: sticky inflation / hot core PPI and rate pressure weigh on the broad market, Oracle surged on its FQ2 beat; pages not opened, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-15",
