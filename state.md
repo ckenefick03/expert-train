@@ -4627,13 +4627,21 @@ Cycle entry template (copy for each cycle):
 - Watch list (informational only; the account is $0.00 so nothing can be traded): mean-reversion: LRCX (-4.21% yesterday), AMAT (-4.07%), META (-4.10%), NVDA (-3.07%), AMD (-2.80%); none has a sourced dated cause, so gate 1 would fail today. Momentum: ORCL (post-earnings, result unverified), MRVL, AMZN, AVGO; none has a sourced catalyst, and MU is excluded by the earnings window.
 - Buying power is $0, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 1988 - 2026-12-15 08:42 ET (pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 13:28:14Z, run 13:42:42Z, about 14.5 min, passed.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. Nothing to stop-check.
+- Tape at 13:42Z (extended-hours last trades) vs official 12/14 closes: SPY 701.94 (+0.65%), QQQ 637.49 (+0.90%), SMH 418.00 (+0.75%), NVDA 123.92 (+0.24%), AMD 413.18 (+1.15%), MU 757.41 (+2.40%), MSFT 434.40 (+1.45%), META 675.50 (+2.48%), XLF 53.89 (+0.43%), ORCL 104.19 (+5.67%). Computed by hand; the pre-market bounce has faded a little since 13:27Z. Thin trading, indicative only.
+- News: no search this cycle (not the hourly cycle). The 13:27Z search found nothing dated 12/14 or 12/15 on ORCL's result; no cause is claimed.
+- Regime: unconfirmed (section 4.1 thresholds not re-read).
+- Entry windows are closed until 10:00 ET and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-15 08:27 ET",
+  "as_of": "2026-12-15 08:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4648,7 +4656,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Pre-open 12/15: account $0.00 (owner withdrew the money on purpose), no trade; flat. Official 12/14 closes: SPY 697.43, QQQ 631.80, SMH 414.88, NVDA 123.62, AMD 408.50, MU 739.65 (12/14 day: SPY -1.11%, META -4.10%, LRCX -4.21%, AMAT -4.07%). Pre-market bounce: SPY +0.86%, SMH +1.34%, MU +3.14%, ORCL +6.33% (no sourced reason). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "Pre-market 12/15: account $0.00 (owner withdrew the money on purpose), no trade; flat. 08:42 ET vs official 12/14 closes: SPY +0.65%, QQQ +0.90%, SMH +0.75%, NVDA +0.24%, AMD +1.15%, MU +2.40%, MSFT +1.45%, META +2.48%, XLF +0.43%, ORCL +5.67% (thin pre-market; no sourced cause). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-15",
