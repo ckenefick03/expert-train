@@ -4699,13 +4699,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read). The tape is fading from the gap, not a clean bounce.
 - Tier A (10:00-11:30) is open, but no name in the tape set is down 5% or more intraday (the weakest is NVDA at -0.59%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 1997 - 2026-12-15 10:12 ET (hourly full cycle; Tier A open)
+- Dedupe: last commit 15:02:43Z, run 15:12:34Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (10:12 ET, computed by hand vs official 12/14 closes): SPY 695.57 (-0.27%), QQQ 632.69 (+0.14%), SMH 413.94 (-0.23%), NVDA 121.28 (-1.89%), AMD 405.76 (-0.67%), MU 759.28 (+2.65%), MSFT 430.46 (+0.53%), META 667.60 (+1.28%), XLF 53.16 (-0.93%), ORCL 107.91 (+9.44%). The gap-ups have now faded to flat or negative on SPY, SMH and XLF. NVDA is the weakest at -1.89%, still well short of the 5% Tier A line.
+- News (one search this hour; sources below are search results, figures differ between outlets, so only the headline facts are used): Oracle reported fiscal Q2 2027 results after the close on 12/14 and beat on adjusted EPS and revenue, with OCI revenue reported up sharply and guidance for next-quarter growth. This is a dated cause for the ORCL gap (CNBC item dated 12/15: https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html ; TheStreet Q2 2027 call recap: https://www.thestreet.com/latest-news/oracle-orcl-q2-2027-earnings-call-stock-updates). I did not open the pages, so exact EPS, revenue and guidance figures are unverified and not relied on. The search returned no reliable broad-market summary, so no cause is claimed for the index fade or for NVDA, AMD, XLF.
+- Regime: not confirmed (thresholds not re-read). The tape is fading from the gap-up.
+- Tier A (10:00-11:30) is open, but nothing in the tape set is down 5% or more intraday, and the account has no buying power, so no scans were run. ORCL would be a momentum name only from 10:30 ET and the catalyst is now sourced, but there is no money to trade it. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-15 10:02 ET",
+  "as_of": "2026-12-15 10:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4720,7 +4728,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/15 10:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY +0.15%, QQQ +0.50%, SMH +0.60%, NVDA -0.59%, AMD +0.62%, MU +3.13%, MSFT +0.79%, META +1.36%, XLF -0.48%, ORCL +8.90% (gap-ups fading; no sourced cause). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/15 10:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.27%, QQQ +0.14%, SMH -0.23%, NVDA -1.89%, AMD -0.67%, MU +2.65%, MSFT +0.53%, META +1.28%, XLF -0.93%, ORCL +9.44% (gap-ups fading; ORCL gap sourced to its 12/14 after-close FQ2 beat per a search, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-15",
