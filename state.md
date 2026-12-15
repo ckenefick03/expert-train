@@ -4947,13 +4947,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read). The tape is fading but range-bound.
 - Tier C (14:30-15:30) is open for 18 more minutes, but nothing in the tape set meets even the Tier B 3.5% intraday drop (the weakest is NVDA at -2.49%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 2028 - 2026-12-15 15:22 ET (Tier C open until 15:30)
+- Dedupe: last commit 20:12:51Z, run 20:22:26Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (15:22 ET, computed by hand vs official 12/14 closes): SPY 692.95 (-0.64%), QQQ 631.48 (-0.05%), SMH 414.99 (+0.03%), NVDA 120.52 (-2.51%), AMD 422.09 (+3.33%), MU 756.34 (+2.26%), MSFT 425.16 (-0.71%), META 663.91 (+0.72%), XLF 53.07 (-1.10%), ORCL 108.56 (+10.10%). The fade continues slowly; META's gain has shrunk by more than half since 15:12 and QQQ is back below its prior close.
+- News: no search this cycle (next at 16:12 ET would be after the close; the day's last hourly search was 15:12). The 15:12 search (hot wholesale inflation and Fed-hike bets plus AI jitters, Oracle up on earnings; pages not opened, figures unverified) stands; nothing new is claimed.
+- Regime: not confirmed (thresholds not re-read). The tape is fading but range-bound.
+- Tier C (14:30-15:30) is open for 8 more minutes, but nothing in the tape set meets even the Tier B 3.5% intraday drop (the weakest is NVDA at -2.51%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-15 15:12 ET",
+  "as_of": "2026-12-15 15:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4968,7 +4976,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/15 15:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.59%, QQQ +0.06%, SMH +0.08%, NVDA -2.49%, AMD +3.56%, MU +2.35%, MSFT -0.36%, META +1.15%, XLF -1.13%, ORCL +10.29% (slow fade; hourly search: hot wholesale inflation and Fed-hike bets plus AI jitters, Oracle up on earnings; pages not opened, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/15 15:22 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.64%, QQQ -0.05%, SMH +0.03%, NVDA -2.51%, AMD +3.33%, MU +2.26%, MSFT -0.71%, META +0.72%, XLF -1.10%, ORCL +10.10% (slow fade continues; backdrop per the 15:12 search: hot wholesale inflation and Fed-hike bets plus AI jitters, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-15",
