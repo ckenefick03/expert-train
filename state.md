@@ -4747,13 +4747,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read). The index tape is drifting lower slowly.
 - Tier A and the momentum window are open, but nothing is down 5% or more intraday, and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 2003 - 2026-12-15 11:12 ET (hourly full cycle; Tier A open until 11:30)
+- Dedupe: last commit 16:02:37Z, run 16:12:37Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (11:12 ET, computed by hand vs official 12/14 closes): SPY 695.97 (-0.21%), QQQ 635.02 (+0.51%), SMH 417.36 (+0.60%), NVDA 121.96 (-1.34%), AMD 413.13 (+1.13%), MU 775.16 (+4.80%), MSFT 428.64 (+0.11%), META 672.05 (+1.96%), XLF 53.02 (-1.19%), ORCL 108.02 (+9.55%). A broad bounce off the 11:02 lows in the indexes and semis; XLF stays the weak spot.
+- News (one search this hour; results are mixed, so only low-risk points are recorded and none is used for a trade): coverage of 12/14 describes an AI-related and rate-worry sell-off, with banks weak (JPMorgan named), a recent Fed hike with more tightening priced, and the 10-year yield near 4.86% ([Bloomberg live page](https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates), [24/7 Wall St. open note](https://247wallst.com/investing/2026/12/15/sp-500-today-what-investors-need-to-know-as-the-stock-market-opens/)). The same search also returned items titled as 12/15 closing reports (for example "Dow Falls 494 Points, Nasdaq Drops 1.18%"), which cannot be true at 11:12 ET, so the aggregator sites are unreliable and their numbers are rejected. I did not open the pages; the rate and yield figures are unverified. The search found no retail-sales release for 12/15. No cause is claimed for the intraday moves. The 10:12 ORCL cause (its 12/14 after-close FQ2 beat) stands.
+- Regime: not confirmed (thresholds not re-read). The tape bounced off the lows, so it is range-bound, not clearly rising or falling.
+- Tier A (10:00-11:30) is open, but nothing in the tape set is down 5% or more intraday (the weakest is NVDA at -1.34%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-15 11:02 ET",
+  "as_of": "2026-12-15 11:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4768,7 +4776,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/15 11:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.50%, QQQ +0.03%, SMH -0.13%, NVDA -2.04%, AMD +0.14%, MU +3.69%, MSFT +0.03%, META +1.39%, XLF -1.30%, ORCL +8.86% (SPY drifting to new session lows; ORCL gap sourced to its 12/14 after-close FQ2 beat per a search, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/15 11:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.21%, QQQ +0.51%, SMH +0.60%, NVDA -1.34%, AMD +1.13%, MU +4.80%, MSFT +0.11%, META +1.96%, XLF -1.19%, ORCL +9.55% (bounce off the 11:02 lows; hourly search found rate-worry/AI sell-off coverage for 12/14 but figures are unverified and some results were unreliable). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-15",
