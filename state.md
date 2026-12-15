@@ -4843,13 +4843,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read). The tape is range-bound.
 - Tier B (3.5% intraday drop, RSI under 45) is open, but nothing in the tape set is down 3.5% or more (the weakest is NVDA at -1.93%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 2015 - 2026-12-15 13:12 ET (hourly full cycle; Tier B open)
+- Dedupe: last commit 18:02:32Z, run 18:12:34Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (13:12 ET, computed by hand vs official 12/14 closes): SPY 694.57 (-0.41%), QQQ 634.35 (+0.40%), SMH 418.18 (+0.80%), NVDA 121.42 (-1.78%), AMD 424.70 (+3.96%), MU 772.42 (+4.43%), MSFT 423.86 (-1.01%), META 668.91 (+1.48%), XLF 53.03 (-1.18%), ORCL 109.51 (+11.06%). A continued modest recovery in the indexes and semis; AMD and ORCL are at new session highs.
+- News (one search this hour; I did not open the pages, so figures are unverified): the results disagree on direction, and the most consistent picture is a tech-led midday recovery after Oracle's blowout cloud report, with a hotter-than-expected inflation print landing the same morning ([24/7 Wall St. pre-open note](https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/), [Investrade mid-morning look](https://investrade.com/mid-morning-look-december-15-2026/)). One item (a TechFlow article titled for 12/15, with S&P 500 6,984.58 down 1.15%) actually matches the 12/14 close figures seen in the 11:12 search, so it describes Monday, not today, and its "12/15" label is rejected as unreliable; the vittarthi "close" page is likewise rejected (a close cannot exist at 13:12 ET). No cause is claimed for any single name's move beyond ORCL's earnings beat.
+- Regime: not confirmed (thresholds not re-read). The tape is stabilising or range-bound, with a recovery in tech.
+- Tier B (3.5% intraday drop, RSI under 45) is open, but nothing in the tape set is down 3.5% or more (the weakest is NVDA at -1.78%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-15 13:02 ET",
+  "as_of": "2026-12-15 13:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4864,7 +4872,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/15 13:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.51%, QQQ +0.29%, SMH +0.60%, NVDA -1.93%, AMD +2.94%, MU +4.19%, MSFT -1.09%, META +1.54%, XLF -1.33%, ORCL +10.74% (modest bounce off the 12:52 lows; backdrop per the 12:12 search: sticky inflation and rate pressure, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/15 13:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.41%, QQQ +0.40%, SMH +0.80%, NVDA -1.78%, AMD +3.96%, MU +4.43%, MSFT -1.01%, META +1.48%, XLF -1.18%, ORCL +11.06% (modest tech-led recovery; hourly search: results conflicted, a hot inflation print and Oracle's cloud beat are the consistent themes, pages not opened, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-15",
