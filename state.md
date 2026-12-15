@@ -4612,13 +4612,28 @@ Cycle entry template (copy for each cycle):
 - Owner: the owner said on 12/11 that they withdrew the money on purpose. They have not yet answered whether to keep logging, pause the scheduled cycles, or leave them running; no schedule was changed.
 - Next: Tuesday 12/15 pre-open around 13:27Z. ORCL (est 1.82) and KMTS reported after the close today; I have no result and will not guess. NDSN, HEI and WOR report 12/15 pm; JBL, ABM, TTC, LEN and MLKN on 12/16; MU (est 38.26) and NKE on 12/17 pm.
 
+### Cycle 1987 - 2026-12-15 08:27 ET (PRE-OPEN brief, read-only; no orders)
+- Dedupe: last commit 04cc550 at 2026-12-14T20:51:16Z; run 13:27:46Z. Pre-open is read-only and exempt.
+- Disclosure of the skipped cycle: the 12/14 20:52Z :52 trigger fired about 1.2 min after the close recap and was skipped silently by the 6-minute dedupe rule. No entry was written for it.
+- Tooling note: RobinhoodMCP disconnected and reconnected again overnight; I reloaded the tools with ToolSearch before use.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. Nothing to stop-check. The owner withdrew the money on purpose (logged in Cycle 1942); they have not answered whether to keep logging, pause the scheduled cycles, or leave them running, and no schedule was changed.
+- Official 12/14 closes (sip-list-exchange-close): SPY 697.43, QQQ 631.80, SMH 414.88, NVDA 123.62, AMD 408.50, MU 739.65, AVGO 348.12, MSFT 428.19, META 659.14, AMZN 253.28, XLF 53.66, ORCL 98.60, MRVL 147.51, LRCX 174.49, AMAT 297.27.
+- Correction: my 12/14 recap used 15:50 prints (SPY 699.90, -0.76%); the official close was lower, 697.43 (-1.11% vs 12/11). The last 10 minutes of the session sold off further. The recap labelled its figures as not official closes.
+- 12/14 official day change vs 12/11 closes: SPY -1.11%, QQQ -1.37%, SMH -2.85%, NVDA -3.07%, AMD -2.80%, MU -2.26%, AVGO -0.76%, MSFT -2.66%, META -4.10%, AMZN +0.35%, XLF -1.20%, MRVL -0.91%, LRCX -4.21%, AMAT -4.07%. (ORCL's 12/11 close was not recorded, so no day change is given.)
+- Pre-market tape at about 13:27Z vs the 12/14 official closes (extended-hours last trades): SPY 703.40 (+0.86%), QQQ 639.26 (+1.18%), SMH 420.42 (+1.34%), NVDA 124.45 (+0.67%), AMD 416.18 (+1.88%), MU 762.88 (+3.14%), AVGO 355.88 (+2.23%), MSFT 435.47 (+1.70%), META 670.81 (+1.77%), AMZN 257.74 (+1.76%), XLF 54.00 (+0.63%), ORCL 104.84 (+6.33%), MRVL 151.40 (+2.64%), LRCX 177.57 (+1.77%), AMAT 302.00 (+1.59%). Computed by hand; a broad pre-market bounce after yesterday's slide. Thin trading, indicative only.
+- News (one WebSearch, aimed at ORCL's fiscal Q2 results): nothing dated 12/14 or 12/15/2026. Every result was from 2021-2025 (earlier Oracle quarters); rejected. ORCL's pre-market jump of about 6% is a price fact only; I found no sourced result or reason for it. No causal claims made.
+- Earnings (calendar, verified): NDSN, HEI, WOR report 12/15 pm; JBL, ABM, TTC 12/16 am; LEN, MLKN 12/16 pm; MU (est 38.29) and NKE 12/17 pm; KMX, CTAS, FDS, GIS, ACN 12/17 am. ORCL reported after the close on 12/14 per the calendar, so it is a post-earnings name today; I have no verified result. MU's report is within the two-trading-day exclusion window from 12/15 (12/16 and 12/17 are the next two sessions), so MU would be excluded.
+- Regime: unconfirmed (section 4.1 thresholds not re-read). Yesterday's selloff was broad; pre-market is bouncing.
+- Watch list (informational only; the account is $0.00 so nothing can be traded): mean-reversion: LRCX (-4.21% yesterday), AMAT (-4.07%), META (-4.10%), NVDA (-3.07%), AMD (-2.80%); none has a sourced dated cause, so gate 1 would fail today. Momentum: ORCL (post-earnings, result unverified), MRVL, AMZN, AVGO; none has a sourced catalyst, and MU is excluded by the earnings window.
+- Buying power is $0, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-14 15:50 ET",
+  "as_of": "2026-12-15 08:27 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4633,10 +4648,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Day recap 12/14: 0 trades, P&L $0.00, flat overnight, nothing rolls. Account $0.00 (owner withdrew the money on purpose). 15:50 ET prints (not official closes) vs 12/11 closes: SPY -0.76%, QQQ -0.83%, SMH -1.78%, NVDA -2.06%, AMD -1.82%, MU +0.91%, MSFT -2.52%, META -3.78%, XLF -0.98%. Regime unconfirmed. Awaiting the owner on whether to pause the cycles. Next: pre-open Tue 12/15; ORCL reported after the close (result not known).",
+  "status_note": "Pre-open 12/15: account $0.00 (owner withdrew the money on purpose), no trade; flat. Official 12/14 closes: SPY 697.43, QQQ 631.80, SMH 414.88, NVDA 123.62, AMD 408.50, MU 739.65 (12/14 day: SPY -1.11%, META -4.10%, LRCX -4.21%, AMAT -4.07%). Pre-market bounce: SPY +0.86%, SMH +1.34%, MU +3.14%, ORCL +6.33% (no sourced reason). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "start_equity": null,
     "trades": 0,
     "forced": 0
