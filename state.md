@@ -4939,13 +4939,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read). The tape is range-bound.
 - Tier C is open (14:30-15:30), but nothing in the tape set meets even the Tier B 3.5% intraday drop (the weakest is NVDA at -2.49%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 2027 - 2026-12-15 15:12 ET (hourly full cycle; Tier C open until 15:30)
+- Dedupe: last commit 20:02:46Z, run 20:12:33Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (15:12 ET, computed by hand vs official 12/14 closes): SPY 693.29 (-0.59%), QQQ 632.15 (+0.06%), SMH 415.21 (+0.08%), NVDA 120.54 (-2.49%), AMD 423.06 (+3.56%), MU 757.04 (+2.35%), MSFT 426.63 (-0.36%), META 666.69 (+1.15%), XLF 53.06 (-1.13%), ORCL 108.75 (+10.29%). A slow fade: gains in SMH, MU and QQQ are nearly gone.
+- News (one search this hour; I did not open the pages, so figures are unverified): intraday coverage describes stocks giving back morning gains on Fed and AI jitters, with hotter-than-expected wholesale inflation adding to bets on a Fed hike in January ([CNBC movers, 12/15](https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html), [Yahoo Finance live blog](https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html)); one item says Nvidia slumped to a new 52-week low near $119.76, which is a few tens of cents below my 15:12 print (120.54) and so is plausible as an earlier low, but the CNBC page was not opened, and another says Nvidia later gained 0.8%, so the late-day direction is unclear. Oracle's gain is reported variously at 4%-10% at different times of the session; my own reading is +10.29%. An early report of wholesale inflation at 5.7% annual is unverified and not used. The search returned no confirmed closing report for 12/15. This is a dated, multi-source backdrop (hot PPI, rate-hike bets, AI jitters); it is not a cause for any single name beyond ORCL's earnings.
+- Regime: not confirmed (thresholds not re-read). The tape is fading but range-bound.
+- Tier C (14:30-15:30) is open for 18 more minutes, but nothing in the tape set meets even the Tier B 3.5% intraday drop (the weakest is NVDA at -2.49%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-15 15:02 ET",
+  "as_of": "2026-12-15 15:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4960,7 +4968,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/15 15:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.52%, QQQ +0.13%, SMH +0.23%, NVDA -2.49%, AMD +3.56%, MU +2.52%, MSFT -0.57%, META +1.12%, XLF -1.03%, ORCL +11.34% (flat vs 14:52, ORCL at a new session high; backdrop per the 14:12 search: thin, AI-stock weakness led by Nvidia, Oracle up on earnings, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/15 15:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.59%, QQQ +0.06%, SMH +0.08%, NVDA -2.49%, AMD +3.56%, MU +2.35%, MSFT -0.36%, META +1.15%, XLF -1.13%, ORCL +10.29% (slow fade; hourly search: hot wholesale inflation and Fed-hike bets plus AI jitters, Oracle up on earnings; pages not opened, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-15",
