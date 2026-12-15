@@ -4971,13 +4971,25 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Entry windows are closed (none after 15:30 ET) and the account has no buying power, so no scans were run. Trades 0 (0 forced). The close recap is next.
 
+### Cycle 2031 - 2026-12-15 15:50 ET (LAST cycle of the day: close recap)
+- Dedupe: this is the close-recap trigger, which is exempt from the 6-minute rule (last commit 20:42:33Z, run 20:50:45Z). The :52 cycle that follows will be skipped by the dedupe rule and disclosed at the next pre-open.
+- Stop checks and reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose. **Nothing rolls overnight: the account is flat, so there is no thesis to carry and no hold decision to log.** No entries were possible after 15:30 ET in any case.
+- Tape (15:50 ET, computed by hand vs official 12/14 closes; these 15:50 prints are NOT official closes, which will be recorded at the next pre-open): SPY 691.17 (-0.90%), QQQ 629.83 (-0.31%), SMH 414.37 (-0.12%), NVDA 120.16 (-2.80%), AMD 422.12 (+3.33%), MU 752.30 (+1.71%), MSFT 423.28 (-1.15%), META 661.75 (+0.40%), XLF 52.95 (-1.33%), ORCL 108.72 (+10.26%).
+- Day recap (Tue 12/15):
+  - What ran: the pre-open brief and every 10-minute cycle from 09:12 to 15:50 ET (cycles 1987-2031), with the hourly search at :12 (09:12 through 15:12). No missed cycles before this one; the :52 cycle after this recap is the only expected skip.
+  - Trades: 0 (0 forced). Skips: none to speak of, because the account had no buying power all day and no scans were run. No gate was ever loosened.
+  - P&L: $0.00. Equity $0.00 start to finish. Daily loss limit and the 10% breaker were never in play.
+  - Market: gapped up pre-open and at the open (SPY about +0.7%, ORCL +6% to +10% on its 12/14 after-close FQ2 beat), then faded all day. SPY was about -0.9% by 15:50, closing in on its low; QQQ and SMH ended roughly flat to slightly negative; NVDA and MSFT and XLF were the weak names; AMD, MU, META held gains; ORCL stayed above +10%. Backdrop per the hourly searches: sticky inflation and a hot wholesale-price print, Fed-hike bets, AI jitters (pages not opened, so figures are unverified; several search results were mislabelled or from other days and were rejected).
+  - Mean-reversion: no name in the tape set reached even the Tier B 3.5% intraday drop at any point I sampled (the weakest was NVDA at about -2.85%). Momentum: no sourced catalyst on a name with a held higher low, and no buying power in any case.
+  - Next: pre-open brief for Wed 12/16 at about 13:27Z. MU reports 12/17 after the close. The owner has not said whether to pause or keep logging; the schedule is untouched.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-15 15:42 ET",
+  "as_of": "2026-12-15 15:50 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -4992,7 +5004,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/15 15:42 ET (entry windows closed): account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/14 closes: SPY -0.78%, QQQ -0.12%, SMH +0.07%, NVDA -2.65%, AMD +3.79%, MU +2.27%, MSFT -1.10%, META +0.62%, XLF -1.26%, ORCL +10.98% (SPY at a new session low into the close; backdrop per the 15:12 search, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/15 close recap (15:50 ET prints, not official closes): account $0.00 (owner withdrew the money on purpose), 0 trades, P&L $0.00; flat, nothing rolls overnight. vs official 12/14 closes: SPY -0.90%, QQQ -0.31%, SMH -0.12%, NVDA -2.80%, AMD +3.33%, MU +1.71%, MSFT -1.15%, META +0.40%, XLF -1.33%, ORCL +10.26% (gap-up that faded all day; backdrop: sticky inflation, hot PPI, Fed-hike bets, AI jitters, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-15",
