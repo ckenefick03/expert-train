@@ -4983,13 +4983,26 @@ Cycle entry template (copy for each cycle):
   - Mean-reversion: no name in the tape set reached even the Tier B 3.5% intraday drop at any point I sampled (the weakest was NVDA at about -2.85%). Momentum: no sourced catalyst on a name with a held higher low, and no buying power in any case.
   - Next: pre-open brief for Wed 12/16 at about 13:27Z. MU reports 12/17 after the close. The owner has not said whether to pause or keep logging; the schedule is untouched.
 
+### Cycle 2032 - 2026-12-16 08:27 ET (PRE-OPEN brief; read-only, no orders)
+- Dedupe: last commit 12/15 20:51:00Z, run 13:27:44Z, so the cycle ran. Disclosure: the 12/15 :52 cycle (20:52Z) was skipped by the 6-minute dedupe rule right after the close recap; no commit was made for it.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose. Nothing to stop-check.
+- **Official 12/15 closes (sip-list-exchange-close unless noted):** SPY 688.57, QQQ 626.53, SMH 409.58, NVDA 119.22, AMD 415.79, MU 743.26 (source "xignite", not the SIP list close), MSFT 422.28, META 657.72, XLF 52.81, ORCL 108.32, AVGO 349.95, MRVL 149.16, LRCX 171.27, AMAT 290.13, AMZN 250.87.
+- **Correction to the 12/15 close recap (Cycle 2031):** that recap used 15:50 ET prints, which I labelled as not official. The official closes differ materially, because the market kept falling in the last 10 minutes. 12/15 day change vs 12/14 closes, official: SPY -1.27% (recap said -0.90%), QQQ -0.83% (-0.31%), SMH -1.28% (-0.12%), NVDA -3.56% (-2.80%), AMD +1.78% (+3.33%), MU +0.49% (+1.71%), MSFT -1.38% (-1.15%), META -0.22% (+0.40%), XLF -1.58% (-1.33%), ORCL +9.86% (+10.26%), AVGO +0.53%, MRVL +1.12%, LRCX -1.85%, AMAT -2.40%, AMZN -0.95%. One recap statement needs qualifying: I wrote that no name reached the Tier B 3.5% intraday drop at any point I sampled; NVDA closed -3.56% vs the 12/14 close, so it crossed that line late (after my last 15:50 sample, with entry windows already closed and no buying power), so no trade was affected. The recap's other statements (0 trades, $0.00 P&L, flat overnight) stand.
+- Tape (pre-market 08:27 ET, thin and indicative only, vs the official 12/15 closes; all but MSFT, XLF and AMZN use prints stamped 13:27Z, MSFT 13:26Z, XLF 13:17Z): SPY 692.94 (+0.63%), QQQ 635.57 (+1.44%), SMH 425.09 (+3.79%), NVDA 121.65 (+2.04%), AMD 444.62 (+6.93%), MU 778.68 (+4.76%), MSFT 423.78 (+0.36%), META 669.64 (+1.81%), XLF 52.76 (-0.09%), ORCL 111.37 (+2.82%), AVGO 360.38 (+2.98%), MRVL 156.70 (+5.05%), LRCX 180.49 (+5.38%), AMAT 304.50 (+4.95%), AMZN 251.51 (+0.26%). A strong pre-market bounce led by semis and semi-equipment, after a late-day sell-off.
+- News (one search; none of the results was dated 12/16, so nothing is sourced): the search returned only earlier-2026 premarket chip-rally stories (May, June, August) and no 12/16 coverage, so I cannot give a dated cause for the semiconductor bounce and claim none. Those earlier items are background only. Gate 1 (a dated external cause sourced that cycle) therefore FAILS for every mean-reversion candidate below, and a momentum catalyst is not sourced for them either, except ORCL's 12/14 after-close earnings beat sourced on 12/15.
+- Earnings (calendar, verified): 12/16 am ABM, JBL, TTC (all reported); 12/16 pm LEN, MLKN; 12/17 am KMX, CTAS, FDS, GIS, ACN; 12/17 pm MU (est 38.36) and NKE, BB; 12/18 am DRI, CCL. MU reports within two trading days, so it is excluded from any entry window.
+- Regime: not confirmed (thresholds not re-read). A pre-market bounce after a 12/15 sell-off is not a regime call.
+- Watch list, mean-reversion (informational only; the account is $0.00 and no gate is met): NVDA (closed -3.56% on 12/15, near the 52-week low), AMAT (-2.40%), LRCX (-1.85%), MSFT (-1.38%), AMD (would only qualify if the +6.9% gap fades by 5%+ intraday). All need a >=5% intraday drop, RSI(14,d) under 35, a sourced dated cause and a named 2R anchor; none has these today.
+- Watch list, momentum (informational only): ORCL (post-earnings leader, catalyst sourced 12/15, +2.82% pre-market), MRVL (+5.05%), AVGO (+2.98%), AMD (+6.93%), META (+1.81%). Each needs relative strength, RVOL at least 1.3, a sourced catalyst and a held higher low after 10:30 ET; none is confirmed. MU is excluded for earnings.
+- Trades 0 (0 forced). No entries were possible: the account has no buying power and entry windows are closed before 10:00 ET.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-15 15:50 ET",
+  "as_of": "2026-12-16 08:27 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5004,10 +5017,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/15 close recap (15:50 ET prints, not official closes): account $0.00 (owner withdrew the money on purpose), 0 trades, P&L $0.00; flat, nothing rolls overnight. vs official 12/14 closes: SPY -0.90%, QQQ -0.31%, SMH -0.12%, NVDA -2.80%, AMD +3.33%, MU +1.71%, MSFT -1.15%, META +0.40%, XLF -1.33%, ORCL +10.26% (gap-up that faded all day; backdrop: sticky inflation, hot PPI, Fed-hike bets, AI jitters, figures unverified). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "Pre-market 12/16: account $0.00 (owner withdrew the money on purpose), no trade; flat. Official 12/15 closes recorded (SPY 688.57, -1.27% on the day; NVDA 119.22, -3.56%; ORCL 108.32, +9.86%); the 15:50 recap prints were off and are corrected in Cycle 2032. 08:27 ET vs those closes: SPY +0.63%, QQQ +1.44%, SMH +3.79%, NVDA +2.04%, AMD +6.93%, MU +4.76%, MSFT +0.36%, META +1.81%, XLF -0.09%, ORCL +2.82% (strong semis bounce; search found nothing dated 12/16, no sourced cause). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "start_equity": null,
     "trades": 0,
     "forced": 0
