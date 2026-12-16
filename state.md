@@ -5116,13 +5116,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Tier A (10:00-11:30) is open for 28 more minutes, but nothing is down 5% or more intraday, no momentum name shows a held higher low with a sourced catalyst, and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 2048 - 2026-12-16 11:12 ET (hourly full cycle; Tier A open until 11:30 ET)
+- Dedupe: last commit 16:02:37Z, run 16:12:30Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (11:12 ET, computed by hand vs the official 12/15 closes): SPY 687.91 (-0.10%), QQQ 628.05 (+0.24%), SMH 420.31 (+2.62%), NVDA 118.35 (-0.73%), AMD 432.66 (+4.06%), MU 778.11 (+4.69%), MSFT 418.93 (-0.79%), META 664.85 (+1.08%), XLF 52.93 (+0.22%), ORCL 107.69 (-0.58%). The opening gap has been sold: SPY, NVDA and ORCL are now below their prior closes, MSFT is at its weakest of the day, and the semis gains are shrinking (SMH +4.60% at 10:12 to +2.62%).
+- News (one search this hour; I did not open the pages, so nothing is verified): the search returned no coverage of the 12/16 midday session. The results are from other dates (November, June, July 2026 and December 2025), including a Nov. 25, 2026 MarketWatch piece on Oracle and other tech stocks bouncing after a selloff ([Morningstar/MarketWatch, Nov. 25](https://www.morningstar.com/news/marketwatch/20261125366/oracle-coreweave-and-other-tech-stocks-bounce-back-after-selloff)) and an undated Ringside post about a Wednesday rally draining away in the final hour for chips; none can be tied to 12/16, so none is used. No cause is claimed for the fade.
+- Regime: not confirmed (thresholds not re-read). The tape has faded from a gap-up to flat, which is range-bound and fading.
+- Tier A (10:00-11:30) is open for 18 more minutes, but nothing is down 5% or more intraday, and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-16 11:02 ET",
+  "as_of": "2026-12-16 11:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5137,7 +5145,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/16 11:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/15 closes: SPY +0.14%, QQQ +0.68%, SMH +3.34%, NVDA +0.22%, AMD +4.97%, MU +5.59%, MSFT -0.64%, META +1.38%, XLF +0.26%, ORCL +0.23% (slow fade; ORCL gain nearly gone; no sourced cause found). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/16 11:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/15 closes: SPY -0.10%, QQQ +0.24%, SMH +2.62%, NVDA -0.73%, AMD +4.06%, MU +4.69%, MSFT -0.79%, META +1.08%, XLF +0.22%, ORCL -0.58% (the opening gap has been sold; hourly search found nothing dated 12/16 and no cause is claimed). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-16",
