@@ -5164,13 +5164,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Tier B (3.5% intraday drop, RSI under 45) is open, but nothing in the tape set is down against the prior close, and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 2054 - 2026-12-16 12:12 ET (hourly full cycle; Tier B open)
+- Dedupe: last commit 17:02:47Z, run 17:12:43Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (12:12 ET, computed by hand vs the official 12/15 closes): SPY 692.76 (+0.61%), QQQ 633.36 (+1.09%), SMH 424.39 (+3.62%), NVDA 119.98 (+0.63%), AMD 437.87 (+5.31%), MU 783.49 (+5.41%), MSFT 424.08 (+0.43%), META 666.61 (+1.35%), XLF 53.13 (+0.60%), ORCL 108.33 (+0.01%). Steady and firm; the indexes are at their highest readings of the session so far, while ORCL has drifted back to flat.
+- News (one search this hour; I did not open the pages, so nothing is verified): the search returned no coverage of the 12/16 noon session. Results are from other dates, and the same undated Finimize piece reappeared (it was identified at 10:12 as probably a 12/9 story, [Finimize](https://finimize.com/content/wall-street-waited-on-the-fed-as-chip-stocks-did-the-work)), so I still do not use it. No cause is claimed for the moves.
+- Regime: not confirmed (thresholds not re-read).
+- Tier B (3.5% intraday drop, RSI under 45) is open, but nothing in the tape set is down at all against the prior close, and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-16 12:02 ET",
+  "as_of": "2026-12-16 12:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5185,7 +5193,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/16 12:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/15 closes: SPY +0.54%, QQQ +1.04%, SMH +3.50%, NVDA +0.33%, AMD +5.38%, MU +5.16%, MSFT +0.45%, META +1.44%, XLF +0.48%, ORCL +0.63% (steady and firm; everything above the prior close; no sourced cause found). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/16 12:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/15 closes: SPY +0.61%, QQQ +1.09%, SMH +3.62%, NVDA +0.63%, AMD +5.31%, MU +5.41%, MSFT +0.43%, META +1.35%, XLF +0.60%, ORCL +0.01% (steady and firm; hourly search found nothing dated 12/16, no cause claimed). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-16",
