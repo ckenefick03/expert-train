@@ -5020,13 +5020,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Entry windows are closed until 10:00 ET and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 2036 - 2026-12-16 09:12 ET (hourly full cycle; pre-market, no entries before 10:00 ET)
+- Dedupe: last commit 14:02:40Z, run 14:12:41Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (09:12 ET, pre-market, thin and indicative only; computed by hand vs the official 12/15 closes): SPY 692.41 (+0.56%), QQQ 635.05 (+1.36%), SMH 425.42 (+3.87%), NVDA 121.51 (+1.92%), AMD 444.70 (+6.95%), MU 781.20 (+5.10%), MSFT 424.50 (+0.53%), META 666.82 (+1.38%), XLF 52.75 (-0.11%), ORCL 111.86 (+3.27%). Steady; no change in character since 09:02.
+- News (one search this hour; I did not open the pages, so nothing is verified): the results are almost all from other dates (2024, 2025 and earlier in 2026). One item, a Finimize piece titled "Wall Street waited on the Fed as chip stocks did the work" ([Finimize](https://finimize.com/content/wall-street-waited-on-the-fed-as-chip-stocks-did-the-work)), describes a Wednesday with a Fed decision pending, a 25 bp hike largely priced in, and Micron and Nvidia leading, but its date cannot be confirmed from the search, and the figures it gives (Micron +10.5%, Nvidia +2.4%) do not match my pre-market readings (MU +5.10%, NVDA +1.92%). It is therefore rejected as a dated source for today. No sourced cause for the semis bounce was found, and I cannot confirm whether a Fed decision falls today.
+- Regime: not confirmed (thresholds not re-read).
+- Tier A opens at 10:00 ET, after this cycle. The account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-16 09:02 ET",
+  "as_of": "2026-12-16 09:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5041,7 +5049,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Pre-market 12/16 09:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/15 closes: SPY +0.65%, QQQ +1.46%, SMH +3.97%, NVDA +2.06%, AMD +6.97%, MU +5.23%, MSFT +0.74%, META +1.68%, XLF -0.17%, ORCL +3.33% (bounce widening, AMD and MU at pre-market highs; no sourced cause found). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "Pre-market 12/16 09:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/15 closes: SPY +0.56%, QQQ +1.36%, SMH +3.87%, NVDA +1.92%, AMD +6.95%, MU +5.10%, MSFT +0.53%, META +1.38%, XLF -0.11%, ORCL +3.27% (steady; hourly search found nothing dated 12/16, one undated Fed-day chip-rally piece rejected, no sourced cause). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-16",
