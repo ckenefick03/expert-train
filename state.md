@@ -5068,13 +5068,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Tier A (10:00-11:30) is open, but nothing is down 5% or more intraday, and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 2042 - 2026-12-16 10:12 ET (hourly full cycle; Tier A open)
+- Dedupe: last commit 15:02:54Z, run 15:12:29Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (10:12 ET, computed by hand vs the official 12/15 closes): SPY 691.92 (+0.49%), QQQ 635.81 (+1.48%), SMH 428.41 (+4.60%), NVDA 121.94 (+2.28%), AMD 442.02 (+6.31%), MU 794.19 (+6.85%), MSFT 422.50 (+0.05%), META 674.57 (+2.56%), XLF 52.73 (-0.16%), ORCL 112.32 (+3.69%). A further rebound: SMH is back near its highs of the day and META made a new high. Nothing is down intraday.
+- News (one search this hour; I did not open the pages, so nothing is verified): the results are mixed and almost none is dated 12/16. The Finimize piece seen at 09:12 ([Finimize](https://finimize.com/content/wall-street-waited-on-the-fed-as-chip-stocks-did-the-work)) reappears. This search also returned a market recap titled for Dec. 9 that says Micron soared about 11% despite the Fed's warning of more rate hikes ([Mitrade, Dec. 9](https://www.mitrade.com/insights/news/live-news/article-8-2306782-20261210)); the Finimize story (Micron +10.5% as buyback restrictions expired, Fed decision pending) lines up with that 12/9 session, not with 12/16, so I treat the Finimize piece as a 12/9 story and reject it for today. That also means my 09:12 note that a Fed decision might fall on 12/16 is probably wrong: the evidence points to the Fed decision having been 12/9, but this is unverified. No dated 12/16 cause for the semis rally was found, and none is claimed.
+- Regime: not confirmed (thresholds not re-read). The tape is rebounding and firm.
+- Tier A (10:00-11:30) is open, but nothing is down 5% or more intraday (nothing is down at all against the prior close except XLF at -0.16%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-16 10:02 ET",
+  "as_of": "2026-12-16 10:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5089,7 +5097,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/16 10:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/15 closes: SPY +0.15%, QQQ +0.91%, SMH +4.07%, NVDA +1.80%, AMD +4.69%, MU +6.34%, MSFT -0.42%, META +1.05%, XLF -0.36%, ORCL +3.49% (partial rebound after the 09:52 fade; no sourced cause found). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/16 10:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/15 closes: SPY +0.49%, QQQ +1.48%, SMH +4.60%, NVDA +2.28%, AMD +6.31%, MU +6.85%, MSFT +0.05%, META +2.56%, XLF -0.16%, ORCL +3.69% (firm rebound; hourly search: nothing dated 12/16, the Fed-day chip-rally piece now looks like a 12/9 story and is rejected; no sourced cause). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-16",
