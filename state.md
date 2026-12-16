@@ -5148,13 +5148,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Tier B (3.5% intraday drop, RSI under 45) is open, but nothing in the tape set is down 3.5% or more (the weakest is ORCL at -0.62%), and the account has no buying power, so no scans were run. Trades 0 (0 forced).
 
+### Cycle 2052 - 2026-12-16 11:52 ET (Tier B open)
+- Dedupe: last commit 16:42:39Z, run 16:52:41Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power are $0.00. No positions, no open orders. The owner withdrew the money on purpose.
+- Tape (11:52 ET, computed by hand vs the official 12/15 closes): SPY 691.93 (+0.49%), QQQ 632.63 (+0.97%), SMH 423.68 (+3.44%), NVDA 119.28 (+0.05%), AMD 437.11 (+5.13%), MU 783.88 (+5.46%), MSFT 424.61 (+0.55%), META 666.83 (+1.39%), XLF 53.06 (+0.47%), ORCL 109.39 (+0.99%). A broad bounce from 11:42: every name in the set is now at or above its prior close, and ORCL regained its prior close.
+- News: no search this cycle (the 11:12 search found nothing dated 12/16, so no cause is claimed; the next hourly search is at 12:12 ET, next cycle).
+- Regime: not confirmed (thresholds not re-read).
+- Tier B (3.5% intraday drop, RSI under 45) is open, but nothing in the tape set is down at all against the prior close, and the account has no buying power, so no scans were run. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-16 11:42 ET",
+  "as_of": "2026-12-16 11:52 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5169,7 +5177,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/16 11:42 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/15 closes: SPY +0.29%, QQQ +0.74%, SMH +3.10%, NVDA -0.25%, AMD +4.96%, MU +5.48%, MSFT +0.14%, META +1.02%, XLF +0.33%, ORCL -0.62% (range-bound; no sourced cause found). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/16 11:52 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/15 closes: SPY +0.49%, QQQ +0.97%, SMH +3.44%, NVDA +0.05%, AMD +5.13%, MU +5.46%, MSFT +0.55%, META +1.39%, XLF +0.47%, ORCL +0.99% (broad bounce; everything at or above the prior close; no sourced cause found). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-16",
