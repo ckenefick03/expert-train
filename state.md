@@ -5340,13 +5340,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Entries are closed (15:30 ET cutoff) and there is no buying power in any case, so no scans were run and no trade is possible. Trades 0 (0 forced).
 
+### Cycle 2076 - 2026-12-16 15:50 ET (close recap)
+- Dedupe: this is the close-recap trigger, exempt from dedupe (last commit 20:42:42Z, run 20:50:43Z).
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. The owner withdrew the money on purpose (their 12/11 message). Nothing rolls overnight: the account is flat, with no thesis to hold or test.
+- Tape at 15:50 ET vs official 12/15 closes: SPY 697.09 (+1.24%), QQQ 640.60 (+2.25%), SMH 434.90 (+6.18%), NVDA 123.84 (+3.87%), AMD 459.66 (+10.55%), MU 806.27 (+8.48%), MSFT 423.61 (+0.32%), META 679.56 (+3.32%), XLF 53.14 (+0.63%), ORCL 112.34 (+3.71%). These are 15:50 prints, not official closes; the official 12/16 closes will be recorded at the 12/17 pre-open, and any difference corrected then (the last-ten-minutes move has differed from the 15:50 print on earlier days).
+- Day recap, 12/16 (Wednesday): about 50 cycles ran (Cycles 2032-2076; 2032 was the pre-open brief). Trades 0 (0 forced), no skips of a candidate that passed any gate (the account has no buying power, so no scans were run), P&L $0.00, flat overnight. Tape: a strong semis-led rally all day after a firm open (SMH about +6%, AMD about +10%, MU about +8%, broad indexes +1% to +2%); nothing was down 3.5% or more, so no mean-reversion setup could have formed. Hourly searches (09:12, 10:12, 11:12, 12:12, 13:12, 14:12, 15:12 ET) found nothing dated 12/16, and no cause is claimed for the rally. The 12/16 15:52 ET cycle is expected to be skipped by the 6-minute dedupe rule and will be disclosed at the next pre-open. MU reports 12/17 after the close.
+- Regime: not confirmed (thresholds not re-read).
+- Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-16 15:42 ET",
+  "as_of": "2026-12-16 15:50 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5361,7 +5369,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/16 15:42 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat; entries closed. vs official 12/15 closes: SPY +1.30%, QQQ +2.30%, SMH +6.10%, NVDA +3.59%, AMD +10.16%, MU +8.43%, MSFT +0.50%, META +3.41%, XLF +0.64%, ORCL +3.34% (firmed from 15:32; no sourced cause). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/16 15:50 ET (close recap): account $0.00 (owner withdrew the money on purpose), 0 trades, P&L $0.00, flat overnight. 15:50 prints vs official 12/15 closes (not official closes): SPY +1.24%, QQQ +2.25%, SMH +6.18%, NVDA +3.87%, AMD +10.55%, MU +8.48%, MSFT +0.32%, META +3.32%, XLF +0.63%, ORCL +3.71% (semis-led rally all day; no sourced cause). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-16",
