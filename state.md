@@ -5435,13 +5435,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Tier A (10:00-11:30) is open, but there is no buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
 
+### Cycle 2087 - 2026-12-17 10:12 ET (Tier A open, hourly search)
+- Dedupe: last commit 15:02:42Z, run 15:12:36Z (about 10 min), so the cycle ran.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. The owner withdrew the money on purpose (their 12/11 message).
+- Tape at 10:12 ET (vs the official 12/16 closes): SPY 712.80 (+2.39%), QQQ 659.91 (+3.28%), SMH 459.14 (+6.21%), NVDA 134.04 (+8.72%), AMD 488.86 (+7.57%), MU 828.87 (+3.38%), MSFT 436.26 (+3.31%), META 705.22 (+4.03%), XLF 53.85 (+1.27%), ORCL 119.83 (+6.59%). Nothing is down; the rally is still extending, with SPY at about +2.4%. No mean-reversion setup exists (nothing is down 3.5% or more).
+- News: one standard WebSearch ("stocks rally Thursday Nvidia Oracle Meta Wall Street record Nasdaq December 17") returned only stories about Thursday December 11, 2025 (an Oracle-led Nasdaq pullback and Dow/S&P records), which is a different year and day. Nothing was dated 12/17/2026. I opened none of the pages and claim no cause for today's rally.
+- Regime: not confirmed (thresholds not re-read).
+- Tier A (10:00-11:30) is open, but there is no buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-17 10:02 ET",
+  "as_of": "2026-12-17 10:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5456,7 +5464,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/17 10:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/16 closes: SPY +2.20%, QQQ +3.02%, SMH +5.70%, NVDA +8.63%, AMD +6.75%, MU +3.10%, MSFT +3.38%, META +4.27%, XLF +1.06%, ORCL +6.29% (rally still extending; no sourced cause). MU reports today after the close. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/17 10:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/16 closes: SPY +2.39%, QQQ +3.28%, SMH +6.21%, NVDA +8.72%, AMD +7.57%, MU +3.38%, MSFT +3.31%, META +4.03%, XLF +1.27%, ORCL +6.59% (rally still extending; hourly search returned only 2025 stories, no cause claimed). MU reports today after the close. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-17",
