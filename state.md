@@ -5387,13 +5387,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - The market is not open yet and the account has no buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
 
+### Cycle 2081 - 2026-12-17 09:12 ET (pre-market, hourly search)
+- Dedupe: last commit 14:02:44Z, run 14:12:41Z (10 min), so the cycle ran.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. The owner withdrew the money on purpose (their 12/11 message).
+- Pre-market tape (thin, vs the official 12/16 closes, 14:11-14:12Z prints): SPY 704.16 (+1.15%), QQQ 649.82 (+1.70%), SMH 446.66 (+3.32%), NVDA 130.12 (+5.55%), AMD 470.25 (+3.48%), MU 815.61 (+1.72%), MSFT 428.38 (+1.44%), META 689.60 (+1.72%), XLF 53.40 (+0.43%), ORCL 116.20 (+3.36%). Nothing is down; the gap-up firmed a little from 09:02.
+- News: one standard WebSearch ("Wall Street futures Thursday morning Micron earnings ahead Nasdaq Nvidia premarket") returned nothing dated 12/17; the results were June 2026 and June 2024 Micron-earnings stories. I opened none of them and claim no cause for the gap-up.
+- Regime: not confirmed (thresholds not re-read).
+- The market is not open yet and the account has no buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-17 09:02 ET",
+  "as_of": "2026-12-17 09:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5408,7 +5416,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/17 09:02 ET pre-market: account $0.00 (owner withdrew the money on purpose), no trade; flat. Thin pre-market vs official 12/16 closes: SPY +1.12%, QQQ +1.64%, SMH +3.22%, NVDA +5.07%, AMD +3.23%, MU +1.43%, MSFT +1.47%, META +1.78%, XLF +0.32%, ORCL +3.15% (firmed slightly from 08:52; no sourced cause). MU reports today after the close. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/17 09:12 ET pre-market: account $0.00 (owner withdrew the money on purpose), no trade; flat. Thin pre-market vs official 12/16 closes: SPY +1.15%, QQQ +1.70%, SMH +3.32%, NVDA +5.55%, AMD +3.48%, MU +1.72%, MSFT +1.44%, META +1.72%, XLF +0.43%, ORCL +3.36% (firmed slightly from 09:02; hourly search found nothing dated 12/17, no cause claimed). MU reports today after the close. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-17",
