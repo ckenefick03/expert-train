@@ -5627,13 +5627,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Tier B (11:30-14:30) is open, but there is no buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
 
+### Cycle 2111 - 2026-12-17 14:12 ET (Tier B open, hourly search)
+- Dedupe: last commit 19:02:57Z, run 19:12:33Z (about 10 min), so the cycle ran.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. The owner withdrew the money on purpose (their 12/11 message).
+- Tape at 14:12 ET (vs the official 12/16 closes): SPY 716.45 (+2.92%), QQQ 663.89 (+3.91%), SMH 463.10 (+7.13%), NVDA 137.93 (+11.88%), AMD 500.11 (+10.05%), MU 834.14 (+4.04%), MSFT 439.69 (+4.12%), META 705.87 (+4.12%), XLF 54.09 (+1.72%), ORCL 120.49 (+7.18%). Nothing is down; the tape is flat versus 14:02, near the day's highs. No mean-reversion setup exists.
+- News: one standard WebSearch ("stock market today December 17 2026 Dow S&P 500 Nasdaq Nvidia Micron earnings") returned nothing dated 12/17/2026. The closest hits were Briefing.com pages from 12/17/2025 and 12/18/2025 (one year earlier: Micron reporting after the close, then a blowout report), and 2026 pages from May and August. I opened none of them, treat none as a source for today, and claim no cause for today's rally.
+- Regime: not confirmed (thresholds not re-read).
+- Tier B (11:30-14:30) is open, but there is no buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-17 14:02 ET",
+  "as_of": "2026-12-17 14:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5648,7 +5656,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/17 14:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/16 closes: SPY +2.90%, QQQ +3.95%, SMH +7.16%, NVDA +11.39%, AMD +9.90%, MU +4.08%, MSFT +4.17%, META +4.08%, XLF +1.71%, ORCL +7.13% (eased slightly from 13:52; no sourced cause). MU reports today after the close. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/17 14:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. vs official 12/16 closes: SPY +2.92%, QQQ +3.91%, SMH +7.13%, NVDA +11.88%, AMD +10.05%, MU +4.04%, MSFT +4.12%, META +4.12%, XLF +1.72%, ORCL +7.18% (flat vs 14:02, near the highs; hourly search found nothing dated 12/17/2026, no cause claimed). MU reports today after the close. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-17",
