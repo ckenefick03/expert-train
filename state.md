@@ -5348,13 +5348,28 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Trades 0 (0 forced).
 
+### Cycle 2077 - 2026-12-17 08:27 ET (pre-open brief, read-only)
+- Dedupe: the last commit was 12/16 20:50:55Z (the close recap) and today's run is 13:27Z, so the brief ran. No orders were placed (the brief is read-only, and the account has no buying power in any case).
+- Disclosure: the 12/16 20:52Z operating-cycle trigger was skipped silently by the 6-minute dedupe rule right after the close recap (commit 20:50:55Z, run 20:52:39Z). That is expected behaviour and no data was lost.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. The owner withdrew the money on purpose (their 12/11 message). Nothing is held, so there is nothing to stop-check.
+- Official 12/16 closes (SIP list close for all): SPY 696.15, QQQ 638.94, SMH 432.29, NVDA 123.28, AMD 454.45, MU 801.79, MSFT 422.29, META 677.91, XLF 53.17, ORCL 112.42, AVGO 360.68, MRVL 159.15, LRCX 184.87, AMAT 304.90, AMZN 250.29.
+- 12/16 day change vs the official 12/15 close: SPY +1.10%, QQQ +1.98%, SMH +5.55%, NVDA +3.41%, AMD +9.30%, MU +7.88%, MSFT +0.00%, META +3.07%, XLF +0.68%, ORCL +3.79%, AVGO +3.07%, MRVL +6.70%, LRCX +7.94%, AMAT +5.09%, AMZN -0.23%.
+- Correction to the 12/16 close recap (Cycle 2076): the recap used 15:50 prints, which sat a little above the official closes (SPY +1.24% vs +1.10% official, AMD +10.55% vs +9.30%, MU +8.48% vs +7.88%, NVDA +3.87% vs +3.41%, META +3.32% vs +3.07%). The market faded in the last ten minutes, as it has on earlier days. The qualitative conclusions stand: the rally was broad and semis-led, nothing was down 3.5% or more, and there was no mean-reversion setup. The recap's other numbers are unaffected.
+- Pre-market tape (13:23-13:27Z prints, thin liquidity, vs the official 12/16 close): SPY 704.45 (+1.19%), QQQ 649.92 (+1.72%), SMH 446.02 (+3.18%), NVDA 129.20 (+4.80%), AMD 469.60 (+3.33%), MU 813.00 (+1.40%), MSFT 428.45 (+1.46%), META 688.99 (+1.63%), XLF 53.43 (+0.49%), ORCL 116.02 (+3.20%), AVGO 367.25 (+1.82%), MRVL 164.78 (+3.54%), LRCX 193.65 (+4.75%), AMAT 318.12 (+4.33%), AMZN 254.18 (+1.55%). Everything is up again; nothing is down.
+- Earnings (calendar, high-market-cap filter, verified): 12/17 am KMX, ACN, FDS, GIS (all four already show an actual EPS above the estimate) and CTAS (not yet reported); 12/17 pm NKE, MU (estimate 38.40) and BB; 12/18 am DRI and CCL (CUK is unverified). MU is inside the two-trading-day exclusion window.
+- News: one standard WebSearch ("stock futures premarket Thursday December 17 2026 Micron earnings Nasdaq") returned nothing dated 12/17. One undated Finimize piece said Nasdaq 100 futures were edging up with Micron's earnings due after the close, but I cannot tie it to today's date, and I opened no pages. No cause is claimed for the pre-market gap-up.
+- Regime: not confirmed (thresholds not re-read).
+- Watch list, mean-reversion (informational only; no gate is met and the account has no buying power): NVDA, AMAT, LRCX, AMD, ORCL, which are the names with the biggest pre-market gap-ups that could fade 3.5% to 5% intraday; none qualifies unless an intraday drop appears, and every gate (sourced dated cause, neutral-or-better fundamentals, 2R anchor, no multi-week downtrend) still has to pass in-session.
+- Watch list, momentum (informational only): NVDA, LRCX, AMAT, MRVL, AVGO; each still needs relative strength, RVOL at least 1.3, spread, a cited catalyst and a held pullback with a higher low. MU is excluded (reports today after the close).
+- Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-16 15:50 ET",
+  "as_of": "2026-12-17 08:27 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5369,10 +5384,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/16 15:50 ET (close recap): account $0.00 (owner withdrew the money on purpose), 0 trades, P&L $0.00, flat overnight. 15:50 prints vs official 12/15 closes (not official closes): SPY +1.24%, QQQ +2.25%, SMH +6.18%, NVDA +3.87%, AMD +10.55%, MU +8.48%, MSFT +0.32%, META +3.32%, XLF +0.63%, ORCL +3.71% (semis-led rally all day; no sourced cause). MU reports 12/17 pm. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/17 08:27 ET pre-open: account $0.00 (owner withdrew the money on purpose), no trade; flat. Official 12/16 closes: SPY 696.15, QQQ 638.94, SMH 432.29, NVDA 123.28, AMD 454.45, MU 801.79. Pre-market (thin) is higher again: SPY +1.19%, QQQ +1.72%, SMH +3.18%, NVDA +4.80%, AMD +3.33%, MU +1.40%, ORCL +3.20%; no sourced cause. MU reports today after the close. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "start_equity": null,
     "trades": 0,
     "forced": 0
