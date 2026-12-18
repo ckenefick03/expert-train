@@ -6094,13 +6094,24 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
 
+### Cycle 2166 - 2026-12-18 16:50 ET... CORRECTION: 15:50 ET (close recap, last cycle of the day)
+- Time label: this entry was run at 20:50Z, which is 15:50 ET. The header's "16:50 ET" is a drafting slip; the correct time is 15:50 ET.
+- Stop checks: nothing is held, so there are no stops to check.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. The owner withdrew the money on purpose. No new entries were allowed after 15:30 ET.
+- Positions rolling overnight: none. The account is flat, so there is no thesis to carry.
+- Tape (20:50Z prints, about ten minutes before the bell; these are NOT official closes and the last ten minutes can move the numbers; vs the official 12/17 close, SPY vs its dividend-adjusted close of 716.80): SPY 726.66 (+1.38%), QQQ 676.21 (+1.32%), SMH 468.32 (+0.01%), NVDA 140.00 (+1.62%), AMD 510.56 (+0.67%), MU 801.56 (-6.77%), MSFT 451.42 (+2.78%), META 711.60 (+1.11%), XLF 54.98 (+1.34%), ORCL 120.09 (+0.07%).
+- Day recap, Friday 12/18: 0 trades (0 forced), P&L $0.00, flat overnight. Every scheduled cycle from the 08:27 ET pre-open brief through this one ran (Cycles 2122-2166). The one scheduled cycle still to come, the 20:52Z trigger, will be skipped silently by the 6-minute dedupe rule and disclosed at Monday's pre-open. A gap-down in MU (an earnings reaction, with no dated external cause found in any of the hourly searches at 09:12, 10:12, 11:12, 12:12, 13:12, 14:12 and 15:12 ET) was the only name past the written 3.5% and 5% drop levels all day, and it would have failed the dated-cause gate in any case. Semis opened down about 2% and recovered to flat; the broad market rose, with SPY about +1.4% against its dividend-adjusted close. No trade was possible regardless, since buying power was $0.00 all day.
+- Rounding slips in earlier prose this session were each disclosed and corrected in the next entry: Cycle 2164's MU figure was corrected in Cycle 2165; no new slips are known in this entry's figures.
+- Next: Monday 12/21 pre-open brief (about 13:27Z). It will record the official 12/18 closes, correct this recap if the 15:50 prints differ from them, and disclose the skipped 20:52Z cycle. The weekend 12/19-12/20 has no session.
+- Regime: not confirmed (thresholds not re-read). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-18 15:42 ET",
+  "as_of": "2026-12-18 15:50 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6115,7 +6126,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/18 15:42 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat; entry window closed at 15:30. Prints vs official 12/17 close: SPY 726.93 (+1.41%), QQQ 676.45 (+1.36%), SMH 468.55 (+0.06%), NVDA 140.01 (+1.63%), AMD 511.90 (+0.93%), MU 802.60 (-6.65%), MSFT 452.90 (+3.12%), META 712.53 (+1.24%), XLF 55.00 (+1.38%), ORCL 120.44 (+0.35%). Unchanged; MU's gap has no sourced cause. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/18 15:50 ET close recap: account $0.00 (owner withdrew the money on purpose), 0 trades, P&L $0.00, flat overnight, nothing rolls. 15:50 prints (not official closes): SPY 726.66 (+1.38%), QQQ 676.21 (+1.32%), SMH 468.32 (+0.01%), NVDA 140.00 (+1.62%), AMD 510.56 (+0.67%), MU 801.56 (-6.77%), MSFT 451.42 (+2.78%), META 711.60 (+1.11%), XLF 54.98 (+1.34%), ORCL 120.09 (+0.07%). MU gapped down on earnings with no sourced cause. Next: Monday 12/21 pre-open brief records the official closes. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-18",
