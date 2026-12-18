@@ -5715,13 +5715,28 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Trades 0 (0 forced).
 
+### Cycle 2122 - 2026-12-18 08:27 ET (pre-open brief, read-only)
+- Dedupe: the last commit was 12/17 20:51:16Z (the close recap) and today's run is 13:27Z, so the brief ran. No orders were placed (the brief is read-only, and the account has no buying power in any case).
+- Disclosure: the 12/17 20:52Z operating-cycle trigger was skipped silently by the 6-minute dedupe rule right after the close recap (commit 20:51:16Z, run 20:52:41Z). That is expected behaviour and no data was lost. The RobinhoodMCP server also disconnected and reconnected overnight; I reloaded the tools with ToolSearch before using them.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. The owner withdrew the money on purpose (their 12/11 message). Nothing is held, so there is nothing to stop-check.
+- Official 12/17 closes (SIP list close): SPY 719.14, QQQ 667.39, SMH 468.28, NVDA 137.77, AMD 507.18, MU 859.81, MSFT 439.20, META 703.80, XLF 54.25, ORCL 120.01, AVGO 389.05, MRVL 176.685, LRCX 199.65, AMAT 326.57, AMZN 259.43.
+- 12/17 day change vs the official 12/16 close: SPY +3.30%, QQQ +4.45%, SMH +8.33%, NVDA +11.75%, AMD +11.60%, MU +7.24%, MSFT +4.00%, META +3.82%, XLF +2.03%, ORCL +6.75%, AVGO +7.87%, MRVL +11.02%, LRCX +8.00%, AMAT +7.11%, AMZN +3.65%.
+- Correction to the 12/17 close recap (Cycle 2121): it used 15:51 prints, and this time the market rose into the close, so the recap understated the day (SPY +2.96% in the recap vs +3.30% official; AMD +9.92% vs +11.60%; MU +4.49% vs +7.24%; NVDA +11.45% vs +11.75%; ORCL +6.43% vs +6.75%; META +3.60% vs +3.82%; MSFT +3.88% vs +4.00%). The qualitative conclusion stands: a broad, steady rally, nothing down 3.5% or more, so no mean-reversion setup formed.
+- Pre-market tape (08:2x ET prints, thin liquidity, vs the official 12/17 close; SPY is compared with its dividend-adjusted close of 716.80, because the quote feed adjusts it for what looks like an ex-dividend date today): SPY 714.57 (-0.31% adjusted), QQQ 663.00 (-0.66%), SMH 458.64 (-2.06%, 13:22Z print), NVDA 135.87 (-1.38%), AMD 500.00 (-1.42%), MU 805.78 (-6.28%), MSFT 441.39 (+0.50%), META 706.21 (+0.34%), XLF 54.31 (+0.11%), ORCL 118.95 (-0.88%), AVGO 384.25 (-1.23%), MRVL 173.00 (-2.09%), LRCX 195.00 (-2.33%), AMAT 319.00 (-2.32%), AMZN 259.29 (-0.05%). Semis and chip-equipment names are lower after the big run; megacap software and internet names are flat to slightly higher.
+- Earnings (calendar, high-market-cap filter, verified): MU reported 12/17 after the close, with actual EPS 39.93 vs an estimate of 38.40 (a beat of about 4%; the quarter is shown as fiscal 2027 Q1). 12/18 am: DRI reported EPS 2.21 vs an estimate of 2.25 (a miss), CCL not yet reported, CUK unverified. Nothing else in the high-market-cap list through 12/21.
+- News: one standard WebSearch ("Micron fiscal first quarter results stock reaction premarket Friday December 18 2026") returned only the December 2025 Micron report and its coverage (fiscal 2026 Q1, a year earlier) and older items; nothing dated 12/18/2026. I opened none of the pages. So the reason for MU's pre-market drop of about 6% (guidance, positioning or something else) is NOT sourced, and I make no claim about it. Only the EPS beat above comes from the tool data.
+- Regime: not confirmed (thresholds not re-read).
+- Watch list, mean-reversion (informational only; no gate is met and the account has no buying power): MU (about -6% pre-market after earnings; it would still need a sourced, dated cause and an intraday drop of at least the tier threshold), LRCX, AMAT, MRVL, SMH-linked names (about -2% pre-market; none qualifies unless an intraday drop appears).
+- Watch list, momentum (informational only): MSFT, META, AMZN (flat to higher against a softer index), plus ORCL and AVGO only if they recover; each still needs relative strength, RVOL at least 1.3, spread, a cited catalyst and a held pullback with a higher low.
+- Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-17 15:51 ET",
+  "as_of": "2026-12-18 08:27 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5736,10 +5751,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/17 15:51 ET (close recap): account $0.00 (owner withdrew the money on purpose), 0 trades, P&L $0.00, flat overnight. 15:51 prints vs official 12/16 closes (not official closes): SPY +2.96%, QQQ +3.98%, SMH +7.16%, NVDA +11.45%, AMD +9.92%, MU +4.49%, MSFT +3.88%, META +3.60%, XLF +1.76%, ORCL +6.43% (steady all-day rally; no sourced cause). MU reported after the close (result not yet known). Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/18 08:27 ET pre-open: account $0.00 (owner withdrew the money on purpose), no trade; flat. Official 12/17 closes: SPY 719.14, QQQ 667.39, SMH 468.28, NVDA 137.77, AMD 507.18, MU 859.81 (12/17 day: SPY +3.30%, SMH +8.33%, NVDA +11.75%, AMD +11.60%, MU +7.24%). Thin pre-market is lower in semis: SMH -2.06%, NVDA -1.38%, AMD -1.42%, MU -6.28% (MU beat EPS 39.93 vs 38.40; reason for the drop not sourced), SPY -0.31% adjusted. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "start_equity": null,
     "trades": 0,
     "forced": 0
