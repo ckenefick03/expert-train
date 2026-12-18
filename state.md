@@ -5955,13 +5955,22 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
 
+### Cycle 2150 - 2026-12-18 13:12 ET (hourly full cycle; Tier B window)
+- Dedupe: last commit 18:02:47Z, run 18:12:40Z (about 9.9 min), so the cycle ran.
+- Correction to Cycle 2149: its prose said META +1.62%; the computed value at that print was +1.61% (its status line had it right).
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. The owner withdrew the money on purpose.
+- Tape (18:12Z prints, vs the official 12/17 close; SPY vs its dividend-adjusted close of 716.80): SPY 725.78 (+1.25%), QQQ 674.86 (+1.12%), SMH 467.11 (-0.25%), NVDA 139.03 (+0.91%), AMD 511.60 (+0.87%), MU 798.60 (-7.12%), MSFT 448.06 (+2.02%), META 715.17 (+1.62%), XLF 55.00 (+1.38%), ORCL 119.79 (-0.18%). Flat since 13:02: SPY +1.25%, QQQ +1.11%, SMH -0.25%, MU -7.12%. MU remains the only name beyond Tier B's 3.5% drop.
+- News (the one hourly search, standard mode, query on analyst reaction to Micron's fiscal Q1 results): the results covered the December 2025 report (fiscal Q1 2026) and December 2024, not a December 2026 report. Nothing was dated 12/18/2026, so MU's gap remains unsourced and would fail the dated-cause gate. No cause is claimed. A neutral-or-better fundamental datapoint (gate 2) does exist in the earlier-verified calendar data (EPS 39.93 vs 38.40 estimate), but gate 1 alone fails it.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-18 13:02 ET",
+  "as_of": "2026-12-18 13:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -5976,7 +5985,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/18 13:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. Prints vs official 12/17 close: SPY 725.94 (+1.27%), QQQ 674.87 (+1.12%), SMH 466.97 (-0.28%), NVDA 138.99 (+0.89%), AMD 511.43 (+0.84%), MU 796.30 (-7.39%), MSFT 448.47 (+2.11%), META 715.14 (+1.61%), XLF 55.03 (+1.44%), ORCL 119.81 (-0.17%). Little changed from 12:52; MU's gap has no sourced cause. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/18 13:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. Prints vs official 12/17 close: SPY 725.78 (+1.25%), QQQ 674.86 (+1.12%), SMH 467.11 (-0.25%), NVDA 139.03 (+0.91%), AMD 511.60 (+0.87%), MU 798.60 (-7.12%), MSFT 448.06 (+2.02%), META 715.17 (+1.62%), XLF 55.00 (+1.38%), ORCL 119.79 (-0.18%). Flat since 13:02; hourly search found nothing dated 12/18 for MU's gap, so no cause is claimed. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-18",
