@@ -6440,13 +6440,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no trade. Trades 0 (0 forced).
 
+### Cycle 2206 - 2026-12-21 15:02 ET (regular session; Tier C window)
+- Dedupe: last commit 19:52:47Z, now 20:02Z (~10 min); cycle runs.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (20:02Z; QQQ/SMH/XLF vs dividend-adjusted closes): SPY 730.6501 (+0.45%), QQQ 676.22 (-0.07%), SMH 460.82 (-1.82%), NVDA 140.545 (-0.48%), AMD 498.115 (-2.87%), MU 793.315 (-1.62%), MSFT 459.425 (+1.61%), META 722.04 (+1.34%), XLF 54.91 (+0.39%), ORCL 120.885 (+0.35%).
+- News: no search this cycle; next hourly search at 15:12 ET.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no trade. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-21 14:52 ET",
+  "as_of": "2026-12-21 15:02 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6461,7 +6469,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "14:52 ET: account $0.00 (owner removed funds); no trade possible. Cycle 2205 logged.",
+  "status_note": "15:02 ET: account $0.00 (owner removed funds); no trade possible. Cycle 2206 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-21",
