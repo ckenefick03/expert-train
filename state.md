@@ -6480,13 +6480,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No entries allowed after 15:30 ET; no buying power, no scans, no trade. Trades 0 (0 forced).
 
+### Cycle 2211 - 2026-12-21 15:50 ET (LAST cycle of the day; close recap)
+- Dedupe: close-recap trigger is exempt from the 6-minute rule (last commit 20:42:46Z, now 20:50:53Z).
+- Stop checks / reconcile: account $0.00 (total, cash, buying power); no positions, no open orders, so there are no stops to check.
+- Positions rolling overnight: none (flat). No thesis to carry.
+- Tape (20:50Z prints, not official closes; QQQ/SMH/XLF vs dividend-adjusted closes): SPY 731.095 (+0.51%), QQQ 675.77 (-0.14%), SMH 460.205 (-1.95%), NVDA 140.365 (-0.61%), AMD 498.695 (-2.76%), MU 790.6347 (-1.95%), MSFT 458.79 (+1.47%), META 723.39 (+1.53%), XLF 55.005 (+0.56%), ORCL 120.7428 (+0.23%).
+- Regime: not confirmed (thresholds not re-read).
+- Day recap (Mon 12/21): all cycles 2167 (pre-open brief) through 2211 ran. The account was $0.00 all day because the owner removed the funds on purpose, so no trade was possible. Trades 0 (0 forced), P&L $0.00. Nothing crossed Tier A's 5% or Tier B/C's 3.5% drop on any sampled print (AMD's largest drop was -3.47% at the 12:12 ET print; semis ~-1.6% to -2.1%; MSFT/META +1.4% to +3.0%). Hourly searches (09:12 to 15:12 ET) found no dated 12/21 cause, so none is claimed. Missed cycles: none known today; the :52 trigger after this recap will be skipped by the 6-minute dedupe rule and disclosed at the next pre-open. Official closes will be recorded at the 12/22 pre-open brief.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-21 15:42 ET",
+  "as_of": "2026-12-21 15:50 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6501,7 +6509,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "15:42 ET: account $0.00 (owner removed funds); no trade possible. Cycle 2210 logged.",
+  "status_note": "15:50 ET close recap: flat, account $0.00 (owner removed funds), 0 trades, P&L $0.00. Cycle 2211 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-21",
