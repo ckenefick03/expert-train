@@ -6171,13 +6171,22 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, so no scans were run and no trade is possible (entries are in any case not allowed before 10:00 ET). Trades 0 (0 forced).
 
+### Cycle 2174 - 2026-12-21 09:42 ET (regular session, before the 10:00 entry window)
+- Dedupe: last commit 14:33:06Z, run 14:42:29Z (about 9.4 min), so the cycle ran.
+- Correction to Cycle 2173: its prose said NVDA +2.21% and META +2.28%; the computed values at that print were NVDA +2.22% and META +2.29% (its status line had them right). Its tape label read "dividend-adjusted for SPY unchanged, QQQ, SMH and XLF", which was awkward: SPY's previous close carried no dividend adjustment today; QQQ, SMH and XLF's did.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. The owner withdrew the money on purpose.
+- Tape (14:42Z prints, vs the previous close, dividend-adjusted for QQQ, SMH and XLF only): SPY 730.75 (+0.46%), QQQ 677.59 (+0.13%), SMH 463.52 (-1.24%), NVDA 141.73 (+0.36%), AMD 503.95 (-1.73%), MU 798.75 (-0.95%), MSFT 460.97 (+1.95%), META 728.75 (+2.29%), XLF 54.76 (+0.11%), ORCL 121.44 (+0.82%). Semis sold off since the open: SMH -1.25% (from -0.40%), AMD -1.73%, NVDA gave back most of its gain (+0.36%). Indexes eased (SPY +0.46%, QQQ +0.13%). MSFT +1.95%, META +2.29% and ORCL +0.82% hold gains. Nothing is down 3.5% or more.
+- News: no search this cycle (the next hourly search is at 10:12 ET). No cause is claimed.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, so no scans were run and no trade is possible (entries are in any case not allowed before 10:00 ET). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-21 09:32 ET",
+  "as_of": "2026-12-21 09:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6192,7 +6201,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/21 09:32 ET, session just open: account $0.00 (owner withdrew the money on purpose), no trade; flat. Opening prints vs previous close: SPY 732.34 (+0.68%), QQQ 679.72 (+0.44%), SMH 467.51 (-0.40%), NVDA 144.35 (+2.22%), AMD 508.99 (-0.75%), MU 793.71 (-1.57%), MSFT 463.29 (+2.46%), META 728.74 (+2.29%), XLF 54.84 (+0.26%), ORCL 122.05 (+1.32%). ORCL gave back part of its pre-market gain; nothing down 3.5% or more; no sourced cause for any move. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/21 09:42 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. Prints vs previous close: SPY 730.75 (+0.46%), QQQ 677.59 (+0.13%), SMH 463.52 (-1.24%), NVDA 141.73 (+0.36%), AMD 503.95 (-1.73%), MU 798.75 (-0.95%), MSFT 460.97 (+1.95%), META 728.75 (+2.29%), XLF 54.76 (+0.11%), ORCL 121.44 (+0.82%). Semis sold off since the open; indexes eased; nothing down 3.5% or more; no sourced cause for any move. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-21",
