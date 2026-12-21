@@ -6302,13 +6302,22 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
 
+### Cycle 2189 - 2026-12-21 12:12 ET (hourly full cycle; Tier B window)
+- Dedupe: last commit 17:02:50Z, run 17:12:32Z (about 9.7 min), so the cycle ran.
+- Correction to Cycle 2188: its prose said SMH -1.89%, AMD -2.75% and MSFT +2.08%; the computed values at that print were SMH -1.88%, AMD -2.76% and MSFT +2.07% (its status line had them right).
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. The owner withdrew the money on purpose.
+- Tape (17:12Z prints, vs the previous close, dividend-adjusted for QQQ, SMH and XLF only): SPY 728.64 (+0.17%), QQQ 673.73 (-0.44%), SMH 459.34 (-2.14%), NVDA 141.27 (+0.03%), AMD 495.03 (-3.47%), MU 794.34 (-1.49%), MSFT 461.01 (+1.96%), META 727.92 (+2.17%), XLF 54.81 (+0.22%), ORCL 121.38 (+0.76%). Slightly weaker: SPY +0.17%, QQQ -0.44%, SMH -2.14%, AMD -3.47% (a hair short of Tier B's 3.5% threshold), MU -1.49%, NVDA +0.03%, MSFT +1.96%, META +2.17%, ORCL +0.76%. By hand, AMD at -3.47% is the first name that is nearly at the written 3.5% intraday drop; it has not crossed it on this print.
+- News (the one hourly search, standard mode, query on AMD's fall on 12/21): no result was dated 12/21/2026. The closest was an item dated 12/18/2026 that attributes AMD's weakness that day to semiconductor-demand worries, sector valuations and export-restriction uncertainty; I cannot confirm that for today, and it is also at odds with AMD's official +1.12% close on 12/18, so I do not rely on it. Other results were from 2025 or earlier 2026. No dated external cause is verified for AMD's move today. If AMD does cross -3.5% and the account were funded, gate 1 would fail on this evidence, and no cause is claimed.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-21 12:02 ET",
+  "as_of": "2026-12-21 12:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6323,7 +6332,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/21 12:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. Prints vs previous close: SPY 729.11 (+0.24%), QQQ 674.39 (-0.34%), SMH 460.53 (-1.88%), NVDA 141.60 (+0.27%), AMD 498.71 (-2.76%), MU 797.99 (-1.04%), MSFT 461.53 (+2.07%), META 728.41 (+2.24%), XLF 54.80 (+0.20%), ORCL 121.75 (+1.07%). Little changed; nothing at Tier B's 3.5%; no sourced cause. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/21 12:12 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. Prints vs previous close: SPY 728.64 (+0.17%), QQQ 673.73 (-0.44%), SMH 459.34 (-2.14%), NVDA 141.27 (+0.03%), AMD 495.03 (-3.47%), MU 794.34 (-1.49%), MSFT 461.01 (+1.96%), META 727.92 (+2.17%), XLF 54.81 (+0.22%), ORCL 121.38 (+0.76%). AMD about -3.5%, at the edge of Tier B's threshold; the hourly search found no dated cause, so none is claimed. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-21",
