@@ -6189,13 +6189,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, so no scans were run and no trade is possible (entries are in any case not allowed before 10:00 ET). Trades 0 (0 forced).
 
+### Cycle 2176 - 2026-12-21 10:02 ET (regular session; Tier A mean-reversion window opens)
+- Dedupe: last commit 14:52:45Z, run 15:02:33Z (about 9.8 min), so the cycle ran.
+- Reconcile: total, cash and buying power $0.00; no positions; no open orders. The owner withdrew the money on purpose.
+- Tape (15:02Z prints, vs the previous close, dividend-adjusted for QQQ, SMH and XLF only): SPY 729.53 (+0.29%), QQQ 674.12 (-0.38%), SMH 459.62 (-2.08%), NVDA 141.39 (+0.12%), AMD 497.21 (-3.05%), MU 785.05 (-2.64%), MSFT 461.58 (+2.09%), META 733.65 (+2.97%), XLF 54.74 (+0.08%), ORCL 122.21 (+1.45%). Semis sold off further: SMH -2.08%, AMD -3.05%, MU -2.64%; QQQ -0.39%. SPY holds +0.29%. MSFT +2.08%, META +2.98%, ORCL +1.45%. By hand against the written drop thresholds, nothing is at Tier A's 5% or Tier B's 3.5% drop; AMD at -3.05% is the weakest name.
+- News: no search this cycle (the next hourly search is at 10:12 ET). No cause is claimed for the semis weakness.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, so no scans were run and no trade is possible. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-21 09:52 ET",
+  "as_of": "2026-12-21 10:02 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6210,7 +6218,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/21 09:52 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. Prints vs previous close: SPY 730.32 (+0.40%), QQQ 675.60 (-0.17%), SMH 462.60 (-1.44%), NVDA 141.34 (+0.09%), AMD 501.50 (-2.21%), MU 798.10 (-1.03%), MSFT 461.55 (+2.08%), META 729.02 (+2.32%), XLF 54.80 (+0.20%), ORCL 122.75 (+1.90%). Semis keep sliding; QQQ slightly negative; nothing down 3.5% or more; no sourced cause for any move. Awaiting the owner on whether to pause the cycles.",
+  "status_note": "12/21 10:02 ET: account $0.00 (owner withdrew the money on purpose), no trade; flat. Prints vs previous close: SPY 729.53 (+0.29%), QQQ 674.12 (-0.38%), SMH 459.62 (-2.08%), NVDA 141.39 (+0.12%), AMD 497.21 (-3.05%), MU 785.05 (-2.64%), MSFT 461.58 (+2.09%), META 733.65 (+2.97%), XLF 54.74 (+0.08%), ORCL 122.21 (+1.45%). Semis sold off further, AMD weakest at about -3%; nothing at the written drop thresholds; no sourced cause. Awaiting the owner on whether to pause the cycles.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-21",
