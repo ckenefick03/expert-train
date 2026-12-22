@@ -6572,13 +6572,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read). A sector gap this large would matter for the §4.1 Falling/Stabilizing call.
 - No buying power, no scans, no trade. Trades 0 (0 forced).
 
+### Cycle 2222 - 2026-12-22 10:12 ET (regular session; Tier A window; hourly full cycle)
+- Dedupe: last commit 15:02:45Z, now 15:12:34Z (~10 min); cycle runs.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (15:12Z prints vs official 12/21 closes): SPY 726.5469 (-0.67%), QQQ 666.2834 (-1.73%), SMH 439.59 (-5.65%), NVDA 135.51 (-4.19%), AMD 464.4892 (-8.01%), MU 764.3999 (-4.45%), MSFT 460.21 (+0.32%), META 726.39 (+0.54%), XLF 55.15 (+0.36%), ORCL 117.4 (-2.96%). AMD (-8.0%) and SMH (-5.7%) are past Tier A's 5% line; NVDA -4.2%, MU -4.4%, ORCL -2.96% are not. SMH is below the -2% sector filter.
+- News (hourly WebSearch, standard): nothing dated 12/22 found. The newest relevant item was from 12/18 (Micron earnings, forward guidance short of some higher expectations; an 11.6% AMD jump the day before on unconfirmed chip-export-rule reports), which is four days old and does not explain today's drop. Other results were from 2025 and mid-2026. No cause is claimed. Mean-reversion gate 1 (dated external cause sourced this cycle) FAILS for every semis name, so none would pass even with funds.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no RSI pull, no trade (a skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 10:02 ET",
+  "as_of": "2026-12-22 10:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6593,7 +6601,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "10:02 ET: account $0.00 (owner removed funds); no trade possible. AMD -7.7%, SMH -5.5%; cause unsourced (gate 1 fails). Cycle 2221 logged.",
+  "status_note": "10:12 ET: account $0.00 (owner removed funds); no trade possible. AMD -8.0%, SMH -5.7%; no dated cause found (gate 1 fails). Cycle 2222 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-22",
