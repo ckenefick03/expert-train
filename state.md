@@ -6766,13 +6766,22 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no RSI pull, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2246 - 2026-12-22 14:12 ET (regular session; Tier B window ends 14:30; hourly full cycle)
+- Dedupe: last commit 19:02:53Z, now 19:12:51Z (~10 min); cycle runs.
+- Correction to Cycle 2245: its prose said SPY and QQQ were "at the day's best levels so far". That was wrong: SPY was -0.43% at 18:52Z, better than -0.46% at 19:02Z. The tape line had the right figures.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (19:12Z prints vs official 12/21 closes): SPY 727.68 (-0.52%), QQQ 667.87 (-1.49%), SMH 443.38 (-4.84%), NVDA 135.545 (-4.17%), AMD 473.28 (-6.27%), MU 771.83 (-3.52%), MSFT 457.75 (-0.22%), META 733.9 (+1.58%), XLF 55.06 (+0.20%), ORCL 117.51 (-2.87%). Flat versus the last cycle; semis -4.8% (SMH), -6.3% (AMD), -3.5% (MU), -2.9% (ORCL).
+- News (hourly WebSearch, standard): nothing dated 12/22 found. The newest relevant item was dated 12/17 (chip rally on hopes of US chip access to China after a Trump-Xi dinner), five days old and about a rally, not today's drop. Others were undated or from May to June 2026. No cause is claimed (unverifiable = FAIL). Gate 1 FAILS for every semis name.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no RSI pull, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 14:02 ET",
+  "as_of": "2026-12-22 14:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6787,7 +6796,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "14:02 ET: account $0.00 (owner removed funds); no trade possible. Cycle 2245 logged.",
+  "status_note": "14:12 ET: account $0.00 (owner removed funds); no trade possible. No dated cause for semis selloff (gate 1 fails). Cycle 2246 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-22",
