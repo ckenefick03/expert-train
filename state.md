@@ -6628,13 +6628,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no RSI pull, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2229 - 2026-12-22 11:22 ET (regular session; Tier A window)
+- Dedupe: last commit 16:12:54Z, now 16:22:36Z (~10 min); cycle runs.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (16:22Z prints vs official 12/21 closes): SPY 726.329 (-0.70%), QQQ 665.39 (-1.86%), SMH 439.58 (-5.66%), NVDA 135.405 (-4.27%), AMD 468.23 (-7.27%), MU 768.69 (-3.91%), MSFT 457.38 (-0.30%), META 731.75 (+1.28%), XLF 55.155 (+0.37%), ORCL 117.21 (-3.12%). SMH and AMD stay past Tier A's 5% line; Tier A ends 11:30 ET and Tier B (3.5% drop, RSI<45) starts after.
+- News: no search this cycle (hourly search at 11:12 ET found no dated 12/22 cause); next hourly search at 12:12 ET. Gate 1 fails for every semis name.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no RSI pull, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 11:12 ET",
+  "as_of": "2026-12-22 11:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6649,7 +6657,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "11:12 ET: account $0.00 (owner removed funds); no trade possible. No dated cause for semis selloff (gate 1 fails). Cycle 2228 logged.",
+  "status_note": "11:22 ET: account $0.00 (owner removed funds); no trade possible. Cycle 2229 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-22",
