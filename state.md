@@ -6676,13 +6676,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no RSI pull, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2235 - 2026-12-22 12:22 ET (regular session; Tier B window)
+- Dedupe: last commit 17:12:45Z, now 17:22:31Z (~10 min); cycle runs.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (17:22Z prints vs official 12/21 closes): SPY 725.27 (-0.85%), QQQ 664.255 (-2.03%), SMH 438.7 (-5.84%), NVDA 134.395 (-4.98%), AMD 467.26 (-7.46%), MU 766.77 (-4.15%), MSFT 455.6035 (-0.69%), META 732.02 (+1.32%), XLF 55.05 (+0.18%), ORCL 116.42 (-3.77%). The market is sliding slowly through the morning: SPY -0.84%, QQQ -2.02%, SMH -5.84%; no stabilization yet.
+- News: no search this cycle; next hourly search at 13:12 ET. Gate 1 (dated cause) still fails for every semis name.
+- Regime: not confirmed (thresholds not re-read). On the numbers alone this looks like a "falling" tape, not "stabilizing".
+- No buying power, no scans, no RSI pull, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 12:12 ET",
+  "as_of": "2026-12-22 12:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6697,7 +6705,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12:12 ET: account $0.00 (owner removed funds); no trade possible. No dated cause for semis selloff (gate 1 fails). Cycle 2234 logged.",
+  "status_note": "12:22 ET: account $0.00 (owner removed funds); no trade possible. Tape still sliding. Cycle 2235 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-22",
