@@ -6563,13 +6563,22 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no trade. Trades 0 (0 forced).
 
+### Cycle 2221 - 2026-12-22 10:02 ET (regular session; Tier A window open)
+- Dedupe: last commit 14:52:46Z, now 15:02:33Z (~10 min); cycle runs.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (15:02Z prints vs official 12/21 closes): SPY 726.73 (-0.65%), QQQ 666.78 (-1.65%), SMH 440.44 (-5.47%), NVDA 135.925 (-3.90%), AMD 465.925 (-7.73%), MU 764.2984 (-4.46%), MSFT 459.61 (+0.19%), META 726.8 (+0.60%), XLF 55.105 (+0.28%), ORCL 117.4177 (-2.94%). Tier A drop line (5%): AMD -7.7% and SMH -5.5% are past it on this print; NVDA -3.9%, MU -4.5%, ORCL -2.9% are not. Sector ETF (SMH) is at or below -2%.
+- Gate check (written, informational only; the account has no buying power so no order is possible): gate 1 (dated external cause sourced this cycle) FAILS for every semis name (no dated 12/22 source found in the 09:12 ET search; unverifiable = FAIL). RSI(14,d) was not pulled and gates 2 to 4 were not evaluated because gate 1 already fails and there is no buying power. This is a skipped evaluation, not a pass.
+- News: no search this cycle; next hourly search at 10:12 ET.
+- Regime: not confirmed (thresholds not re-read). A sector gap this large would matter for the §4.1 Falling/Stabilizing call.
+- No buying power, no scans, no trade. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 09:52 ET",
+  "as_of": "2026-12-22 10:02 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6584,7 +6593,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "09:52 ET: account $0.00 (owner removed funds); no trade possible. Cycle 2220 logged.",
+  "status_note": "10:02 ET: account $0.00 (owner removed funds); no trade possible. AMD -7.7%, SMH -5.5%; cause unsourced (gate 1 fails). Cycle 2221 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-22",
