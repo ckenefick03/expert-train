@@ -6580,13 +6580,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no RSI pull, no trade (a skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2223 - 2026-12-22 10:22 ET (regular session; Tier A window)
+- Dedupe: last commit 15:12:46Z, now 15:22:37Z (~10 min); cycle runs.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (15:22Z prints vs official 12/21 closes): SPY 728.53 (-0.40%), QQQ 669.16 (-1.30%), SMH 441.76 (-5.19%), NVDA 135.87 (-3.94%), AMD 468.485 (-7.22%), MU 771.14 (-3.61%), MSFT 462.1 (+0.73%), META 729.1047 (+0.92%), XLF 55.205 (+0.46%), ORCL 118.58 (-1.98%). Semis bounced slightly from the 15:12Z low; SMH -5.2% and AMD -7.2% are still past Tier A's 5% line; NVDA, MU, ORCL are not.
+- News: no search this cycle (hourly search at 10:12 ET found no dated 12/22 cause); gate 1 still FAILS for every semis name. Next hourly search at 11:12 ET.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no RSI pull, no trade (a skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 10:12 ET",
+  "as_of": "2026-12-22 10:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6601,7 +6609,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "10:12 ET: account $0.00 (owner removed funds); no trade possible. AMD -8.0%, SMH -5.7%; no dated cause found (gate 1 fails). Cycle 2222 logged.",
+  "status_note": "10:22 ET: account $0.00 (owner removed funds); no trade possible. Semis bounced slightly; cause unsourced. Cycle 2223 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-22",
