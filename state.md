@@ -6588,13 +6588,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no RSI pull, no trade (a skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2224 - 2026-12-22 10:32 ET (regular session; Tier A window; momentum window opens)
+- Dedupe: last commit 15:22:48Z, now 15:32:44Z (~10 min); cycle runs.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (15:32Z prints vs official 12/21 closes): SPY 728.5769 (-0.40%), QQQ 668.83 (-1.35%), SMH 442.3 (-5.07%), NVDA 136.245 (-3.67%), AMD 470.57 (-6.81%), MU 769.77 (-3.78%), MSFT 461.81 (+0.66%), META 733.53 (+1.53%), XLF 55.195 (+0.45%), ORCL 118.765 (-1.83%). SMH -5.1% and AMD -6.8% are still at or past Tier A's 5% line; NVDA -3.7%, MU -3.8%, ORCL -1.8% are not. META +1.5% and MSFT +0.7% lead the relative-strength side.
+- News: no search this cycle; next hourly search at 11:12 ET. No dated cause found yet (gate 1 fails for every semis name).
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no RSI pull, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 10:22 ET",
+  "as_of": "2026-12-22 10:32 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6609,7 +6617,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "10:22 ET: account $0.00 (owner removed funds); no trade possible. Semis bounced slightly; cause unsourced. Cycle 2223 logged.",
+  "status_note": "10:32 ET: account $0.00 (owner removed funds); no trade possible. Cycle 2224 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-22",
