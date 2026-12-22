@@ -6823,13 +6823,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no RSI pull, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2253 - 2026-12-22 15:22 ET (regular session; Tier C window; entries end 15:30 ET)
+- Dedupe: last commit 20:12:41Z, now 20:22:38Z (~10 min); cycle runs.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (20:22Z prints vs official 12/21 closes): SPY 727.2299 (-0.58%), QQQ 666.87 (-1.64%), SMH 442.04 (-5.13%), NVDA 135.02 (-4.54%), AMD 469.08 (-7.10%), MU 766.595 (-4.18%), MSFT 457.065 (-0.37%), META 730.555 (+1.12%), XLF 55.135 (+0.34%), ORCL 117.17 (-3.15%). Unchanged range; no stabilization signal.
+- News: no search this cycle (hourly search at 15:12 ET found no reliable 12/22 cause). Gate 1 still fails for every semis name.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no RSI pull, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 15:12 ET",
+  "as_of": "2026-12-22 15:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6844,7 +6852,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "15:12 ET: account $0.00 (owner removed funds); no trade possible. No dated cause for semis selloff (gate 1 fails). Cycle 2252 logged.",
+  "status_note": "15:22 ET: account $0.00 (owner removed funds); no trade possible. Cycle 2253 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-22",
