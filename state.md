@@ -6815,13 +6815,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no RSI pull, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2252 - 2026-12-22 15:12 ET (regular session; Tier C window; hourly full cycle)
+- Dedupe: last commit 20:02:57Z, now 20:12:27Z (~9.5 min); cycle runs.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (20:12Z prints vs official 12/21 closes): SPY 727.05 (-0.61%), QQQ 666.825 (-1.65%), SMH 442.225 (-5.09%), NVDA 135.041 (-4.52%), AMD 470.015 (-6.92%), MU 766.35 (-4.21%), MSFT 457.04 (-0.37%), META 732.185 (+1.34%), XLF 55.1 (+0.27%), ORCL 117.19 (-3.13%). SMH -5.1%, AMD -6.9%, NVDA -4.5%, MU -4.2%, ORCL -3.1%.
+- News (hourly WebSearch, standard): nothing reliably dated 12/22 found. One result titled "Stock Market Today, Dec. 22: Tech Stocks Rise as Nvidia Anchors AI Rebound" points the opposite way from today's tape and its footnote refers to returns as of 12/22/2025, so it is last year's and is not used. Others were from May to December 2026 on other days. No cause is claimed (unverifiable = FAIL). Gate 1 FAILS for every semis name.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no RSI pull, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 15:02 ET",
+  "as_of": "2026-12-22 15:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6836,7 +6844,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "15:02 ET: account $0.00 (owner removed funds); no trade possible. Cycle 2251 logged.",
+  "status_note": "15:12 ET: account $0.00 (owner removed funds); no trade possible. No dated cause for semis selloff (gate 1 fails). Cycle 2252 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-22",
