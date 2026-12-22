@@ -6539,13 +6539,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no trade (and no entries before 10:00 ET anyway). Trades 0 (0 forced).
 
+### Cycle 2218 - 2026-12-22 09:32 ET (regular session, first minutes; no entries before 10:00 ET)
+- Dedupe: last commit 14:22:51Z, now 14:32:36Z (~10 min); cycle runs.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (14:32Z regular-session prints vs official 12/21 closes): SPY 727.73 (-0.51%), QQQ 668.7 (-1.37%), SMH 441.6 (-5.22%), NVDA 134.7795 (-4.71%), AMD 468.84 (-7.15%), MU 751.96 (-6.00%), MSFT 457.77 (-0.22%), META 727.48 (+0.69%), XLF 55.19 (+0.44%), ORCL 117.34 (-3.01%). Semis opened weaker than pre-market: AMD -7.1% and MU -6.0% are past Tier A's 5% drop line, but no entries are allowed before 10:00 ET and the account has no buying power.
+- News: no search this cycle; next hourly search at 10:12 ET. Mean-reversion gate 1 (dated sourced cause) is unmet for any semis name; none claimed.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no trade. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 09:22 ET",
+  "as_of": "2026-12-22 09:32 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6560,7 +6568,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "09:22 ET pre-market: account $0.00 (owner removed funds); no trade possible. Cycle 2217 logged.",
+  "status_note": "09:32 ET: account $0.00 (owner removed funds); no trade possible. Semis -5% to -7% at the open, cause unsourced. Cycle 2218 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-22",
