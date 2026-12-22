@@ -6523,13 +6523,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no trade (and no entries before 10:00 ET anyway). Trades 0 (0 forced).
 
+### Cycle 2216 - 2026-12-22 09:12 ET (pre-market; hourly full cycle; no entries before 10:00 ET)
+- Dedupe: last commit 14:02:54Z, now 14:12:41Z (~10 min); cycle runs.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (14:12Z pre-market prints vs official 12/21 closes): SPY 728.635 (-0.39%), QQQ 669.9 (-1.19%), SMH 443.9 (-4.73%), NVDA 134.74 (-4.74%), AMD 478.58 (-5.22%), MU 760.4397 (-4.95%), MSFT 461.098 (+0.51%), META 725.0 (+0.35%), XLF 55.2 (+0.45%), ORCL 118.425 (-2.11%).
+- News (hourly WebSearch, standard): nothing dated 12/22 found. Results were from other dates (June and July 2026 chip selloffs citing Broadcom AI guidance, China competition, capex durability, rates). None can be tied to today, so no cause is claimed (unverifiable = FAIL). Mean-reversion gate 1 would FAIL for every semis name.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no trade (and no entries before 10:00 ET anyway). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 09:02 ET",
+  "as_of": "2026-12-22 09:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6544,7 +6552,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "09:02 ET pre-market: account $0.00 (owner removed funds); no trade possible. Cycle 2215 logged.",
+  "status_note": "09:12 ET pre-market: account $0.00 (owner removed funds); no trade possible. Semis about -4% to -5%, cause unsourced. Cycle 2216 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-22",
