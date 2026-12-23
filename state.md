@@ -7140,13 +7140,19 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No entries permitted after 15:30 ET and no buying power; no scans, no search (not an hourly cycle), no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2301 - 2026-12-23 15:50 ET (LAST cycle of the day; close recap)
+- Stop checks / reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. **Nothing rolls overnight** (the account is flat and has no funds). No new entries after 15:30 ET.
+- Tape (20:50Z prints vs official 12/22 closes): SPY 733.755 (+0.69%), QQQ 675.9125 (+1.00%), SMH 449.08 (+1.18%), NVDA 139.66 (+3.51%), AMD 482.44 (+1.43%), MU 767.455 (-0.83%), MSFT 459.885 (+0.21%), META 729.86 (-0.30%), XLF 55.565 (+0.57%), ORCL 117.82 (-0.20%). These 15:50 ET prints are not official closes; the official 12/23 closes will be recorded at the 12/24 pre-open.
+- Regime: not confirmed (thresholds not re-read).
+- **Day recap, Wed 12/23:** 0 trades (0 forced), P&L $0.00. The account has been $0.00 since the owner removed the funds (11/20 close), so no scan, RSI/EMA pull or trade could run; cycles only reconciled the account and logged the tape. Pre-open brief (Cycle 2257 era) found no earnings in 12/23-12/27 and listed watch names (MR: LRCX, AMAT, MRVL, AMD, MU; momentum: META, AMZN, MSFT, XLF, ORCL) for information only. Market: indexes and semis recovered from a mixed/soft pre-market to green by midday (SMH ranged about -1.3% to +1.1% vs the 12/22 close; NVDA ended the session near +3.4%), while MU, META and ORCL lagged slightly. Nothing came near the Tier A/B/C thresholds. Hourly searches (09:12, 10:12, 11:12, 12:12, 13:12, 14:12, 15:12 ET) found nothing dated 12/23, so no cause is claimed for any move. Missed cycles: none; the 20:52Z cycle that follows this recap will be skipped by the 6-minute rule and disclosed at the pre-open. Minor: Cycle 2259's QQQ "-0.2%" (computed -0.23%) was noted in Cycle 2261.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-23 15:42 ET",
+  "as_of": "2026-12-23 15:50 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7161,7 +7167,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Cycle 2300 15:42 ET, entry window closed. Account $0.00 (owner withdrew funds); no trade possible. 0 trades today.",
+  "status_note": "Close recap 12/23 15:50 ET. Flat, nothing rolls overnight. Account $0.00 (owner withdrew funds); 0 trades, P&L $0.00.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-23",
