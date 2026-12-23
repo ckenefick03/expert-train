@@ -6930,13 +6930,20 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, so no scans, no RSI pulls, no search (not an hourly cycle), no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2267 - 2026-12-23 10:12 ET (Tier A window; hourly full cycle; account $0, no entries possible)
+- Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 15:02:46Z, 15:12:42Z now).
+- Tape (15:12Z prints vs official 12/22 closes): SPY 730.57 (+0.26%), QQQ 673.245 (+0.61%), SMH 444.22 (+0.08%), NVDA 136.425 (+1.11%), AMD 479.225 (+0.75%), MU 775.06 (+0.15%), MSFT 457.225 (-0.37%), META 731.7528 (-0.04%), XLF 55.385 (+0.24%), ORCL 117.71 (-0.30%). Nothing near the 5% Tier A line.
+- Search (1 standard WebSearch): nothing dated 12/23 found; newest 2026 items were dated 12/21 (quiet Christmas-week open) and earlier, the rest were 2025 articles. One undated item on a Nasdaq-100 addition was not used. No cause claimed for any move.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, so no scans, no RSI pulls, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-23 10:02 ET",
+  "as_of": "2026-12-23 10:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6951,7 +6958,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Cycle 2266 10:02 ET. Account $0.00 (owner withdrew funds); no trade possible. 0 trades today.",
+  "status_note": "Cycle 2267 10:12 ET. Account $0.00 (owner withdrew funds); no trade possible. 0 trades today.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-23",
