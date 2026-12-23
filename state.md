@@ -6892,13 +6892,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no trade (and no entries before 10:00 ET anyway). Trades 0 (0 forced).
 
+### Cycle 2261 - 2026-12-23 09:12 ET (pre-market; hourly full cycle; no entries before 10:00 ET)
+- Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 14:02:50Z, 14:12:31Z now).
+- Tape (14:12Z prints vs official 12/22 closes): SPY 728.7517 (+0.01%), QQQ 668.0283 (-0.17%), SMH 438.91 (-1.11%), NVDA 134.4 (-0.39%), AMD 468.6 (-1.48%), MU 763.78 (-1.31%), MSFT 458.68 (-0.05%), META 735.6925 (+0.50%), XLF 55.49 (+0.43%), ORCL 117.12 (-0.80%).
+- Correction to Cycle 2259: its QQQ "-0.2%" was loosely rounded; computed was -0.23%.
+- Search (1 standard WebSearch): nothing dated 12/23 found (newest items 12/21-12/22 or 2025 articles). No cause claimed; undated/stale items not used.
+- Regime: not confirmed (thresholds not re-read). Pre-market mixed; nothing near the 5% Tier A line.
+- No buying power, so no scans, no RSI pulls, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-23 09:02 ET",
+  "as_of": "2026-12-23 09:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6913,7 +6921,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "09:02 ET pre-market: account $0.00 (owner removed funds); no trade possible. Cycle 2260 logged.",
+  "status_note": "Cycle 2261 09:12 ET pre-market. Account $0.00 (owner withdrew funds); no trade possible. 0 trades today.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-23",
