@@ -6875,13 +6875,22 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, no scans, no trade (and no entries before 10:00 ET anyway). Trades 0 (0 forced).
 
+### Cycle 2259 - 2026-12-23 08:52 ET (pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 13:42:42Z, now 13:52:48Z (~10 min); cycle runs.
+- Correction to Cycle 2258: its prose said "SMH -1.1%, QQQ -0.19%"; the computed values were SMH -1.07% and QQQ -0.19% (the tape line had the right figures).
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (13:52Z pre-market prints vs official 12/22 closes): SPY 728.6865 (-0.00%), QQQ 667.63 (-0.23%), SMH 438.2 (-1.27%), NVDA 134.49 (-0.33%), AMD 467.2 (-1.77%), MU 764.0399 (-1.28%), MSFT 458.543 (-0.08%), META 734.77 (+0.37%), XLF 55.4801 (+0.42%), ORCL 117.13 (-0.79%). Semis a touch weaker again (SMH -1.3%, AMD -1.8%, MU -1.3%); SPY flat, QQQ -0.2%.
+- News: no search this cycle; next hourly search at 09:12 ET.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no trade (and no entries before 10:00 ET anyway). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-23 08:42 ET",
+  "as_of": "2026-12-23 08:52 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6896,7 +6905,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "08:42 ET pre-market: account $0.00 (owner removed funds); no trade possible. Cycle 2258 logged.",
+  "status_note": "08:52 ET pre-market: account $0.00 (owner removed funds); no trade possible. Cycle 2259 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-23",
