@@ -6855,13 +6855,24 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - Day recap (Tue 12/22): pre-open brief (Cycle 2212) plus cycles 2213 to 2256 ran. The account was $0.00 all day because the owner removed the funds on purpose, so no trade was possible. Trades 0 (0 forced), P&L $0.00. Semis/AI hardware opened sharply lower (pre-market SMH about -5%, NVDA -5.5%, AMD -5.8%, LRCX -7.3%, AMAT -6.6%, MRVL -7.0%) and stayed down through the session: SMH ranged about -4.6% to -5.9%, AMD about -6.1% to -8.0% (low at 10:12 ET), NVDA about -3.7% to -5.1%, MU about -3.3% to -4.3%, ORCL about -1.8% to -3.9%. SPY ended the day near -0.5% to -0.6% and QQQ near -1.4% to -1.6%; MSFT was flat and META up about +1.3% to +1.8%. Hourly searches (09:12 to 15:12 ET) found no dated 12/22 cause, so none is claimed and Mean-reversion gate 1 failed for every semis name; that evaluation was also skipped (no RSI/scan) because the account has no buying power. Missed cycles: none known. The 20:52Z trigger that follows will be skipped by the 6-minute dedupe rule and disclosed at the next pre-open. Official closes will be recorded in the 12/23 pre-open brief.
 
+### Cycle 2257 - 2026-12-23 08:27 ET (PRE-OPEN BRIEF, read-only)
+- Dedupe/disclosure: the 20:52Z cycle on 12/22 was skipped silently by the 6-minute dedupe rule (Cycle 2256 close recap committed 20:51:07Z). Not a missed cycle.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause. No orders placed (read-only brief).
+- Official 12/22 closes (sip-list-exchange-close) and day change vs official 12/21 closes: SPY 728.7 (-0.38%), QQQ 669.19 (-1.30%), SMH 443.85 (-4.74%), NVDA 134.93 (-4.60%), AMD 475.64 (-5.80%), MU 773.915 (-3.26%), MSFT 458.91 (+0.03%), META 732.04 (+1.32%), XLF 55.25 (+0.55%), ORCL 118.06 (-2.41%), LRCX 180.08 (-5.78%), AMAT 299.945 (-5.60%), MRVL 161.53 (-7.64%), AMZN 272.83 (+1.19%), AVGO 388.94 (-2.71%). Correction to Cycle 2256: its 15:50 ET prints were not closes. The official closes were a little lower than the prints for the semis (SMH 443.85 vs 442.49 print is slightly higher; AMD 475.64 vs 471.77 print higher; NVDA 134.93 vs 135.01 lower), so the late session finished flat to slightly better than the prints for AMD, SMH and MU and slightly worse for NVDA. The conclusion stands: 0 trades, P&L $0.00.
+- Pre-market (13:27Z prints vs official 12/22 closes): SPY 730.11 (+0.19%), QQQ 669.64 (+0.07%), SMH 440.25 (-0.81%), NVDA 135.54 (+0.45%), AMD 470.3158 (-1.12%), MU 766.99 (-0.89%), MSFT 459.5 (+0.13%), META 735.59 (+0.48%), XLF 55.5323 (+0.51%), ORCL 117.78 (-0.24%), LRCX 177.6 (-1.38%), AMAT 296.35 (-1.20%), MRVL 159.2 (-1.44%), AMZN 274.03 (+0.44%), AVGO 386.1 (-0.73%). Mixed: SPY +0.19%, QQQ +0.07%, semis ranging from -1.1% (MU, AVGO) to -1.7% (LRCX, MRVL, AMAT) to -0.9% (AMD); no new selloff of Tier A size.
+- News (one standard WebSearch): nothing dated 12/23 found; newest item was 12/17 (chips extending a rally before Micron results). No cause claimed for the 12/22 semis selloff or today's moves (unverifiable = FAIL).
+- Earnings (get_earnings_calendar, high-cap, 12/23-12/27): none reported. No watch-list name reports within 2 trading days. Markets are closed 12/25 (Friday, Christmas); 12/24 is likely a shortened session (not verified this cycle).
+- Regime: not confirmed (thresholds not re-read).
+- Watch list (informational only, account unfunded): Mean-reversion: LRCX, AMAT, MRVL, AMD, MU (largest 2-day drops; need a >=5% intraday drop, RSI<35, a dated sourced cause, and a named 2R anchor at Tier A from 10:00 ET). Momentum: META, AMZN, MSFT, XLF, ORCL (relative strength holders; earliest 10:30 ET; need RS >=2 pts above peers/SPY and RVOL >=1.3).
+- No buying power, no scans, no trade. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-22 15:50 ET",
+  "as_of": "2026-12-23 08:27 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6876,10 +6887,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "15:50 ET close recap: flat, account $0.00 (owner removed funds), 0 trades, P&L $0.00. Semis sold off all day, no dated cause. Cycle 2256 logged.",
+  "status_note": "08:27 ET pre-open brief: account $0.00 (owner removed funds); no trade possible. Cycle 2257 logged.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "start_equity": null,
     "trades": 0,
     "forced": 0
