@@ -7041,13 +7041,20 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, so no scans, no RSI/EMA pulls, no search (not an hourly cycle), no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2285 - 2026-12-23 13:12 ET (Tier B window; hourly full cycle; account $0, no entries possible)
+- Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 18:02:41Z, 18:12:37Z now).
+- Tape (18:12Z prints vs official 12/22 closes): SPY 731.73 (+0.42%), QQQ 674.07 (+0.73%), SMH 445.63 (+0.40%), NVDA 138.99 (+3.01%), AMD 477.685 (+0.43%), MU 766.94 (-0.90%), MSFT 458.37 (-0.12%), META 730.51 (-0.21%), XLF 55.431 (+0.33%), ORCL 117.585 (-0.40%). Nothing near the 3.5% Tier B line. NVDA is the day's strongest of the watched names.
+- Search (1 standard WebSearch on NVDA): nothing dated 12/23 found. Newest 2026 items covered 12/16-12/18 NVDA moves; others were 2025 or carried inconsistent dates. No cause claimed for NVDA's gain or any other move.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, so no scans, no RSI/EMA pulls, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-23 13:02 ET",
+  "as_of": "2026-12-23 13:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7062,7 +7069,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Cycle 2284 13:02 ET. Account $0.00 (owner withdrew funds); no trade possible. 0 trades today.",
+  "status_note": "Cycle 2285 13:12 ET. Account $0.00 (owner withdrew funds); no trade possible. 0 trades today.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-23",
