@@ -6866,13 +6866,22 @@ Cycle entry template (copy for each cycle):
 - Watch list (informational only, account unfunded): Mean-reversion: LRCX, AMAT, MRVL, AMD, MU (largest 2-day drops; need a >=5% intraday drop, RSI<35, a dated sourced cause, and a named 2R anchor at Tier A from 10:00 ET). Momentum: META, AMZN, MSFT, XLF, ORCL (relative strength holders; earliest 10:30 ET; need RS >=2 pts above peers/SPY and RVOL >=1.3).
 - No buying power, no scans, no trade. Trades 0 (0 forced).
 
+### Cycle 2258 - 2026-12-23 08:42 ET (pre-market; no entries before 10:00 ET)
+- Dedupe: last commit 13:28:04Z, now 13:42:29Z (~14 min); cycle runs.
+- Correction to Cycle 2257: (a) its pre-market sentence misstated the semis ranges; the tape numbers in that entry were right (SMH -0.81%, AMD -1.12%, MU -0.89%, LRCX -1.38%, AMAT -1.20%, MRVL -1.44%, AVGO -0.73%, NVDA +0.45%). (b) Its "Correction to Cycle 2256" sentence was muddled: the official 12/22 closes for SMH (443.85), AMD (475.64) and MU (773.915) were slightly above the 15:50 ET prints, and NVDA's (134.93) was slightly below. The conclusion stands: 0 trades, P&L $0.00.
+- Reconcile: account $0.00 (total, cash, buying power); no positions, no open orders. Owner removed the funds on purpose; no reply yet on log/pause.
+- Tape (13:42Z pre-market prints vs official 12/22 closes): SPY 729.06 (+0.05%), QQQ 667.925 (-0.19%), SMH 439.088 (-1.07%), NVDA 134.762 (-0.12%), AMD 467.3 (-1.75%), MU 763.6135 (-1.33%), MSFT 458.5246 (-0.08%), META 734.5 (+0.34%), XLF 55.51 (+0.47%), ORCL 117.2 (-0.73%). Semis are slightly weaker than at 13:27Z (SMH -1.1%, AMD -1.8%, MU -1.3%); SPY +0.05%, QQQ -0.19%.
+- News: no search this cycle; next hourly search at 09:12 ET.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, no scans, no trade (and no entries before 10:00 ET anyway). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-23 08:27 ET",
+  "as_of": "2026-12-23 08:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -6887,7 +6896,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "08:27 ET pre-open brief: account $0.00 (owner removed funds); no trade possible. Cycle 2257 logged.",
+  "status_note": "08:42 ET pre-market: account $0.00 (owner removed funds); no trade possible. Cycle 2258 logged.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-23",
