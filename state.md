@@ -7158,13 +7158,20 @@ Cycle entry template (copy for each cycle):
 - Watch list (informational only, nothing can be traded): Mean-reversion: AMD, MU, LRCX, AMAT, MRVL (semis, previously gapped down 12/22, now recovering/flat). Momentum: NVDA, MSFT, ORCL, AMZN, XLF (leaders pre-market).
 - Regime: not confirmed (thresholds not re-read). No scans run (no buying power). Trades 0 (0 forced).
 
+### Cycle 2303 - 2026-12-24 09:42 ET (pre-market; no entries before 10:00 ET; account $0)
+- Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 13:28:01Z, 13:42:27Z now).
+- Corrections to Cycle 2302: (1) its prose gave NVDA's 12/23 day change as +4.35%; the computed figure is +4.36% (the dictionary line in that entry has +4.36%). (2) It called the momentum watch list "leaders pre-market", but NVDA was -0.38% pre-market; the list was chosen from the 12/23 leaders, not the pre-market leaders.
+- Tape (13:42Z prints vs official 12/23 closes): SPY 736.77 (+0.32%), QQQ 679.5001 (+0.33%), SMH 451.11 (-0.13%), NVDA 140.02 (-0.56%), AMD 485.775 (-0.38%), MU 766.9194 (-0.53%), MSFT 464.4165 (+0.91%), META 730.0 (-0.03%), XLF 55.72 (+0.36%), ORCL 120.09 (+1.93%). Quiet; nothing near the mean-reversion lines.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, so no scans, no RSI/EMA pulls, no search (not an hourly cycle), no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-24 09:27 ET",
+  "as_of": "2026-12-24 09:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7179,7 +7186,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Pre-open brief 12/24 09:27 ET. Account $0.00 (owner withdrew funds); no trade possible. Early-close session per search sources; 12/25 holiday.",
+  "status_note": "Cycle 2303 09:42 ET pre-market. Account $0.00 (owner withdrew funds); no trade possible. Early-close session per search sources; 12/25 holiday.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-24",
