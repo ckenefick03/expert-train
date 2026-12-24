@@ -7338,13 +7338,17 @@ Cycle entry template (copy for each cycle):
 - The regular session ended at 1:00 pm ET (see Cycle 2329), so there is no tape to read, no scan, no gate check and no entry window. The hourly news search was skipped: with the market closed and no buying power, no candidate could pass, so a search would not have informed any decision. Disclosed as a skipped step, not a pass.
 - Regime: not confirmed (thresholds not re-read). Trades 0 (0 forced).
 
+### Cycle 2331 - 2026-12-24 13:22 ET (market CLOSED; account $0)
+- Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 18:12:45Z, 18:22:29Z now). 18:22Z = 13:22 ET.
+- Market closed since 1:00 pm ET: no tape read, scans, gate check or entry window. Not a pass. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-24 13:12 ET",
+  "as_of": "2026-12-24 13:22 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
