@@ -7171,13 +7171,19 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, so no scans, no RSI/EMA pulls, no search (not an hourly cycle), no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2305 - 2026-12-24 10:02 ET (Tier A window opens; account $0, no entries possible)
+- Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 13:52:54Z, 14:02:56Z now). Note: the last print timestamps for several names are 1-2 minutes old (pre-market style prints, session just opening).
+- Tape (14:02Z prints vs official 12/23 closes): SPY 736.83 (+0.33%), QQQ 679.31 (+0.30%), SMH 450.9342 (-0.17%), NVDA 139.9949 (-0.58%), AMD 485.104 (-0.52%), MU 766.9 (-0.54%), MSFT 464.4 (+0.91%), META 731.0 (+0.11%), XLF 55.75 (+0.41%), ORCL 119.8078 (+1.69%). Nothing near the 5% Tier A line.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, so no scans, no RSI/EMA pulls, no search (not an hourly cycle), no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-24 09:52 ET",
+  "as_of": "2026-12-24 10:02 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7192,7 +7198,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Cycle 2304 09:52 ET pre-market. Account $0.00 (owner withdrew funds); no trade possible. Early-close session per search sources; 12/25 holiday.",
+  "status_note": "Cycle 2305 10:02 ET. Account $0.00 (owner withdrew funds); no trade possible. Early-close session per search sources; 12/25 holiday.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-24",
