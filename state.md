@@ -7182,13 +7182,20 @@ Cycle entry template (copy for each cycle):
 - Market open is 14:30Z (09:30 ET); the early close is 1:00 pm ET = 18:00Z per search sources (unverified). Next hourly full cycle with search: 14:12Z had passed? No: the 14:12Z trigger is next (09:12 ET).
 - Dashboard status fields are being restated to the correct time (09:03 ET).
 
+### Cycle 2306 - 2026-12-24 09:12 ET (pre-market; hourly full cycle; no entries before 10:00 ET; account $0)
+- Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 14:03:19Z, 14:12:44Z now). Time label checked this cycle: 14:12Z = 09:12 ET (UTC-5).
+- Tape (14:12Z pre-market prints vs official 12/23 closes): SPY 736.89 (+0.33%), QQQ 679.4101 (+0.32%), SMH 451.15 (-0.12%), NVDA 140.2964 (-0.36%), AMD 485.28 (-0.48%), MU 768.18 (-0.37%), MSFT 464.1999 (+0.87%), META 731.11 (+0.12%), XLF 55.745 (+0.41%), ORCL 119.75 (+1.64%). Quiet; ORCL (+1.6%) and MSFT (+0.9%) the largest movers; nothing near the mean-reversion lines.
+- Search (1 standard WebSearch on ORCL): nothing dated 12/24 found. The newest relevant 2026 items covered ORCL's 12/14-12/15 earnings reaction; others were 2025 or earlier. No cause claimed for ORCL's or MSFT's pre-market gains.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, so no scans, no RSI/EMA pulls, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-24 09:03 ET",
+  "as_of": "2026-12-24 09:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7203,7 +7210,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/24 09:03 ET, pre-market (time labels of Cycles 2302-2305 corrected: they ran 08:27-09:02 ET). Account $0.00 (owner withdrew funds); no trade possible. Early close per search sources; 12/25 holiday.",
+  "status_note": "Cycle 2306 09:12 ET pre-market. Account $0.00 (owner withdrew funds); no trade possible. Early close per search sources; 12/25 holiday.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-24",
