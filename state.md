@@ -7333,13 +7333,18 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power and the entry window is closed; no scans, no search (not an hourly cycle), no trade. Trades 0 (0 forced).
 
+### Cycle 2330 - 2026-12-24 13:12 ET (hourly full cycle; market CLOSED since 1:00 pm ET; account $0)
+- Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 18:02:45Z, 18:12:37Z now). 18:12Z = 13:12 ET.
+- The regular session ended at 1:00 pm ET (see Cycle 2329), so there is no tape to read, no scan, no gate check and no entry window. The hourly news search was skipped: with the market closed and no buying power, no candidate could pass, so a search would not have informed any decision. Disclosed as a skipped step, not a pass.
+- Regime: not confirmed (thresholds not re-read). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-24 13:02 ET",
+  "as_of": "2026-12-24 13:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7354,7 +7359,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "12/24 13:02 ET, market closed (early close 1 pm ET confirmed by trade timestamps). Account $0.00 (owner withdrew funds); 0 trades. Next open: Mon 12/28.",
+  "status_note": "12/24 13:12 ET, market closed. Account $0.00 (owner withdrew funds); 0 trades. Next open: Mon 12/28.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-24",
