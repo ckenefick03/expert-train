@@ -7325,13 +7325,21 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, so no scans, no RSI/EMA pulls, no search (not an hourly cycle), no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2329 - 2026-12-24 13:02 ET (market CLOSED; account $0)
+- Early-close check: every watched name's last regular-session trade is time-stamped 17:59:59Z (12:59:59 ET), and the 18:02Z prints are extended-hours. This is direct evidence that the 12/24 regular session ended at 1:00 pm ET (18:00Z); until now that was only search-sourced.
+- Correction to Cycle 2328: its prose said AMD -1.15%; the computed figure (and its tape line) is -1.17%.
+- Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 17:52:43Z, 18:02:36Z now). 18:02Z = 13:02 ET. No hold decision needed (flat).
+- Last regular-session prints (17:59:59Z; not official closes) vs official 12/23 closes: SPY 740.11 (+0.77%), QQQ 680.77 (+0.52%), SMH 448.66 (-0.67%), NVDA 141.83 (+0.72%), AMD 481.12 (-1.33%), MU 760.88 (-1.32%), MSFT 466.81 (+1.43%), META 737.74 (+1.03%), XLF 56.075 (+1.00%), ORCL 119.98 (+1.83%). Official 12/24 closes will be recorded at the next pre-open (12/28, since 12/25 is a holiday and 12/26-12/27 is a weekend).
+- Regime: not confirmed (thresholds not re-read).
+- No buying power and the entry window is closed; no scans, no search (not an hourly cycle), no trade. Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-24 12:52 ET",
+  "as_of": "2026-12-24 13:02 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7346,7 +7354,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Cycle 2328 12:52 ET. Account $0.00 (owner withdrew funds); no trade possible. Early close at 1 pm ET per search sources; 12/25 holiday.",
+  "status_note": "12/24 13:02 ET, market closed (early close 1 pm ET confirmed by trade timestamps). Account $0.00 (owner withdrew funds); 0 trades. Next open: Mon 12/28.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-24",
