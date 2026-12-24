@@ -7177,13 +7177,18 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, so no scans, no RSI/EMA pulls, no search (not an hourly cycle), no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Correction - 2026-12-24 09:03 ET (time-label error in Cycles 2302-2305)
+- Cycles 2302, 2303, 2304 and 2305 were labeled 09:27, 09:42, 09:52 and 10:02 ET. They actually ran at 13:27Z, 13:42Z, 13:52Z and 14:02Z, which is **08:27, 08:42, 08:52 and 09:02 ET** (US Eastern = UTC-5 in December). I added an hour to the Eastern time on 12/24; the 12/23 labels were correct. Content (prices, account state, closes, earnings check) is unaffected: the prints were pre-market, as Cycle 2305's own note about stale prints suggested, and the Tier A window (10:00 ET) has **not** opened yet; it opens at 15:00Z. Cycle 2305's "Tier A window opens" was therefore premature.
+- Market open is 14:30Z (09:30 ET); the early close is 1:00 pm ET = 18:00Z per search sources (unverified). Next hourly full cycle with search: 14:12Z had passed? No: the 14:12Z trigger is next (09:12 ET).
+- Dashboard status fields are being restated to the correct time (09:03 ET).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-24 10:02 ET",
+  "as_of": "2026-12-24 09:03 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7198,7 +7203,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Cycle 2305 10:02 ET. Account $0.00 (owner withdrew funds); no trade possible. Early-close session per search sources; 12/25 holiday.",
+  "status_note": "12/24 09:03 ET, pre-market (time labels of Cycles 2302-2305 corrected: they ran 08:27-09:02 ET). Account $0.00 (owner withdrew funds); no trade possible. Early close per search sources; 12/25 holiday.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-24",
