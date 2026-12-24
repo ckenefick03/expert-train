@@ -7146,13 +7146,25 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - **Day recap, Wed 12/23:** 0 trades (0 forced), P&L $0.00. The account has been $0.00 since the owner removed the funds (11/20 close), so no scan, RSI/EMA pull or trade could run; cycles only reconciled the account and logged the tape. Pre-open brief (Cycle 2257 era) found no earnings in 12/23-12/27 and listed watch names (MR: LRCX, AMAT, MRVL, AMD, MU; momentum: META, AMZN, MSFT, XLF, ORCL) for information only. Market: indexes and semis recovered from a mixed/soft pre-market to green by midday (SMH ranged about -1.3% to +1.1% vs the 12/22 close; NVDA ended the session near +3.4%), while MU, META and ORCL lagged slightly. Nothing came near the Tier A/B/C thresholds. Hourly searches (09:12, 10:12, 11:12, 12:12, 13:12, 14:12, 15:12 ET) found nothing dated 12/23, so no cause is claimed for any move. Missed cycles: none; the 20:52Z cycle that follows this recap will be skipped by the 6-minute rule and disclosed at the pre-open. Minor: Cycle 2259's QQQ "-0.2%" (computed -0.23%) was noted in Cycle 2261.
 
+### Cycle 2302 - 2026-12-24 09:27 ET (PRE-OPEN brief; read-only, no orders)
+- Disclosure: the 12/23 20:52Z cycle (right after the close recap) was skipped by the 6-minute dedupe rule and not logged. Last commit before this brief was the Cycle 2301 recap at 20:51:03Z.
+- Reconcile / stop checks: portfolio total/cash/buying power $0.00; no positions; no open orders; nothing to stop-check. The account has been $0.00 since the owner removed the funds; no restart instructions have been received.
+- Official 12/23 closes (sip-list-exchange-close) and day change vs official 12/22 closes: SPY 734.44 (+0.79%), QQQ 677.26 (+1.21%), SMH 451.68 (+1.76%), NVDA 140.81 (+4.36%), AMD 487.62 (+2.52%), MU 771.03 (-0.37%), MSFT 460.21 (+0.28%), META 730.22 (-0.25%), XLF 55.52 (+0.49%), ORCL 117.82 (-0.20%), LRCX 181.28 (+0.67%), AMAT 302.12 (+0.73%), MRVL 164.58 (+1.89%), AMZN 273.24 (+0.15%), AVGO 399.65 (+2.75%).
+- Correction to Cycle 2301 (15:50 ET recap): it said NVDA ended "near +3.4%" and SMH peaked about +1.1%/+1.2%. The 15:50 prints were not closes; the official closes show NVDA +4.35% and SMH +1.76% for the day, so the last ten minutes added more than the recap implied. Its other prints (SPY +0.69%, QQQ +1.00%) also ended higher (SPY +0.79%, QQQ +1.21% official).
+- Pre-market (13:27Z prints vs official 12/23 closes): SPY 736.72 (+0.31%), QQQ 679.615 (+0.35%), SMH 451.1 (-0.13%), NVDA 140.2711 (-0.38%), AMD 486.278 (-0.28%), MU 766.6 (-0.57%), MSFT 464.75 (+0.99%), META 730.0 (-0.03%), XLF 55.74 (+0.40%), ORCL 120.2797 (+2.09%), LRCX 181.29 (+0.01%), AMAT 301.33 (-0.26%), MRVL 163.71 (-0.53%), AMZN 274.71 (+0.54%), AVGO 399.99 (+0.09%). Mixed and quiet; MSFT (+1.0%) and ORCL (+2.1%) are the largest movers of the watched names; nothing near the 5%/3.5% mean-reversion lines.
+- Earnings calendar (get_earnings_calendar, high-market-cap filter, 12/24-12/30): empty, so no earnings within 2 trading days for any watched name.
+- Session hours (WebSearch, standard): sources say Thursday 12/24 is an early-close session (NYSE/Nasdaq close 1:00 pm ET; options 1:15 pm ET) and Friday 12/25 is a full market holiday. Some results were 2025 articles and sources were mixed on CME times, so treat the exact hours as search-sourced, not verified against the exchange calendar. Per the standing "flat before the bell" rule, any hold would be moot with an account of $0.
+- News/politics: the search surfaced no dated 12/24 item explaining any move; no cause is claimed.
+- Watch list (informational only, nothing can be traded): Mean-reversion: AMD, MU, LRCX, AMAT, MRVL (semis, previously gapped down 12/22, now recovering/flat). Momentum: NVDA, MSFT, ORCL, AMZN, XLF (leaders pre-market).
+- Regime: not confirmed (thresholds not re-read). No scans run (no buying power). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-23 15:50 ET",
+  "as_of": "2026-12-24 09:27 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7167,10 +7179,10 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Close recap 12/23 15:50 ET. Flat, nothing rolls overnight. Account $0.00 (owner withdrew funds); 0 trades, P&L $0.00.",
+  "status_note": "Pre-open brief 12/24 09:27 ET. Account $0.00 (owner withdrew funds); no trade possible. Early-close session per search sources; 12/25 holiday.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "start_equity": null,
     "trades": 0,
     "forced": 0
