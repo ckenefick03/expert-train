@@ -7398,13 +7398,19 @@ Cycle entry template (copy for each cycle):
 - Dedupe passed (last commit 20:32:41Z). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Trades 0.
 - Market closed (12/24 early close, next open Mon 12/28). Tape read, scans, RSI/EMA pulls and search skipped as moot with no capital - skipped evaluation, not a pass. Regime: not confirmed (thresholds not re-read).
 
+### Cycle 2346 - 2026-12-24 15:50 ET (20:50Z) - LAST cycle of the day; market CLOSED; account $0
+- Close-recap cycle (exempt from dedupe). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Nothing rolls overnight (flat).
+- Day recap 12/24 (early-close session, regular session ended 17:59:59Z = 12:59:59 ET per trade timestamps): cycles ran through the day, 0 trades (0 forced), P&L $0.00. Account has held $0 since the owner withdrew the funds, so no scans or entries were possible; scans/RSI/EMA were skipped as moot each cycle (skipped evaluation, not a pass). Morning was risk-on (SPY ~+0.7-0.8%), semis softened into the close (SMH -0.67%, AMD -1.33%, MU -1.32% on last regular prints, not official closes). Hourly searches at 09:12-12:12 ET found nothing dated 12/24; no cause claimed. The 14:12 ET search was skipped (market closed).
+- Missed cycles: none other than a time-label error early in the day, already corrected (see Correction entry). The 20:52Z cycle that follows will be skipped by dedupe and disclosed at the next pre-open.
+- Official 12/24 closes will be recorded at the Mon 12/28 pre-open (12/25 holiday, 12/26-27 weekend). Regime: not confirmed (thresholds not re-read).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-24 15:42 ET",
+  "as_of": "2026-12-24 15:50 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
