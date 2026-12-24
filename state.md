@@ -7219,13 +7219,20 @@ Cycle entry template (copy for each cycle):
 - Regime: not confirmed (thresholds not re-read).
 - No buying power, so no scans, no RSI/EMA pulls, no search (not an hourly cycle), no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
 
+### Cycle 2312 - 2026-12-24 10:12 ET (Tier A window; hourly full cycle; account $0, no entries possible)
+- Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 15:03:03Z, 15:12:52Z now). 15:12Z = 10:12 ET.
+- Tape (15:12Z prints vs official 12/23 closes): SPY 739.56 (+0.70%), QQQ 682.84 (+0.82%), SMH 453.64 (+0.43%), NVDA 142.6901 (+1.34%), AMD 490.33 (+0.56%), MU 775.3086 (+0.55%), MSFT 463.59 (+0.73%), META 740.42 (+1.40%), XLF 55.9133 (+0.71%), ORCL 119.96 (+1.82%). Every watched name is up; nothing near the 5% Tier A drop.
+- Search (1 standard WebSearch on the Christmas Eve session): nothing dated 12/24/2026 found; results were Christmas Eve coverage from 2025 and 2024, so none was used and no cause is claimed for any move. This also does not verify the 12/24/2026 early-close time, which remains search-sourced from the pre-open brief.
+- Regime: not confirmed (thresholds not re-read).
+- No buying power, so no scans, no RSI/EMA pulls, no trade (skipped evaluation, not a pass). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-24 10:02 ET",
+  "as_of": "2026-12-24 10:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7240,7 +7247,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
     "max_trades": 10
   },
   "status": "green",
-  "status_note": "Cycle 2311 10:02 ET. Account $0.00 (owner withdrew funds); no trade possible. Early close per search sources; 12/25 holiday.",
+  "status_note": "Cycle 2312 10:12 ET. Account $0.00 (owner withdrew funds); no trade possible. Early close per search sources; 12/25 holiday.",
   "peak_equity": 437.99,
   "day": {
     "date": "2026-12-24",
