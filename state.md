@@ -7358,13 +7358,17 @@ Cycle entry template (copy for each cycle):
 - Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 18:52:47Z, 19:02:51Z now). 19:02Z = 14:02 ET.
 - Market closed since 1:00 pm ET: no tape read, scans, gate check or entry window. Not a pass. Trades 0 (0 forced).
 
+### Cycle 2336 - 2026-12-24 14:12 ET (hourly full cycle; market CLOSED; account $0)
+- Reconcile: portfolio total/cash/buying power $0.00; no positions; no open orders. Dedupe passed (last commit 19:02:58Z, 19:12:43Z now). 19:12Z = 14:12 ET.
+- Market closed since 1:00 pm ET: no tape read, scans, gate check, entry window or news search (skipped, not a pass; nothing could be acted on). Trades 0 (0 forced).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-24 14:02 ET",
+  "as_of": "2026-12-24 14:12 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
