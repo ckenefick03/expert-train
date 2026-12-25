@@ -7404,13 +7404,21 @@ Cycle entry template (copy for each cycle):
 - Missed cycles: none other than a time-label error early in the day, already corrected (see Correction entry). The 20:52Z cycle that follows will be skipped by dedupe and disclosed at the next pre-open.
 - Official 12/24 closes will be recorded at the Mon 12/28 pre-open (12/25 holiday, 12/26-27 weekend). Regime: not confirmed (thresholds not re-read).
 
+### Cycle 2347 - PRE-OPEN brief 2026-12-25 08:27 ET (13:27Z) - US markets CLOSED (Christmas); account $0
+- Read-only. Time label verified: 13:27Z = 08:27 ET (UTC-5). Account 771144490: portfolio $0.00 (cash, buying power 0); no positions; no open orders; no stop checks possible. Trades 0.
+- Market closed today (Fri 12/25 holiday; 12/26-27 weekend). Next regular open Mon 12/28 (pre-open brief ~08:27 ET that day). Today's cycles are reconcile-only.
+- Skipped cycle disclosure: the 12/24 20:52Z (15:52 ET) cycle was skipped silently by dedupe (the 20:50Z close recap, Cycle 2346, was logged 1.5 min earlier). Nothing was missed: account flat, market closed.
+- Official 12/24 closes NOT yet available: the quote feed's official-close field still shows 12/23 (sip-list-exchange-close). The 12/24 official closes will be recorded at the 12/28 pre-open. Last regular-session prints (17:59:59Z) are unchanged from the 12/24 recap and are not official closes. After-hours prints (to ~21:59Z) vs 12/23 closes, for reference only: SPY 739.84 (+0.74%), QQQ 679.75 (+0.37%), SMH 447.46 (-0.93%), NVDA 140.86 (+0.04%), AMD 479.70 (-1.62%), MU 757.34 (-1.77%), MSFT 465.23 (+1.09%), META 736.25 (+0.83%), XLF 56.18 (+1.19%), ORCL 119.12 (+1.10%).
+- News/politics and earnings-calendar checks skipped this cycle: market closed with no capital, nothing actionable; no news claims made. Earnings calendar to be re-verified at the 12/28 pre-open. Regime: not confirmed (thresholds not re-read).
+- Watch lists carried forward unchanged (informational only, not re-screened): Mean-reversion: AMD, MU, LRCX, AMAT, MRVL. Momentum: NVDA, MSFT, ORCL, AMZN, XLF. Trading resumes only if the balance is restored and verified.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-24 15:50 ET",
+  "as_of": "2026-12-25 08:27 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7428,7 +7436,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
   "status_note": "12/24 13:12 ET, market closed. Account $0.00 (owner withdrew funds); 0 trades. Next open: Mon 12/28.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "start_equity": null,
     "trades": 0,
     "forced": 0
