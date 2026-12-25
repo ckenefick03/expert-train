@@ -7464,13 +7464,17 @@ Cycle entry template (copy for each cycle):
 - Dedupe passed (last commit 15:32:41Z). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Trades 0.
 - Market closed (12/25 holiday; next open Mon 12/28). Tape read, scans, RSI/EMA pulls and search skipped as moot with no capital - skipped evaluation, not a pass. Regime: not confirmed (thresholds not re-read).
 
+### Cycle 2361 - 2026-12-25 10:52 ET (15:52Z) - market CLOSED (Christmas); account $0
+- Dedupe passed (last commit 15:42:36Z). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Trades 0.
+- Market closed (12/25 holiday; next open Mon 12/28). Tape read, scans, RSI/EMA pulls and search skipped as moot with no capital - skipped evaluation, not a pass. Regime: not confirmed (thresholds not re-read).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-25 10:42 ET",
+  "as_of": "2026-12-25 10:52 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
