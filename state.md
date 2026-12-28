@@ -7625,13 +7625,17 @@ Cycle entry template (copy for each cycle):
 - Dedupe passed (last commit 14:32:49Z). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Trades 0.
 - Regular session open, but no entries before 10:00 ET in any case and the account has no capital. Tape read, scans, RSI/EMA pulls and search skipped as moot - skipped evaluation, not a pass. Regime: not confirmed (thresholds not re-read).
 
+### Cycle 2400 - 2026-12-28 09:52 ET (14:52Z) - market OPEN; account $0
+- Dedupe passed (last commit 14:42:46Z). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Trades 0.
+- Regular session open, but no entries before 10:00 ET in any case and the account has no capital. Tape read, scans, RSI/EMA pulls and search skipped as moot - skipped evaluation, not a pass. Regime: not confirmed (thresholds not re-read).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-28 09:42 ET",
+  "as_of": "2026-12-28 09:52 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
