@@ -7769,13 +7769,18 @@ Cycle entry template (copy for each cycle):
 - Dedupe passed (last commit 20:32:39Z). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Trades 0.
 - Past the 15:30 ET entry cutoff and no capital in any case. Tape read, scans, RSI/EMA pulls and search skipped as moot - skipped evaluation, not a pass. Regime: not confirmed (thresholds not re-read).
 
+### Cycle 2436 - 2026-12-28 15:50 ET (20:50Z) - LAST cycle of the day; market OPEN (closes 16:00 ET); account $0
+- Close-recap cycle (exempt from dedupe). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Nothing rolls overnight (flat).
+- Day recap 12/28 (Mon, full session): pre-open brief (Cycle 2392) recorded the official 12/24 closes and verified an empty earnings calendar; pre-market tape was risk-off (SPY ~-0.6%, SMH ~-1.9% vs 12/24 close, thin prints, no cause claimed). 0 trades (0 forced), P&L $0.00. Account has held $0 since the owner withdrew the funds, so no scans or entries were possible; scans, RSI/EMA pulls, tape reads and hourly searches were skipped as moot each cycle (skipped evaluation, not a pass). No missed cycles. The 20:52Z cycle that follows will be skipped by dedupe and disclosed at the next pre-open.
+- Official 12/28 closes will be recorded at the 12/29 pre-open. Regime: not confirmed (thresholds not re-read).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-28 15:42 ET",
+  "as_of": "2026-12-28 15:50 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
