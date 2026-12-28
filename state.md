@@ -7597,13 +7597,17 @@ Cycle entry template (copy for each cycle):
 - Disclosures: the 12/24 20:52Z and 12/25 20:52Z cycles were skipped silently by dedupe (the close recaps, Cycles 2346 and 2391, were logged ~1.5 min earlier); nothing was missed (account flat, market closed). 12/25 was a holiday, 12/26-27 a weekend. day.date set to 2026-12-28.
 - Watch lists (informational only, not gate-checked; account has no capital): Mean-reversion (largest pre-market drops): MRVL, MU, LRCX, ORCL, AMD. Momentum: none qualifies pre-market (every tracked name is down; relative-strength leaders would be MSFT, XLF, AMZN, META, SPY by least decline). Regime: not confirmed (thresholds not re-read). Trading resumes only if the balance is restored and verified.
 
+### Cycle 2393 - 2026-12-28 08:42 ET (13:42Z) - pre-market; account $0
+- Dedupe passed (last commit 13:28:08Z). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Trades 0.
+- Pre-market, no entries before 10:00 ET in any case. Tape read, scans, RSI/EMA pulls and search skipped as moot with no capital - skipped evaluation, not a pass. Regime: not confirmed (thresholds not re-read).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-28 08:27 ET",
+  "as_of": "2026-12-28 08:42 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
