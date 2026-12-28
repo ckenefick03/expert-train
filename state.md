@@ -7589,13 +7589,21 @@ Cycle entry template (copy for each cycle):
 - Day recap 12/25 (US market holiday, no session): cycles ran every 10 minutes as reconcile-only; 0 trades (0 forced), P&L $0.00. Account has held $0 since the owner withdrew the funds, so no scans or entries were possible in any case. Hourly searches, tape reads and scans were skipped as moot (skipped evaluation, not a pass). Pre-open brief (Cycle 2347) was logged at 08:27 ET. No missed cycles. The 20:52Z cycle that follows will be skipped by dedupe and disclosed at the next pre-open.
 - Next: weekend 12/26-27, then Mon 12/28 pre-open (~08:27 ET): record the official 12/24 closes, re-verify the earnings calendar, set day.date to 2026-12-28. Regime: not confirmed (thresholds not re-read).
 
+### Cycle 2392 - PRE-OPEN brief 2026-12-28 08:27 ET (13:27Z) - market opens 09:30 ET; account $0
+- Read-only, no orders. Time label verified: 13:27Z = 08:27 ET (UTC-5). Account 771144490: portfolio $0.00 (cash, buying power 0); no positions; no open orders; no stop checks possible. Trades 0.
+- Official 12/24 closes (sip-list-exchange-close), with change vs official 12/23 close: SPY 740.23 (+0.79%), QQQ 680.84 (+0.53%), SMH 448.65 (-0.67%), NVDA 141.83 (+0.72%), AMD 481.1 (-1.34%), MU 760.19 (-1.41%), MSFT 466.63 (+1.40%), META 736.89 (+0.91%), XLF 56.1 (+1.04%), ORCL 120.04 (+1.88%), LRCX 179.05 (-1.23%), AMAT 297.52 (-1.52%), MRVL 160.61 (-2.41%), AMZN 274.21 (+0.35%), AVGO 398.38 (-0.32%). These replace the 12/24 last-regular-print figures logged earlier (differences were small, e.g. MU 760.19 vs 760.88 print, META 736.89 vs 737.74, MSFT 466.63 vs 466.81; NVDA, AMD, SPY within a few cents); the earlier after-hours reference prints are superseded.
+- Pre-market tape (last_non_reg prints stamped 13:21-13:27Z, vs 12/24 official close; thin pre-market, not confirmed levels): SPY 735.861 (-0.59%), QQQ 674.71 (-0.90%), SMH 439.95 (-1.94%), NVDA 138.93 (-2.04%), AMD 469.1 (-2.49%), MU 736.9 (-3.06%), MSFT 463.357 (-0.70%), META 728.468 (-1.14%), XLF 55.9197 (-0.32%), ORCL 116.5 (-2.95%), LRCX 174.041 (-2.80%), AMAT 291.002 (-2.19%), MRVL 155 (-3.49%), AMZN 272.102 (-0.77%), AVGO 394.6 (-0.95%). Broad risk-off tone, semis weakest (SMH -1.94%, MRVL/MU/LRCX down ~2.8-3.5%). No cause is claimed: no news or politics search was run this cycle (no capital, nothing actionable), so nothing is sourced.
+- Earnings calendar 12/28-01/01 (high-market-cap filter) returned no reports. Verified this cycle.
+- Disclosures: the 12/24 20:52Z and 12/25 20:52Z cycles were skipped silently by dedupe (the close recaps, Cycles 2346 and 2391, were logged ~1.5 min earlier); nothing was missed (account flat, market closed). 12/25 was a holiday, 12/26-27 a weekend. day.date set to 2026-12-28.
+- Watch lists (informational only, not gate-checked; account has no capital): Mean-reversion (largest pre-market drops): MRVL, MU, LRCX, ORCL, AMD. Momentum: none qualifies pre-market (every tracked name is down; relative-strength leaders would be MSFT, XLF, AMZN, META, SPY by least decline). Regime: not confirmed (thresholds not re-read). Trading resumes only if the balance is restored and verified.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-25 15:50 ET",
+  "as_of": "2026-12-28 08:27 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7613,7 +7621,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
   "status_note": "12/24 13:12 ET, market closed. Account $0.00 (owner withdrew funds); 0 trades. Next open: Mon 12/28.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "start_equity": null,
     "trades": 0,
     "forced": 0
