@@ -7957,13 +7957,18 @@ No capital, so no trade is possible. Tape read, scans, RSI/EMA pulls and search 
 Dedupe passed (last commit 20:32:48Z). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Trades 0. Past the 15:30 ET entry cutoff in any case.
 No capital, so no trade is possible. Tape read, scans, RSI/EMA pulls and search skipped as moot - skipped evaluation, not a pass. Regime: not confirmed (thresholds not re-read).
 
+### Cycle 2481 - 2026-12-29 15:50 ET (20:50Z) - LAST cycle of the day (close recap); account $0
+Exempt from dedupe. Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Trades 0. No new entries after 15:30 ET.
+Overnight: flat, nothing rolls overnight, no hold decision needed.
+Day recap 12/29: cycles 2437-2481 ran reconcile-only (pre-open brief, hourly :12 cycles and 10-minute cycles); 0 trades, 0 skips-with-candidates, P&L $0.00. Account has been $0 since the owner withdrew the funds, so scans, tape reads, RSI/EMA pulls and hourly searches were skipped as moot - skipped evaluation, not a pass. Pre-market had been mildly soft (semis MU -0.39% to LRCX -1.23%); no intraday tape read taken. Corrections: Cycle 2437 prose misstatements were corrected at 08:30 ET. Missed cycles: none known; the 20:52Z (15:52 ET) cycle will be skipped by dedupe. Official 12/29 closes to be recorded at the 12/30 pre-open.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-29 15:42 ET",
+  "as_of": "2026-12-29 15:50 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
