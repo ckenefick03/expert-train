@@ -7782,6 +7782,9 @@ Cycle entry template (copy for each cycle):
 - Disclosures: the 12/28 20:52Z (15:52 ET) cycle was skipped silently by dedupe (the 20:50Z close recap, Cycle 2436, was logged 1.5 min earlier); nothing was missed (account flat). day.date set to 2026-12-29.
 - Watch lists (informational only, not gate-checked; account has no capital): Mean-reversion (largest pre-market drops): MU, MRVL, AMAT, LRCX, AMD. Momentum: none qualifies pre-market (NVDA is the only tracked name up, +0.32%, thin). Regime: not confirmed (thresholds not re-read). Trading resumes only if the balance is restored and verified.
 
+### Correction - 2026-12-29 08:30 ET (to Cycle 2437 pre-open brief)
+- Cycle 2437's prose misdescribed its own computed figures (the printed numbers are right). Corrections: (1) vs the 12/24 close, MU was -1.83% and MSFT/META/ORCL/SPY/QQQ/XLF lower; of the semis, NVDA (+0.01%), AMD (+0.63%), LRCX (+3.84%), AMAT (+2.17%), MRVL (+0.81%), AVGO (+1.44%) and SMH (+0.72%) were up, MU was not. (2) Pre-market vs the 12/28 close: semis ranged from MU -0.39% to LRCX -1.23% (AMAT -1.15%, MRVL -0.94%, AMD -0.83%, SMH -0.61%, AVGO -0.60%), not a uniform -0.5% to -1.3%. (3) NVDA (+0.32%) is not the only tracked name up: MSFT (+0.32%) and ORCL (+0.21%) are up too. (4) Corrected watch lists (informational only): Mean-reversion by largest pre-market drop: LRCX, AMAT, MRVL, AMD, AVGO. Momentum: none gate-checked; MSFT, ORCL and NVDA are the only names up pre-market, on thin prints. No account or trading effect.
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
