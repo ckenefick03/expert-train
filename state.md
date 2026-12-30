@@ -7962,13 +7962,23 @@ Exempt from dedupe. Portfolio $0.00 (cash, buying power 0); no positions; no ope
 Overnight: flat, nothing rolls overnight, no hold decision needed.
 Day recap 12/29: cycles 2437-2481 ran reconcile-only (pre-open brief, hourly :12 cycles and 10-minute cycles); 0 trades, 0 skips-with-candidates, P&L $0.00. Account has been $0 since the owner withdrew the funds, so scans, tape reads, RSI/EMA pulls and hourly searches were skipped as moot - skipped evaluation, not a pass. Pre-market had been mildly soft (semis MU -0.39% to LRCX -1.23%); no intraday tape read taken. Corrections: Cycle 2437 prose misstatements were corrected at 08:30 ET. Missed cycles: none known; the 20:52Z (15:52 ET) cycle will be skipped by dedupe. Official 12/29 closes to be recorded at the 12/30 pre-open.
 
+### Cycle 2482 - 2026-12-30 08:27 ET (13:27Z) - PRE-OPEN brief (read-only, no orders); account $0
+Reconcile: portfolio $0.00 (cash, buying power 0); no positions; no open orders; nothing to stop-check.
+Disclosure: the 12/29 20:52Z (15:52 ET) cycle was skipped by dedupe (close recap Cycle 2481 committed 20:51:02Z). No other cycles missed.
+Official 12/29 closes (sip-list-exchange-close): SPY 736.27, QQQ 674.72, SMH 444.03, NVDA 140.11, AMD 476.95, MU 712.35, MSFT 461.84, META 722.07, XLF 55.97, ORCL 115.26, LRCX 181.22, AMAT 298.04, MRVL 159.62, AMZN 273.99, AVGO 397.98.
+12/29 session vs 12/28 close: SPY -0.31%, QQQ -0.58%, SMH -1.74%; MU -4.54%, LRCX -2.53%, ORCL -2.08%, AMAT -1.96%, AVGO -1.52%, AMD -1.48%, MRVL -1.41%, NVDA -1.23%, META -0.97%, MSFT -0.41%, AMZN -0.02%, XLF -0.02%.
+Pre-market (latest extended-hours print vs 12/29 close, as of ~13:25-13:27Z; XLF print is stale, 12:50Z): SPY +0.12%, QQQ +0.49%, SMH +0.97%; AVGO +1.35%, AMD +1.02%, LRCX +1.01%, AMAT +0.84%, ORCL +0.82%, MU +0.79%, MRVL +0.74%, NVDA +0.51%, AMZN +0.28%, MSFT +0.21% (13:23Z print), META -0.22%, XLF -0.13%. Tape: broad, semis-led bounce after a soft 12/29.
+Earnings calendar 12/30-01/03 (high-cap filter): empty.
+Watch list (informational only; no capital, so nothing can be traded and no gate was checked): mean-reversion = MU, LRCX, ORCL, AMAT (largest 12/29 drops; all now bouncing pre-market, so any intraday dip would need fresh gate checks). Momentum = none; no name has been confirmed on relative strength, RVOL or catalyst.
+News/politics search, scans and RSI/EMA pulls skipped as moot - skipped evaluation, not a pass; no catalyst claims are made. Regime: not confirmed (thresholds not re-read).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-29 15:50 ET",
+  "as_of": "2026-12-30 08:27 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
@@ -7986,7 +7996,7 @@ Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) op
   "status_note": "12/24 13:12 ET, market closed. Account $0.00 (owner withdrew funds); 0 trades. Next open: Mon 12/28.",
   "peak_equity": 437.99,
   "day": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "start_equity": null,
     "trades": 0,
     "forced": 0
