@@ -8004,13 +8004,17 @@ No capital, so no trade is possible. Tape read, scans, RSI/EMA pulls and search 
 Dedupe passed (last commit 14:42:39Z). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Trades 0. No entries before 10:00 ET in any case.
 No capital, so no trade is possible. Tape read, scans, RSI/EMA pulls and search skipped as moot - skipped evaluation, not a pass. Regime: not confirmed (thresholds not re-read).
 
+### Cycle 2491 - 2026-12-30 10:02 ET (15:02Z) - market OPEN; account $0
+Dedupe passed (last commit 14:52:52Z). Portfolio $0.00 (cash, buying power 0); no positions; no open orders. Trades 0. Mean-reversion Tier A window is open (10:00-11:30 ET) but there is no capital.
+No capital, so no trade is possible. Tape read, scans, RSI/EMA pulls and search skipped as moot - skipped evaluation, not a pass. Regime: not confirmed (thresholds not re-read).
+
 ## DASHBOARD_DATA
 
 Edit values in place. `status`: `green` = flat/healthy, `amber` = position(s) open and watched, `red` = stop recently hit or circuit breaker tripped. Trade rows go in `trades` (newest last); positions needing no stop (legacy) are marked `"legacy": true`.
 
 ```json
 {
-  "as_of": "2026-12-30 09:52 ET",
+  "as_of": "2026-12-30 10:02 ET",
   "account": {
     "name": "Agentic Account",
     "last4": "4490",
